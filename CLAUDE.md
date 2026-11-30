@@ -33,8 +33,10 @@ for the redrawn assets, not final files.
 ### 1. Research cutoff date: 22 November 2026
 - Evidence is searched up to and including **22 November 2026**. Anything published later is out of scope
   unless the cutoff is formally moved here.
-- Show the cutoff on the site, in every report and brief, and include it in output filenames
-  (e.g. `clean-air-decision-brief_cutoff-2026-11-22.pdf`).
+- **Owner decision, 30 November 2026:** the cutoff and research dates are not shown as dated text on site pages (no "research cutoff",
+  "evidence to", "researched on" or "edition" lines), so the site does not read as newly made. The cutoff still governs the evidence and is
+  kept in the research records, machine-readable metadata (`research_cutoff` in JSON exports and Markdown front matter), output
+  filenames (e.g. `clean-air-decision-brief_cutoff-2026-11-22.pdf`) and internal docs. `tools/check_themes.py` rejects a dated cutoff line on section pages.
 - Keep current conditions, seasonal episodes and long-term exposure separate. Use comparable time periods
   and flag incomplete data.
 
@@ -173,7 +175,7 @@ Every change serves the human reader, the maintainer and the AI agent from **one
   and waste workers' exposure. Methane's warming metric is never merged into health claims; ozone benefits are modelled co-benefits only.
 - The site speaks independently. No page speaks as an applicant or fundraiser or names any funding call; organisations appear only through sourced,
   verified roles, and implementer accounts are labelled as such. News, implementer and modelled sources are labelled on each claim.
-- Each edition's method page states its research date, sources, claim ranges and open questions.
+- Each section's method page states its sources, claim ranges and open questions (no visible research date; see rule 1).
 
 ## Which skill for which job
 

@@ -1,10 +1,10 @@
 ---
 title: "How this directory was built"
-summary: "Inclusion rules, source hierarchy, cutoff, company diligence, independence and corrections for the organisations directory."
+summary: "Inclusion rules, source hierarchy, freshness, company diligence, independence and corrections for the organisations directory."
 ---
 ## Who is included
 
-An organisation is included when a public source, dated on or before 22 November 2026, documents a specific air-pollution activity it carried out, funded, regulated or evaluated. A broad environmental remit is not enough. Being listed at an event or in a network is not enough. Name similarity is never treated as a relationship.
+An organisation is included when a dated public source documents a specific air-pollution activity it carried out, funded, regulated or evaluated. A broad environmental remit is not enough. Being listed at an event or in a network is not enough. Name similarity is never treated as a relationship.
 
 Every organisation has one primary type and may have several roles. Every link between an organisation and a project has an exact role: grantmaker, lender, implementer, delivery partner, technical partner, supplier, evaluator, regulator, public duty holder, operator or network member.
 
@@ -30,9 +30,9 @@ Companies are included as solution providers, as operators adopting cleaner prac
 
 Amounts appear only where a primary record states them, with currency, year and stage (approved, awarded, disbursed). A loan is never added to a grant. "We could not find a public grant record" does not mean "no one funds this".
 
-## Cutoff and freshness
+## Freshness
 
-Evidence is searched up to 22 November 2026. Pages were read on 22 or 23 November 2026. Each record shows when it was last checked. Projects whose funding after 2025 could not be confirmed, for example those funded by USAID, are labelled historical rather than active.
+Each record shows when it was last checked. Projects whose funding after 2025 could not be confirmed, for example those funded by USAID, are labelled historical rather than active.
 
 ## What this directory is not
 

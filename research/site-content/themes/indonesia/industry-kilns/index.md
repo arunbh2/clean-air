@@ -2,7 +2,7 @@
 title: "Industry, power and brick kilns: Indonesia"
 summary: "Coal power and industry around Jakarta: what a source study detects in the city's air, and what modelling says stricter controls at one coal complex would achieve."
 answer: "Most coal burned in Indonesia generates electricity, and a Jakarta source study detected coal combustion in the city's air, up to 14 per cent of fine particles at one site, although no coal plant is inside the city. Modelling of the Banten-Suralaya complex west of Jakarta estimates that enforcing national standards alone would prevent 97 to 268 deaths."
-limit: "The source study covers three sites; the death estimates are modelled by a research organisation, not measured. Brick kilns are not covered: no Indonesian kiln evidence was read for this edition."
+limit: "The source study covers three sites; the death estimates are modelled by a research organisation, not measured. Brick kilns are not covered: no Indonesian kiln evidence was read."
 ---
 ## The problem in one chain
 

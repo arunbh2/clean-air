@@ -37,6 +37,6 @@ Starting there makes three things possible at once: clean feedstock, a buyer agr
 - [What has been tried](cases.html) in Bangladesh and India, including what stalled
 - [The people who do the work](people.html): waste pickers, sanitation workers and women sorters
 - [How change would be measured](measurement.html), including what cannot be claimed
-- [Method and edition](method.html): sources, dates and the gaps that remain
+- [Method](method.html): sources, dates and the gaps that remain
 
 Related evidence elsewhere on the site: the [Bangladesh dossier](../../bangladesh.html), the systems map's [loop on mixed waste and untrusted compost](../../../systems-map/loops/l8.html), and the intervention pages listed on the [markets page](markets.html).

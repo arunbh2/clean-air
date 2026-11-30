@@ -2,7 +2,7 @@
 {% block content %}
 <h1>{{ amap.title }}</h1>
 <p class="deck">{{ amap.deck }}</p>
-<p class="trust sans">{{ amap.trust }} Research cutoff: {{ CUTOFF }}.</p>
+<p class="trust sans">{{ amap.trust }}</p>
 <p class="muted sans small">{{ amap.scope_note }}</p>
 <ul class="atlas-strip sans" aria-label="What this directory contains">
   <li><strong>{{ strip.orgs }}</strong> organisations documented</li>
@@ -118,11 +118,11 @@
 </section>
 
 <section aria-labelledby="base-h" class="section-rule">
-<h2 id="base-h">The original India directory (22 November 2026)</h2>
-<p class="measure">The first edition listed {{ baseline|length }} Indian organisations with their verified activity, outcomes and gaps. It is kept here unchanged so that earlier links still work.</p>
+<h2 id="base-h">The original India directory</h2>
+<p class="measure">The original India map listed {{ baseline|length }} Indian organisations with their verified activity, outcomes and gaps. It is kept here unchanged so that earlier links still work.</p>
 <details><summary>Show the original table</summary>
 <div class="table-wrap"><table id="org-table" class="data">
-<caption>Organisation and programme map (India, first edition)</caption>
+<caption>Organisation and programme map (India, original map)</caption>
 <thead><tr><th scope="col">Organisation</th><th scope="col">Functions</th><th scope="col">Verified activity</th><th scope="col">Demonstrated outcomes</th><th scope="col">Gaps</th><th scope="col">Sources</th></tr></thead>
 <tbody>{% for o in baseline %}<tr id="{{ o.org_id }}"><th scope="row"><a href="o/{{ o.slug }}.html">{{ o.organisation }}</a><br><span class="muted">{{ o.sector }}</span></th>
 <td>{{ o.functions }}</td><td>{{ o.specific_activity_verified }}<br><span class="muted">{{ o.location }} · {{ o.status_at_cutoff }}</span></td><td>{{ o.demonstrated_outcomes }}</td><td>{{ o.gaps }}</td>

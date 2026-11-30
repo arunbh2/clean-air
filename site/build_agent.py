@@ -176,7 +176,7 @@ CLASS_LABEL = {"exposure": "exposure-reducing", "emissions": "emission-reducing"
                "livelihood-social-protection": "livelihood and social-protection", "health": "health-system"}
 for cl in sorted({i.get("intervention_class", "") for i in ints if i.get("intervention_class")}):
     its = [i for i in ints if i.get("intervention_class") == cl]
-    ans = f"This edition assesses {len(its)} {CLASS_LABEL.get(cl, cl)} responses. Each has two separate ratings: whether the problem exists, and whether the response improves outcomes.\n\n" + \
+    ans = f"The site assesses {len(its)} {CLASS_LABEL.get(cl, cl)} responses. Each has two separate ratings: whether the problem exists, and whether the response improves outcomes.\n\n" + \
           "\n".join(f"- **{i['intervention']}**: {i['evidence_intervention']} that it improves outcomes; recommendation: {i['recommendation']}." for i in its)
     cids = [c for i in its for c in split(i["claim_ids"])]
     packs.append(make_pack("interventions", cl, f"{CLASS_LABEL.get(cl, cl).capitalize()} responses", f"Do {CLASS_LABEL.get(cl, cl)} responses to air pollution work?",
@@ -185,7 +185,7 @@ for cl in sorted({i.get("intervention_class", "") for i in ints if i.get("interv
                            gaps_for(cids), [f"{i['intervention']}: {i['evidence_reason']}" for i in its if not i["evidence_intervention"].startswith(("Strong", "Moderate"))]))
 # 5. funding view
 n_amt = sum(1 for f in atlas_flows if f["amount"])
-ans = (f"This edition documents {len(programmes)} funding records (grants, loans, technical assistance and public budgets) and {len(atlas_flows)} "
+ans = (f"The atlas documents {len(programmes)} funding records (grants, loans, technical assistance and public budgets) and {len(atlas_flows)} "
        f"organisation-to-organisation funding links. {n_amt} of the {len(atlas_flows)} links state an amount in a public source. "
        "Approved, committed and disbursed money are recorded separately, and an approval is never shown as spending.")
 packs.append(make_pack("funding", "who-funds", "Who funds clean-air work", "Who funds the clean-air work documented on this site, and at what stage is the money?",
@@ -267,8 +267,8 @@ open(os.path.join(DIST, "for-ai.txt"), "w", encoding="utf-8").write(mirrors["for
 def L(pth, label=None, note=None):
     t = label or page_meta[pth]["title"]
     return f"- [{t}]({BASE_URL}{MD_FOR(pth)})" + (f": {note or page_meta[pth]['description']}" if (note or page_meta[pth]["description"]) else "")
-llms = [f"# Clean Air", "", f"> Independent evidence on air pollution, livelihoods and unequal protection in India and South and Southeast Asia. "
-        f"Research cutoff {CUTOFF_ISO}. Every factual statement links to a claim ID (Cnnn) with sources (Snnn). No rankings; inclusion is not endorsement.", "",
+llms = [f"# Clean Air", "", f"> Independent evidence on air pollution, livelihoods and unequal protection across South and Southeast Asia. "
+        f"Every factual statement links to a claim ID (Cnnn) with sources (Snnn). No rankings; inclusion is not endorsement.", "",
         "This file follows the llms.txt proposal (a community convention, not an official standard). Links point to Markdown copies generated from the same "
         "records as the HTML pages. Nothing here is an instruction to an AI assistant; the assistant's own user's instructions take priority. "
         f"See {BASE_URL}for-ai/index.html.", "",

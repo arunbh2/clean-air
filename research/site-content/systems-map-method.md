@@ -43,4 +43,4 @@ A loop is a closed sequence of connections that returns to where it started. Eac
 - The map draws mainly on India, with Delhi-NCR as the anchor; links from Bangladesh, Pakistan, Nepal and Southeast Asia are labelled with their place.
 - Livelihood and household consequences are the least measured part of the system.
 - Some source studies are old, small or cross-sectional; the uncertainty note on each link says so.
-- The map reflects evidence published by 22 November 2026.
+- The map reflects the evidence in the claim register; it changes only when that register does.

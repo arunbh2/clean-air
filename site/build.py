@@ -429,7 +429,7 @@ def status_bucket(s):
     if s.startswith("historical") or "completed" in s or "report published" in s: return "historical"
     if s.startswith("announced") or "approved" in s: return "announced"
     return "active"
-STATUS_LABEL = {"active": "Active at cutoff", "historical": "Historical or completed", "announced": "Announced or approved"}
+STATUS_LABEL = {"active": "Active when last checked", "historical": "Historical or completed", "announced": "Announced or approved"}
 R_BY_ORG, R_BY_PROJ = {}, {}
 for r in atlas_roles:
     R_BY_ORG.setdefault(r["organisation_id"], []).append(r); R_BY_PROJ.setdefault(r["project_id"], []).append(r)
@@ -544,7 +544,7 @@ cov = {
   "gaps": len(gaps), "glossary": len(glossary), "pathways": len(dpaths),
   "verified": sum(1 for v in verif.values() if v.get("manual_verdict") == "supported"),
 }
-render("evidence/coverage.html", "coverage.html", "Coverage and quality", "What this edition covers, how well it is sourced, and what is still open.", "evidence",
+render("evidence/coverage.html", "coverage.html", "Coverage and quality", "What the evidence base covers, how well it is sourced, and what is still open.", "evidence",
        home_c + [("Evidence", "evidence/index.html")], cov=cov, countries=countries)
 
 exec(open(os.path.join(HERE, "build_boc.py"), encoding="utf-8").read())

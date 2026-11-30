@@ -5,7 +5,7 @@
 <p class="deck{% if kind == 'index' %} simple-answer{% endif %}">{{ deck }}</p>
 <div class="notice sig-refresh" data-refreshed="{{ SIG_LAST or '' }}" data-stale-hours="{{ SIG_STALE_HOURS }}">
 <p><strong>Last successful refresh:</strong> {{ sig_stamp(SIG_LAST) }}.{% if SIG_DELAYED %} <strong>Feed refresh delayed:</strong> no successful refresh in the {{ SIG_STALE_HOURS }} hours before this page was built.{% endif %}<span class="sig-delay" hidden> <strong>Feed refresh delayed:</strong> the last successful refresh is more than {{ SIG_STALE_HOURS }} hours old.</span></p>
-<p>New items are source records, not reviewed evidence. The research edition is dated {{ CUTOFF }}.</p>
+<p>New items are source records, not reviewed evidence. They do not change the evidence or its ratings.</p>
 </div>
 {% if kind == 'index' %}
 <section class="section-rule" aria-labelledby="new"><h2 id="new">{{ 'What is new?' if featured else 'Recently discovered' }}</h2>

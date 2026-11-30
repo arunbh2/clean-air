@@ -77,7 +77,7 @@ def _pub(r):
     d["page_url"] = f"{BASE_URL}{r['_page']}#{r['signal_id']}"
     return d
 sig_export = {"title": "Clean Air: latest signals", "format_version": "1.0", "schema": BASE_URL + "downloads/schemas/signals.schema.json",
-              "statement": "Signals are indexed third-party publications and announcements, not automatically verified Clean Air findings. They carry no evidence rating and do not change the research edition dated " + CUTOFF + ".",
+              "statement": "Signals are indexed third-party publications and announcements, not automatically verified Clean Air findings. They carry no evidence rating and do not change the evidence or its ratings.",
               "research_cutoff": CUTOFF_ISO, "last_successful_refresh": SIG_LAST, "build_date": BUILT,
               "rights": "Titles, dates, publishers and links only. Each record belongs to its publisher; Clean Air's terms do not apply to third-party material.",
               "records": [_pub(r) for r in SIG_TIMELINE + [r for r in SIG_PUBLIC if not r["_timeline"]]]}
@@ -95,7 +95,7 @@ open(os.path.join(DIST, "downloads", "data", "signals.csv"), "w", encoding="utf-
 def _atom(path, title, rows):
     upd = (SIG_LAST or BUILT + "T00:00:00Z")
     out = ['<?xml version="1.0" encoding="utf-8"?>', '<feed xmlns="http://www.w3.org/2005/Atom">', f"  <title>{_sx.escape(title)}</title>",
-           f"  <subtitle>Third-party records found by Clean Air's scheduled feed. Source records, not reviewed evidence. The research edition is dated {CUTOFF}.</subtitle>",
+           f"  <subtitle>Third-party records found by Clean Air's scheduled feed. Source records, not reviewed evidence. They do not change the evidence or its ratings.</subtitle>",
            f'  <link href="{BASE_URL}signals/index.html" rel="alternate"/>', f'  <link href="{BASE_URL}{path}" rel="self"/>', f"  <id>{BASE_URL}{path}</id>",
            f"  <updated>{upd}</updated>", "  <author><name>Clean Air (independent evidence site)</name></author>"]
     for r in rows[:100]:

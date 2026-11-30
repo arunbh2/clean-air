@@ -11,4 +11,4 @@ Clean Air is an independent, evidence-led public resource. It explains how air p
 
 **Conflicts of interest.** The research was produced for a foundation audience considering grantmaking. No organisation reviewed or paid for its content. Findings that cut against funding, such as the "not recommended" list, are published alongside the rest.
 
-**Research edition.** Evidence is as of 22 November 2026. Later evidence is not mixed in. See the [update policy](update-policy.html).
+**Updates.** New evidence enters only through a documented review. See the [update policy](update-policy.html).

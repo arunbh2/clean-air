@@ -26,5 +26,5 @@
 {% if jstory %}<p class="sans">Featured in: {% for s in jstory %}<a href="../stories/{{ s.id }}.html">{{ s.title }}</a>{% endfor %}</p>{% endif %}</section>
 <section aria-labelledby="src-h" class="section-rule"><h2 id="src-h">Evidence</h2>
 <ul class="small">{% for c in jclaims %}<li>{{ c.claim }} {{ c.claim_id|claims(rel)|safe }}</li>{% endfor %}</ul>
-<p class="muted small">Last checked 2026-11-23 · research cutoff {{ CUTOFF }}.</p></section>
+<p class="muted small">Last checked 2026-11-23.</p></section>
 {% endblock %}
