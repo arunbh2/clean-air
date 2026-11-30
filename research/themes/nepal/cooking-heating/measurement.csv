@@ -1,0 +1,3 @@
+indicator_id,indicator,what_it_shows,how,limits,claim_ids
+M1,"Share of households cooking with firewood, by province",Whether the switch reaches remote areas,Census and household surveys,Shares do not show stacking,C374;C375
+M2,Electric cooking appliance imports,Whether households are shifting to electricity,Customs data,Imports are not use,C376

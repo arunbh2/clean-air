@@ -1,0 +1,5 @@
+stage_id,order,stage,who,what_happens_now,where_it_breaks,claim_ids
+activity,1,Activity,"Municipalities, contractors and households",Waste burned in piles; road works left open.,Collection gaps and slow projects.,C341;C387
+emissions,2,Emissions,"Streets, riverbanks and construction sites",Smoke and resuspended dust.,Dust returns within hours of washing.,C387
+exposure,3,Exposure,Valley residents and road users,Smoke and dust where people live and walk.,Dry season makes dust worse.,C387;C235
+controls,4,Rules and controls,"Kathmandu Metropolitan City, local units",Road washing; some burning bans.,Coordination between agencies is weak.,C389;C387

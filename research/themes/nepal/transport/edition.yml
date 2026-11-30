@@ -1,0 +1,16 @@
+# Transport and heavy-duty vehicles: Nepal. Thematic edition; every source was published on or before 22 November 2026.
+id: transport-nepal
+theme: transport
+title: "Transport and heavy-duty vehicles: Nepal"
+country: nepal
+researched: "30 November 2026"
+researched_iso: "2026-11-30"
+evidence_published_up_to: "22 November 2026"
+claim_ranges: ["C381-C384"]
+source_ranges: ["S255-S258"]
+gaps: []
+scope: >-
+  Diesel buses and trucks on Kathmandu's roads, emission testing that stops and starts, and Nepal's fast shift to electric cars and stricter standards.
+chain_caption: "Transport and heavy-duty vehicles in Nepal, from activity to exposure. Sources are linked by claim."
+cases_caption: "What has been tried in Nepal, and what may not transfer."
+measure_caption: "Indicators, how each is collected and what each cannot show."

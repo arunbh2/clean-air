@@ -1,0 +1,5 @@
+stage_id,order,stage,who,what_happens_now,where_it_breaks,claim_ids
+activity,1,Activity,Households and neighbourhood units,Waste burned at home or on empty land.,Collection gaps.,C402;C403
+emissions,2,Emissions,Neighbourhoods; construction sites and roads,Smoke and black carbon; resuspended dust.,Bans are not enforced.,C402;C390
+exposure,3,Exposure,"Residents, children and waste workers",Smoke and dust where people live.,Dense neighbourhoods.,C403
+controls,4,Rules and controls,Local governments,2008 law; pilot projects.,Few pilots.,C403

@@ -1,0 +1,5 @@
+stage_id,order,stage,who,what_happens_now,where_it_breaks,claim_ids
+activity,1,Activity,"Car, motorcycle, bus and truck owners",Millions of vehicles in daily use.,Motorcycles dominate the fleet.,C399
+emissions,2,Emissions,Jakarta's roads,Exhaust from petrol and diesel engines.,Vehicles are the largest measured source.,C133
+exposure,3,Exposure,"Commuters, riders and roadside workers",People in and beside traffic.,Dry season raises the vehicle share.,C133
+controls,4,Rules and controls,Jakarta environment agency and police,Emission tests and fines.,Testing covers a small share of vehicles.,C398;C399

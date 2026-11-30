@@ -1,0 +1,5 @@
+stage_id,order,stage,who,what_happens_now,where_it_breaks,claim_ids
+activity,1,Activity,Terai farmers and hill herders,Residue burned after harvest; slopes burned for grazing.,Combines leave straw; burning is quick.,C385;C386;C388
+emissions,2,Emissions,Fields and forests,Smoke and secondary particles from ammonia.,Burning concentrates in short seasons.,C385;C237
+exposure,3,Exposure,Terai towns and Kathmandu Valley,Smoke carried by winds into valleys.,Transboundary smoke adds to local sources.,C232;C388
+controls,4,Rules and controls,"Agriculture and forest agencies, local governments",Awareness drives; some local bans on open burning.,Enforcement is uneven.,C389

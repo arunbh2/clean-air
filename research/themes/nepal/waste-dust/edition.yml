@@ -1,0 +1,16 @@
+# Waste burning, construction debris and road dust: Nepal. Thematic edition; every source was published on or before 22 November 2026.
+id: waste-dust-nepal
+theme: waste-dust
+title: "Waste burning, construction debris and road dust: Nepal"
+country: nepal
+researched: "30 November 2026"
+researched_iso: "2026-11-30"
+evidence_published_up_to: "22 November 2026"
+claim_ranges: ["C387-C387","C389-C389"]
+source_ranges: ["S261-S261"]
+gaps: [G28]
+scope: >-
+  Open burning of municipal waste and dust from unfinished road works in Kathmandu Valley: what is known, what cities have tried, and why washing roads has not been enough.
+chain_caption: "Waste burning, construction debris and road dust in Nepal, from activity to exposure. Sources are linked by claim."
+cases_caption: "What has been tried in Nepal, and what may not transfer."
+measure_caption: "Indicators, how each is collected and what each cannot show."

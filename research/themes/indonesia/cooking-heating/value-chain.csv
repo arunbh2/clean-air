@@ -1,0 +1,5 @@
+stage_id,order,stage,who,what_happens_now,where_it_breaks,claim_ids
+activity,1,Activity,The poorest households,Firewood for cooking where LPG is not affordable or available.,The subsidy does not target the poor.,C394
+emissions,2,Emissions,Kitchens,Smoke from wood fires.,Concentrated in poor rural homes.,C394
+exposure,3,Exposure,Women and girls,Indoor smoke and time spent collecting firewood.,Exposure falls on those who cook.,C394
+controls,4,Rules and controls,"Government, Pertamina distribution",A subsidised 3-kg cylinder for all.,High cost and imports limit targeting.,C395;C396

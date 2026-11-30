@@ -1,0 +1,3 @@
+barrier_id,barrier,mechanism,evidence_rating,evidence_reason,claim_ids,what_would_change_it,intervention_ids
+B1,Waste has nowhere to go,"When the landfill is blocked, collection stops and waste is burned.",Moderate,Survey and news reports agree.,C341;C342,Organic waste processing that reduces landfill dependence.,landfill-fire-burning-control;bulk-generator-organics-contracts
+B2,Road works stay open,Contractors leave works incomplete in the dry season.,Limited/mixed,City and doctors quoted in the press.,C387,Contract terms on deadlines and dust control.,airshed-management-plans

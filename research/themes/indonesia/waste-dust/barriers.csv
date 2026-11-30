@@ -1,0 +1,3 @@
+barrier_id,barrier,mechanism,evidence_rating,evidence_reason,claim_ids,what_would_change_it,intervention_ids
+B1,Collection does not reach households,"Without collection, burning is the default.",Moderate,National survey and reporting agree.,C402;C403,Collection that includes bulky and inorganic waste.,landfill-fire-burning-control;community-led-monitoring
+B2,Dust controls are rarely applied,Construction and roads add dust in the dry season.,Limited/mixed,Source study at three sites.,C390,Dust controls at construction sites.,airshed-management-plans

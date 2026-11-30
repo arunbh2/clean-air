@@ -1,0 +1,3 @@
+barrier_id,barrier,mechanism,evidence_rating,evidence_reason,claim_ids,what_would_change_it,intervention_ids
+B1,The subsidy is not targeted,"All income groups use the cheap cylinder, so the poorest gain least.",Moderate,A research institute's analysis of subsidy use by income decile.,C394,Targeting support to households still using firewood.,clean-cooking-sustained
+B2,LPG depends on imports,"Demand far exceeds domestic production, raising fiscal costs.",Moderate,"Demand, production and subsidy figures from two research institutes.",C393;C396,Alternatives such as induction cooking.,clean-cooking-sustained

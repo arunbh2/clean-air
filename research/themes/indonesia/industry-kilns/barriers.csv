@@ -1,0 +1,3 @@
+barrier_id,barrier,mechanism,evidence_rating,evidence_reason,claim_ids,what_would_change_it,intervention_ids
+B1,Standards are not fully enforced,Modelled benefits depend on enforcing existing standards.,Limited/mixed,A modelled assessment; no measured before-and-after study.,C397,Continuous emissions monitoring tied to enforcement.,continuous-emissions-monitoring
+B2,Pollution crosses administrative boundaries,"Plants outside Jakarta affect its air, so city action alone is not enough.",Moderate,A measured source study detects coal combustion in the city.,C392;C133,Airshed planning across provinces.,airshed-management-plans

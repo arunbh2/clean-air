@@ -1,0 +1,4 @@
+barrier_id,barrier,mechanism,evidence_rating,evidence_reason,claim_ids,what_would_change_it,intervention_ids
+B1,Clean fuel depends on imports,"LPG is imported, so supply and prices follow external markets; shortages push households back or sideways.",Limited/mixed,Press reports of shortages and stove imports; no Nepal price study was read.,C376,Reliable supply of LPG or electricity for cooking.,clean-cooking-sustained
+B2,Remote provinces lag,"Where LPG distribution is thin, as in Karnali, wood remains the default.",Moderate,Census shares by province show a wide gap.,C375,Distribution and electric cooking options suited to hill and mountain areas.,clean-cooking-sustained
+B3,Stacking keeps biomass in use,Households with gas keep using wood for some tasks.,Moderate,Region-wide synthesis.,C241,"Support for sustained use, not only connections.",clean-cooking-sustained

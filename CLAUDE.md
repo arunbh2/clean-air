@@ -165,6 +165,10 @@ Every change serves the human reader, the maintainer and the AI agent from **one
   address `/places/organic-waste/` keeps short pages that point to the new one. Every source it cites was published on or before
   22 November 2026, so the cutoff does not move. Claims C268-C323, sources S184-S216, interventions with an organic waste focus, gaps G21-G26,
   systems-map nodes `organic-waste`, `landfill-methane`, `ground-ozone`, `compost-demand` and loop L8.
+- Later editions (researched 30 November 2026, sources on or before the cutoff): organic waste for India, Nepal and Indonesia (C324-C360,
+  S217-S240, G27-G29); the five source sectors for Bangladesh (C361-C373, S241-S251), Nepal (C374-C389, S252-S262) and Indonesia
+  (C390-C403, S263-S269, reusing S107); India's sector editions reuse existing claims. Indonesian-language passages are recorded as manual
+  reviews in `passage-reviews.csv`.
 - Organic waste belongs on this site through its air links only: open burning and landfill fires (fine particles), methane as an ozone precursor,
   and waste workers' exposure. Methane's warming metric is never merged into health claims; ozone benefits are modelled co-benefits only.
 - The site speaks independently. No page speaks as an applicant or fundraiser or names any funding call; organisations appear only through sourced,

@@ -1,0 +1,5 @@
+stage_id,order,stage,who,what_happens_now,where_it_breaks,claim_ids
+activity,1,Activity,Plantation developers and farmers,Land cleared by fire; paddy residue burned.,Fire is cheap.,C400;C391
+emissions,2,Emissions,Peat and forest in Sumatra and Kalimantan; fields near Jakarta,"Smoke, often smouldering peat.",Dry years spread fires.,C400
+exposure,3,Exposure,Provinces and neighbouring countries,Haze across borders.,Smoke travels far.,C401
+controls,4,Rules and controls,"Government, ASEAN haze centre",Fire prevention; regional coordination.,Enforcement against land clearing is uneven.,C220
