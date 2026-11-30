@@ -116,7 +116,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-11-29T21:46:51Z",
+   "last_checked_at": "2026-11-30T11:39:08Z",
    "countries": [],
    "country_basis": "",
    "cross_border_region": false,
@@ -301,7 +301,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-11-28",
    "discovered_at": "2026-11-28T10:29:30Z",
-   "last_checked_at": "2026-11-29T21:46:51Z",
+   "last_checked_at": "2026-11-30T11:39:08Z",
    "countries": [
     "philippines"
    ],
@@ -443,7 +443,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-11-23T06:14:44Z",
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-11-29T21:46:51Z",
+   "last_checked_at": "2026-11-30T11:39:08Z",
    "countries": [],
    "country_basis": "names a region in scope (south asia)",
    "cross_border_region": true,
@@ -545,7 +545,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-11-23T21:12:17Z",
    "discovered_at": "2026-11-24T01:42:06Z",
-   "last_checked_at": "2026-11-29T21:46:51Z",
+   "last_checked_at": "2026-11-30T11:39:08Z",
    "countries": [
     "india"
    ],
@@ -600,7 +600,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-11-28T13:09:53Z",
    "discovered_at": "2026-11-28T21:45:03Z",
-   "last_checked_at": "2026-11-29T21:46:51Z",
+   "last_checked_at": "2026-11-30T11:39:08Z",
    "countries": [
     "india"
    ],
@@ -643,7 +643,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-11-29T21:46:51Z",
+   "last_checked_at": "2026-11-30T11:39:08Z",
    "countries": [
     "india"
    ],
@@ -783,7 +783,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-11-29T21:46:51Z",
+   "last_checked_at": "2026-11-30T11:39:08Z",
    "countries": [],
    "country_basis": "",
    "cross_border_region": false,
@@ -882,7 +882,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-11-24T08:12:25Z",
    "discovered_at": "2026-11-24T12:32:09Z",
-   "last_checked_at": "2026-11-29T21:46:51Z",
+   "last_checked_at": "2026-11-30T11:39:08Z",
    "countries": [
     "bangladesh"
    ],
@@ -1082,7 +1082,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-11-29T21:46:51Z",
+   "last_checked_at": "2026-11-30T11:39:08Z",
    "countries": [
     "bangladesh"
    ],
@@ -1168,7 +1168,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-11-25T07:16:37Z",
    "discovered_at": "2026-11-25T11:19:57Z",
-   "last_checked_at": "2026-11-29T21:46:51Z",
+   "last_checked_at": "2026-11-30T11:39:08Z",
    "countries": [
     "india"
    ],
@@ -1493,6 +1493,49 @@
    "feed_run_id": "run-20261123T114338Z"
   },
   {
+   "signal_id": "sig-3c475df9fe84",
+   "source_registry_id": "straits-times-asia",
+   "also_listed_by": [],
+   "canonical_url": "https://www.straitstimes.com/asia/se-asia/thailand-passes-clean-air-bill-to-tackle-pollution",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "Thailand to make polluters pay with clean air Bill",
+   "language": "en",
+   "publisher": "The Straits Times",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2026-11-30T07:15:00Z",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2026-11-30T11:39:08Z",
+   "last_checked_at": "2026-11-30T11:39:08Z",
+   "countries": [
+    "thailand"
+   ],
+   "country_basis": "title names Thailand",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [],
+   "organisation_ids": [],
+   "related_intervention_ids": [],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (\\bclean air\\b); title names Thailand",
+   "content_flags": [],
+   "feed_run_id": "run-20261130T113908Z"
+  },
+  {
    "signal_id": "sig-3cb3c4c5fd72",
    "source_registry_id": "mongabay-global",
    "also_listed_by": [],
@@ -1608,7 +1651,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-11-27T13:18:34Z",
    "discovered_at": "2026-11-27T22:43:50Z",
-   "last_checked_at": "2026-11-29T21:46:51Z",
+   "last_checked_at": "2026-11-30T11:39:08Z",
    "countries": [
     "india"
    ],
@@ -1858,7 +1901,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-11-27T18:15:24Z",
    "discovered_at": "2026-11-27T22:43:50Z",
-   "last_checked_at": "2026-11-29T21:46:51Z",
+   "last_checked_at": "2026-11-30T11:39:08Z",
    "countries": [
     "bangladesh"
    ],
@@ -1935,6 +1978,51 @@
    "inclusion_reason": "included: air-pollution term in title (cookstove|clean cooking|household air|solid fuels?|indoor air); summary names India",
    "content_flags": [],
    "feed_run_id": "run-20261123T114338Z"
+  },
+  {
+   "signal_id": "sig-51b110a2b5b8",
+   "source_registry_id": "eco-business",
+   "also_listed_by": [],
+   "canonical_url": "https://www.eco-business.com/news/indonesia-faces-double-threat-of-wildfire-smoke-and-heatwaves-according-to-new-study/",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "Indonesia faces ‘double threat’ of wildfire smoke and heatwaves, according to new study",
+   "language": "en",
+   "publisher": "Eco-Business",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2026-11-30T01:55:00Z",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2026-11-30T11:39:08Z",
+   "last_checked_at": "2026-11-30T11:39:08Z",
+   "countries": [
+    "indonesia"
+   ],
+   "country_basis": "title names Indonesia",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "cross-border-smoke"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (wildfire smoke|forest fire smoke|peat(land)? fires?|transboundary haze); title names Indonesia",
+   "content_flags": [],
+   "feed_run_id": "run-20261130T113908Z"
   },
   {
    "signal_id": "sig-525a1218b725",
@@ -2220,7 +2308,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-11-23T06:13:18Z",
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-11-29T21:46:51Z",
+   "last_checked_at": "2026-11-30T11:39:08Z",
    "countries": [
     "india"
    ],
@@ -2326,7 +2414,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-11-27",
    "discovered_at": "2026-11-27T10:54:42Z",
-   "last_checked_at": "2026-11-29T21:46:51Z",
+   "last_checked_at": "2026-11-30T11:39:08Z",
    "countries": [
     "pakistan"
    ],
@@ -2424,7 +2512,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-11-28T00:11:46Z",
    "discovered_at": "2026-11-28T10:29:30Z",
-   "last_checked_at": "2026-11-29T21:46:51Z",
+   "last_checked_at": "2026-11-30T11:39:08Z",
    "countries": [
     "pakistan"
    ],
@@ -2699,6 +2787,54 @@
    "feed_run_id": "run-20261123T114338Z"
   },
   {
+   "signal_id": "sig-98f98f6a2778",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.26789/aeb.2026.01.006",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.26789/aeb.2026.01.006",
+   "title_original": "The hidden biological dimension of urban air pollution and public health across different urban environments in Dhaka, Bangladesh",
+   "language": "en",
+   "publisher": "Urban Development Scientific Publishing Pte Ltd",
+   "journal": "Applied Environmental Biotechnology",
+   "publication_type_in_source": "journal-article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2026-11-25",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-11-30T04:05:17Z",
+   "discovered_at": "2026-11-30T11:39:08Z",
+   "last_checked_at": "2026-11-30T11:39:08Z",
+   "countries": [
+    "bangladesh"
+   ],
+   "country_basis": "title names Bangladesh",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "exposure",
+    "health"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "health-readiness"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (air pollut); title names Bangladesh",
+   "content_flags": [],
+   "feed_run_id": "run-20261130T113908Z"
+  },
+  {
    "signal_id": "sig-99896d58f439",
    "source_registry_id": "hei",
    "also_listed_by": [],
@@ -2720,7 +2856,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-11-29T21:46:51Z",
+   "last_checked_at": "2026-11-30T11:39:08Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -3012,7 +3148,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-11-24",
    "discovered_at": "2026-11-24T12:32:09Z",
-   "last_checked_at": "2026-11-29T21:46:51Z",
+   "last_checked_at": "2026-11-30T11:39:08Z",
    "countries": [
     "india"
    ],
@@ -3157,7 +3293,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-11-23T05:12:25Z",
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-11-29T21:46:51Z",
+   "last_checked_at": "2026-11-30T11:39:08Z",
    "countries": [
     "india"
    ],
@@ -3256,7 +3392,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-11-29T21:46:51Z",
+   "last_checked_at": "2026-11-30T11:39:08Z",
    "countries": [
     "india"
    ],
@@ -3281,6 +3417,49 @@
    "inclusion_reason": "included: air-pollution term in title (air quality); title names India",
    "content_flags": [],
    "feed_run_id": "run-20261123T114338Z"
+  },
+  {
+   "signal_id": "sig-be70d8712628",
+   "source_registry_id": "vnexpress",
+   "also_listed_by": [],
+   "canonical_url": "https://e.vnexpress.net/news/news/environment/thailand-passes-clean-air-bill-to-tackle-pollution-5150573.html",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "Thailand passes clean air bill to tackle pollution",
+   "language": "en",
+   "publisher": "VnExpress",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2026-11-30T07:53:21Z",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2026-11-30T11:39:08Z",
+   "last_checked_at": "2026-11-30T11:39:08Z",
+   "countries": [
+    "thailand"
+   ],
+   "country_basis": "title names Thailand",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [],
+   "organisation_ids": [],
+   "related_intervention_ids": [],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (\\bclean air\\b); title names Thailand",
+   "content_flags": [],
+   "feed_run_id": "run-20261130T113908Z"
   },
   {
    "signal_id": "sig-be87e71be012",
@@ -3400,7 +3579,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-24T12:32:09Z",
-   "last_checked_at": "2026-11-29T21:46:51Z",
+   "last_checked_at": "2026-11-30T11:39:08Z",
    "countries": [
     "india"
    ],
@@ -3448,7 +3627,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-11-26",
    "discovered_at": "2026-11-26T10:56:09Z",
-   "last_checked_at": "2026-11-29T21:46:51Z",
+   "last_checked_at": "2026-11-30T11:39:08Z",
    "countries": [
     "bangladesh"
    ],
@@ -3748,7 +3927,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-11-27T03:14:46Z",
    "discovered_at": "2026-11-27T10:54:42Z",
-   "last_checked_at": "2026-11-29T21:46:51Z",
+   "last_checked_at": "2026-11-30T11:39:08Z",
    "countries": [
     "india"
    ],
