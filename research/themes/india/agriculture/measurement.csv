@@ -1,0 +1,3 @@
+indicator_id,indicator,what_it_shows,how,limits,claim_ids
+M1,Farm fire counts,Burning trend,Satellite detection,Misses small and cloud-hidden fires,C067
+M2,Lung function in villages,Health effect,Cohort spirometry,Few studies,C068

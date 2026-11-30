@@ -1,0 +1,3 @@
+barrier_id,barrier,mechanism,evidence_rating,evidence_reason,claim_ids,what_would_change_it,intervention_ids
+B1,Bans shift the cost to workers,Closures cut dust but stop daily wages; compensation misses unregistered workers.,Strong,Court orders and payment eligibility are documented.,C038;C040;C101,Registration and payment tracking for workers.,registration-compensation
+B2,Dust control is not routine,Dust is controlled through emergency bans rather than everyday site rules.,Moderate,City studies show dust's large share.,C014;C065,Everyday site and road dust control.,airshed-management-plans

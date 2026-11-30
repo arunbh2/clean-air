@@ -1,0 +1,3 @@
+indicator_id,indicator,what_it_shows,how,limits,claim_ids
+M1,Kilns converted to cleaner designs,Whether the sector is changing,Department of Environment inventory,Inventories miss kilns,C365
+M2,Fine particles in the firing season near clusters,The air-quality link,Monitors and source studies,Older studies; weather effects,C148

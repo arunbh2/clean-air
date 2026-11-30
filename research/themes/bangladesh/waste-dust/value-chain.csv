@@ -1,0 +1,5 @@
+stage_id,order,stage,who,what_happens_now,where_it_breaks,claim_ids
+activity,1,Activity,"Waste collectors, landfill operators, construction contractors",Waste burned at dumps and roadsides; uncovered construction materials.,Collection gaps and weak site rules.,C277;C372
+emissions,2,Emissions,"Landfills, roadsides, construction sites",Smoke from burning; resuspended dust.,Burning reduces volume cheaply.,C281;C284
+exposure,3,Exposure,"Residents, waste workers, road users",Smoke and dust where people live and work.,Low-income neighbourhoods sit beside dumps.,C280;C373
+controls,4,Rules and controls,"City corporations, Department of Environment",Burning ban; dust rules.,Instructions not followed.,C282

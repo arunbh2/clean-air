@@ -1,0 +1,3 @@
+barrier_id,barrier,mechanism,evidence_rating,evidence_reason,claim_ids,what_would_change_it,intervention_ids
+B1,Ammonia losses are invisible,"Farmers see lost nitrogen as lower yield, not as air pollution.",Limited/mixed,One field study quantifies losses; region-wide synthesis describes the air link.,C371;C236,Fertiliser practices that cut losses while keeping yields.,crop-residue-markets
+B2,Residue doubles as fuel,"Where clean cooking is out of reach, crop residue is burned in homes.",Limited/mixed,Fuel shares show biomass dominance; residue's share is not separated.,C363,Clean cooking access reduces residue burning in homes.,clean-cooking-sustained

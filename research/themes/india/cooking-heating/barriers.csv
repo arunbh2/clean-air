@@ -1,0 +1,3 @@
+barrier_id,barrier,mechanism,evidence_rating,evidence_reason,claim_ids,what_would_change_it,intervention_ids
+B1,Refills are unaffordable,Poor households buy few refills and keep burning biomass.,Strong,National beneficiary data show low refill rates.,C036,Refill support targeted at poor users.,clean-cooking-sustained
+B2,Women decide little about spending,Women's limited say over money constrains refill purchases.,Moderate,Research in two states reports it.,C037,Last-mile supply through women entrepreneurs.,clean-cooking-sustained

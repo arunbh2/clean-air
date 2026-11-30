@@ -1,0 +1,3 @@
+indicator_id,indicator,what_it_shows,how,limits,claim_ids
+M1,Burning incidents at named sites,The burning signal,Fire logs and monitors at landfill edges,Attribution is hard,C179;C281
+M2,Construction sites meeting dust rules,Compliance,Inspections,Self-reporting,C372

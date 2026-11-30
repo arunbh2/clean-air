@@ -1,0 +1,5 @@
+stage_id,order,stage,who,what_happens_now,where_it_breaks,claim_ids
+activity,1,Activity,Bus and truck operators,Old diesel buses and trucks stay in service.,Owners keep running vehicles past their lifespan.,C368;C369
+emissions,2,Emissions,Roads in Dhaka and between cities,Exhaust from old diesel engines.,No routine emission testing at fitness checks.,C235
+exposure,3,Exposure,"Commuters, drivers, roadside workers",People in and beside traffic breathe the most.,Roadside exposure is higher than city averages.,C235
+controls,4,Rules and controls,"BRTA, Department of Environment",Removal deadlines; planned inspection centres and electric buses.,Deadlines have been set repeatedly and not met.,C370;C120

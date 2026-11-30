@@ -1,0 +1,5 @@
+stage_id,order,stage,who,what_happens_now,where_it_breaks,claim_ids
+activity,1,Activity,"Truck, bus and two-wheeler operators",Diesel trucks and buses; growing two-wheeler fleets.,Old diesel vehicles stay in service.,C028
+emissions,2,Emissions,Roads and corridors,Exhaust and resuspended dust.,Shares differ by method and season.,C028;C029
+exposure,3,Exposure,"Drivers, riders, roadside workers",In-vehicle and roadside exposure well above ambient.,Monitors miss on-road exposure.,C031;C099
+controls,4,Rules and controls,CAQM and transport departments,Cleaner bus entry rules.,Enforcement at borders.,C015

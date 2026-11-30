@@ -1,0 +1,16 @@
+# Agriculture: crop burning, fertiliser and manure: India. Thematic edition; every source was published on or before 22 November 2026.
+id: agriculture-india
+theme: agriculture
+title: "Agriculture: crop burning, fertiliser and manure: India"
+country: india
+researched: "30 November 2026"
+researched_iso: "2026-11-30"
+evidence_published_up_to: "22 November 2026"
+claim_ranges: []
+source_ranges: []
+gaps: [G18]
+scope: >-
+  Crop residue burning in Punjab, Haryana and beyond, its health effects, the fall in farm fires, and ammonia from fertiliser that forms particles far from the field.
+chain_caption: "Agriculture: crop burning, fertiliser and manure in India, from activity to exposure. Sources are linked by claim."
+cases_caption: "What has been tried in India, and what may not transfer."
+measure_caption: "Indicators, how each is collected and what each cannot show."

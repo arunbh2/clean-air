@@ -1,0 +1,5 @@
+stage_id,order,stage,who,what_happens_now,where_it_breaks,claim_ids
+activity,1,Activity,"Kilns, small units, power plants",Brick kilns; informal units; coal power.,Small units are missing from inventories.,C073;C066
+emissions,2,Emissions,Industrial clusters,Coal and biomass combustion.,Older designs emit more.,C069;C064
+exposure,3,Exposure,Workers and nearby towns,Workers live on site; towns downwind.,Workers breathe coal dust and heat for months.,C070
+controls,4,Rules and controls,Pollution control boards,Zigzag notifications; continuous monitoring; trading in Surat.,Enforcement uneven.,C059;C248;C015

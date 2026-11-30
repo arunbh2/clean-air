@@ -1,0 +1,3 @@
+barrier_id,barrier,mechanism,evidence_rating,evidence_reason,claim_ids,what_would_change_it,intervention_ids
+B1,Clean fuel is expensive,Imported LPG with thin distribution costs more than biomass that households collect.,Moderate,A data analysis and fuel shares agree that cost is the main barrier; no Bangladesh price study was read.,C362;C363,Targeted support for refills and distribution in rural areas.,clean-cooking-sustained
+B2,Biomass is seen as free and familiar,"Families are used to traditional stoves and food flavours, and may underrate the harm.",Limited/mixed,Reported as a factor in a data analysis and region-wide synthesis.,C362;C241,"Awareness tied to affordable, reliable supply.",clean-cooking-sustained

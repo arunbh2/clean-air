@@ -73,8 +73,10 @@ def check(res, dist):
     for c, t, ow in eds:
         tag = f"{c}/{t}"
         ed = yaml.safe_load(open(os.path.join(ow, "edition.yml"), encoding="utf-8"))
-        for k in ("id", "theme", "title", "country", "researched", "researched_iso", "evidence_published_up_to", "claim_ranges", "source_ranges"):
+        for k in ("id", "theme", "title", "country", "researched", "researched_iso", "evidence_published_up_to"):
             if not ed.get(k): errs.append(f"edition: {tag} edition.yml lacks {k}")
+        for k in ("claim_ranges", "source_ranges"):   # may be empty when an edition draws only on claims already in the register
+            if not isinstance(ed.get(k), list): errs.append(f"edition: {tag} edition.yml lacks {k} (use [] if no new records)")
         if ed.get("country") != c or ed.get("theme") != t: errs.append(f"edition: {tag} edition.yml names {ed.get('country')}/{ed.get('theme')}")
         for g in ed.get("gaps", []) or []:
             if g not in gaps: errs.append(f"edition: {tag} names unknown gap {g}")

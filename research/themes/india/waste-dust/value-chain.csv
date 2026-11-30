@@ -1,0 +1,5 @@
+stage_id,order,stage,who,what_happens_now,where_it_breaks,claim_ids
+activity,1,Activity,"Builders, road agencies, waste handlers","Construction, road works, waste burning.",Rules not applied on site.,C014;C065
+emissions,2,Emissions,"Sites, roads, dumps",Dust and smoke.,Dust dominates coarse particles.,C025;C336
+exposure,3,Exposure,"Construction workers, residents",Dust where people work and live.,Workers lose pay when sites close.,C038;C089
+controls,4,Rules and controls,"GRAP, courts, welfare boards","Bans, compensation from cess.",Compensation only for the registered.,C039;C040;C101

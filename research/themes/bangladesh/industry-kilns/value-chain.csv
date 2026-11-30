@@ -1,0 +1,5 @@
+stage_id,order,stage,who,what_happens_now,where_it_breaks,claim_ids
+activity,1,Activity,Brick kilns and small industry around cities,"About 8,000 kilns operate, most in the dry season.",Demand for bricks keeps rising with construction.,C365
+emissions,2,Emissions,Kiln clusters,Coal and biomass burned in older kiln designs.,Older designs emit far more than cleaner ones.,C244;C148
+exposure,3,Exposure,Dhaka and nearby towns,Smoke drifts into cities in the firing season.,Clusters sit close to dense populations.,C148;C234
+controls,4,Rules and controls,Department of Environment,Closures of kilns lacking documents; a target for hollow blocks.,Closures and block targets have outpaced alternatives.,C366;C367
