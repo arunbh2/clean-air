@@ -17,7 +17,7 @@
 <dt>Works in</dt><dd>{% for c in o._countries %}{{ cname(c) }}{% if not loop.last %}, {% endif %}{% endfor %}{% if o.places %}<br><span class="muted">{{ o.places }}</span>{% endif %}</dd>
 <dt>Public website</dt><dd>{% if o.website %}<a href="{{ o.website }}" rel="noopener noreferrer external">{{ o.website|replace('https://','')|trim('/') }} <span class="muted">(external site)</span></a>{% else %}Not listed{% endif %}</dd>
 <dt>Status</dt><dd>{{ o.record_status or o.status_at_cutoff }}{% if o.activity_period %} · {{ o.activity_period }}{% endif %}</dd>
-<dt>Evidence cutoff</dt><dd>{{ CUTOFF }} · record last checked {{ o.date_last_checked }}</dd>
+<dt>Record checked</dt><dd>{{ o.date_last_checked }}</dd>
 {% if o.aliases %}<dt>Also known as</dt><dd>{{ o.aliases }}</dd>{% endif %}
 </dl>
 </section>
@@ -50,7 +50,7 @@
 {% if o.funder_id %}<p class="sans"><a href="../funders/{{ o.funder_id }}.html">Funder profile in the Funding Atlas</a></p>{% endif %}
 {% if o.org_id in BOC_NAMED_BY %}<p class="sans small"><strong>Named in the World Bank's 2025 book</strong> (p. {{ BOC_NAMED_BY[o.org_id].printed_page }}): {{ BOC_NAMED_BY[o.org_id].role_in_report }}. A mention is not a partnership, funding link or endorsement. <a href="../../evidence/breath-of-change.html#org-h">Details</a>.</p>{% endif %}
 {% if o.partners %}<p><strong>Partners named in sources:</strong> {{ o.partners }}</p>{% endif %}
-{% if o.funding_where_public %}<p><strong>Funding noted in the first edition:</strong> {{ o.funding_where_public }}</p>{% endif %}
+{% if o.funding_where_public %}<p><strong>Funding noted:</strong> {{ o.funding_where_public }}</p>{% endif %}
 </section>
 
 <section aria-labelledby="s7" class="section-rule"><h2 id="s7">What changed, and how do we know?</h2>
@@ -81,6 +81,6 @@
 {{ sig_list(SIG_BY_ORG_NAMED.get(o.org_id, []), rel, "Named in recent titles", "Records whose title names this organisation. A mention is not a partnership, a funding relationship or an endorsement.", "signals/index.html", 5, "sig-named") }}
 <section aria-labelledby="s10" class="section-rule"><h2 id="s10">Sources and record history</h2>
 <ol class="sources small">{% for s in o._sources %}<li id="src-{{ s.source_id }}"><a href="{{ rel }}evidence/sources.html#{{ s.source_id }}">{{ s.source_id }}</a> <cite>{{ s.title }}</cite>. {{ s.publisher or s.author_org }}, {{ s.pub_date }}. <span class="muted">{{ s.source_type }}; {{ s.access_status }}; accessed {{ s.accessed }}.</span> <a href="{{ s.url }}" rel="noopener noreferrer external">Open source<span class="visually-hidden"> {{ s.source_id }}</span> (external)</a></li>{% endfor %}</ol>
-<p class="muted small">Record added: {{ o.record_origin }} · last checked {{ o.date_last_checked }} · research cutoff {{ CUTOFF }}. Inclusion does not imply endorsement. To correct this record, see <a href="{{ rel }}about/corrections.html">corrections</a>.</p>
+<p class="muted small">Last checked {{ o.date_last_checked }}. Inclusion does not imply endorsement. To correct this record, see <a href="{{ rel }}about/corrections.html">corrections</a>.</p>
 </section>
 {% endblock %}

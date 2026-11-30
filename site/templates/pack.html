@@ -7,7 +7,7 @@
 <div class="prose simple-answer">{{ answer_html|safe }}</div>
 {% if pk.audience_note %}<p class="layer-meta">{{ pk.audience_note }}</p>{% endif %}
 </section>
-<p class="muted sans small">Same content as <a href="{{ pk.pack_id.split('/')[1] }}.md">Markdown</a> and <a href="{{ pk.pack_id.split('/')[1] }}.json">JSON</a>. Research cutoff {{ CUTOFF }}. Not medical or investment advice. Inclusion is not endorsement, and nothing here is a ranking.</p>
+<p class="muted sans small">Same content as <a href="{{ pk.pack_id.split('/')[1] }}.md">Markdown</a> and <a href="{{ pk.pack_id.split('/')[1] }}.json">JSON</a>. Not medical or investment advice. Inclusion is not endorsement, and nothing here is a ranking.</p>
 
 <section aria-labelledby="pk-known" class="section-rule"><h2 id="pk-known">What is known</h2>
 {% if pk.known %}<ul class="activities">{% for c in pk.known %}<li>{{ c.text }} {{ c.claim_id|claims(rel)|safe }}<br><span class="sans small muted">{{ c.place }}{% if c.period %}, {{ c.period }}{% endif %} · {{ c.provenance }} · {{ c.verification_label }} · sources: {% for s in c.source_ids %}<a class="src-link" href="{{ rel }}evidence/sources.html#{{ s }}">{{ s }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</span></li>{% endfor %}</ul>

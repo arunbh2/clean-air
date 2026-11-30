@@ -3,7 +3,7 @@
 <h1>Every link as text</h1>
 <section class="layer simple" aria-labelledby="in-short"><h2 id="in-short" class="layer-label">In short</h2>
 <p class="simple-answer">This page lists all {{ G.counts.nodes }} parts of the systems map and all {{ G.counts.edges }} connections, in the same order as the map, with the evidence for each. {{ G.counts.measured_edges }} connections rest on cited claims; {{ G.counts.hypothesis_edges }} are reasoned hypotheses that have not been measured.</p>
-<p class="layer-meta">Back to the <a href="index.html">interactive map</a> · <a href="loops/index.html">loops</a> · <a href="levers/index.html">levers</a> · <a href="data/graph.json">data (JSON)</a>. Research cutoff {{ CUTOFF }}.</p></section>
+<p class="layer-meta">Back to the <a href="index.html">interactive map</a> · <a href="loops/index.html">loops</a> · <a href="levers/index.html">levers</a> · <a href="data/graph.json">data (JSON)</a>.</p></section>
 <nav class="toc" aria-label="Contents"><ul>{% for lay, label in SM_LAYER.items() %}<li><a href="#layer-{{ lay }}">{{ label }}</a></li>{% endfor %}</ul></nav>
 {% for lay, label in SM_LAYER.items() %}
 <section aria-labelledby="layer-{{ lay }}" class="section-rule"><h2 id="layer-{{ lay }}">{{ label }}</h2>

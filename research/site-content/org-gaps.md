@@ -26,7 +26,7 @@ Citizens in Jakarta won a ruling that seven officials were negligent, upheld in 
 
 ## Places we could not document
 
-Lao PDR, Myanmar and Timor-Leste have no verified organisation-level records in this edition. Singapore and Cambodia are thin: in Cambodia only one rice-straw project is listed, and its source could not be read in full. Paediatric associations in Nepal are named only as grant partners [C171], and a UN-supported "State of the Air in India" assessment is known here only from a grant listing [C172]. The full list of leads we reviewed and why each was or was not published is in the candidate log.
+Lao PDR, Myanmar and Timor-Leste have no verified organisation-level records. Singapore and Cambodia are thin: in Cambodia only one rice-straw project is listed, and its source could not be read in full. Paediatric associations in Nepal are named only as grant partners [C171], and a UN-supported "State of the Air in India" assessment is known here only from a grant listing [C172]. The full list of leads we reviewed and why each was or was not published is in the candidate log.
 
 ## Blocked sources
 

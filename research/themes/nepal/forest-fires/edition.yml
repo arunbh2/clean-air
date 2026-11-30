@@ -1,0 +1,16 @@
+# Forest and land fires: Nepal. Thematic edition; every source was published on or before 22 November 2026.
+id: forest-fires-nepal
+theme: forest-fires
+title: "Forest and land fires: Nepal"
+country: nepal
+researched: "30 November 2026"
+researched_iso: "2026-11-30"
+evidence_published_up_to: "22 November 2026"
+claim_ranges: ["C410-C416","C422-C423"]
+source_ranges: ["S275-S280"]
+gaps: []
+scope: >-
+  Spring forest fires in Nepal's hills and the Chure range: how they set records, how their smoke fills the Kathmandu Valley, and what it takes to fight them.
+chain_caption: "Forest and land fires in Nepal, from activity to exposure. Sources are linked by claim."
+cases_caption: "What has been tried in Nepal, and what may not transfer."
+measure_caption: "Indicators, how each is collected and what each cannot show."

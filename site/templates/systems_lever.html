@@ -4,7 +4,7 @@
 <h1>{{ l._name }}</h1>
 <section class="layer simple" aria-labelledby="in-short"><h2 id="in-short" class="layer-label">In short</h2>
 <p class="simple-answer">{{ l.could_change }}</p>
-<p class="layer-meta"><strong>Evidence that it works:</strong> {{ l._rating }}. {{ l._reason }} <strong>Recommendation in this edition:</strong> {{ l._rec }}. Full assessment: <a href="../../what-works/{{ l.lever_id }}.html">what works</a>.</p></section>
+<p class="layer-meta"><strong>Evidence that it works:</strong> {{ l._rating }}. {{ l._reason }} <strong>Recommendation:</strong> {{ l._rec }}. Full assessment: <a href="../../what-works/{{ l.lever_id }}.html">what works</a>.</p></section>
 <section aria-labelledby="s1" class="section-rule"><h2 id="s1">1. The connection it targets</h2>
 <ul>{% for t in l._targets %}{% set e = SM_EDGE_BY[t] %}<li><a href="../links.html#{{ t }}">{{ t }}</a>: {{ SM_NODE_BY[e.from].label }} → {{ SM_NODE_BY[e.to].label }}. {{ e.mechanism }} <span class="sans small">Evidence the connection exists: {{ e.strength }}.</span></li>{% endfor %}</ul></section>
 <section aria-labelledby="s2" class="section-rule"><h2 id="s2">2. What changes in practice</h2>

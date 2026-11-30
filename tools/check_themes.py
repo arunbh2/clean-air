@@ -9,7 +9,8 @@ Rule families:
              read, has a located passage
   data       value chain, barriers, measurement and cases tables have their columns; barrier ratings use the four labels;
              every intervention a barrier points to exists in interventions.csv
-  pages      every organic waste page has a short answer and an evidence limit, is built, and states the edition date
+  pages      every organic waste page has a short answer and an evidence limit, is built, links to its method page, and (owner decision, 30 November 2026)
+             shows no dated research-cutoff or researched-on line
   voice      no generated page speaks as an applicant or fundraiser ("we propose", "our project", "this proposal" and the like)
              and organic waste pages promise no outcomes ("will eliminate", "guarantees", "proven to")
 """
@@ -117,7 +118,10 @@ def check(res, dist):
             for pg, _ in reg["themes"][t]["pages"]:
                 f = os.path.join(dist, "places", c, t, pg + ".html")
                 if not os.path.exists(f): errs.append(f"pages: places/{c}/{t}/{pg}.html not built"); continue
-                if f"researched {ed.get('researched', '')}" not in open(f, encoding="utf-8").read(): errs.append(f"pages: {c}/{t}/{pg}.html does not state the edition date")
+                txt_ = open(f, encoding="utf-8").read()
+                if "method.html" not in txt_: errs.append(f"pages: {c}/{t}/{pg}.html does not link to its method page")
+                if re.search(r"(?i)research cutoff|researched (on )?\d{1,2} \w+ \d{4}", re.sub(r"<[^>]+>", " ", txt_)):
+                    errs.append(f"pages: {c}/{t}/{pg}.html shows a dated cutoff or researched-on line (owner decision: not shown on pages)")
     if dist and os.path.isdir(dist):
         for f in glob.glob(os.path.join(dist, "**", "*.html"), recursive=True) + glob.glob(os.path.join(dist, "**", "*.md"), recursive=True):
             t_ = open(f, encoding="utf-8", errors="ignore").read()

@@ -3,13 +3,13 @@ id: decision-brief
 title: "Shared air, unequal costs: decision brief"
 nav: support
 order: 0
-summary: Where philanthropy can improve health and livelihood security in India's air pollution crisis, on evidence to 22 November 2026.
+summary: Where philanthropy can improve health and livelihood security in India's air pollution crisis.
 ---
 
 # Shared air, unequal costs
 
 ### Where philanthropy can improve health and livelihood security in India
-**Decision brief · Research cutoff 22 November 2026**
+**Decision brief**
 
 ## Core judgement
 

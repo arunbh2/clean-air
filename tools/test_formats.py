@@ -3,7 +3,7 @@
 Run: python3 tools/test_formats.py [dist]
 
 For each worked question (packs/questions/*), the HTML page, its Markdown mirror and its JSON must carry the
-same claim IDs, claim texts, verification labels, amounts, funding stages, caveats and cutoff, and those values
+same claim IDs, claim texts, verification labels, amounts, funding stages, caveats, and (Markdown and JSON only) cutoff, and those values
 must equal the canonical exports (downloads/data/claims.json, organisations-atlas.json) and the funding-record
 page a human would reach. Any drift fails the test.
 """
@@ -65,8 +65,9 @@ def run(dist):
             if f["stage_in_source"] != canon["commitment_or_disbursement"]: errs.append(f"{d}: {f['flow_id']} stage differs from atlas export")
             for label, txt in (("HTML", h), ("Markdown", m)):
                 if norm(f["amount_text"]) not in txt: errs.append(f"{d}: {f['flow_id']} amount text missing from {label}")
+        # Owner decision (30 November 2026): HTML pages show no dated cutoff; the cutoff stays in Markdown front matter and JSON.
+        if "2026-11-22" not in m: errs.append(f"{d}: cutoff missing from Markdown front matter")
         for label, txt in (("HTML", h), ("Markdown", m)):
-            if "22 November 2026" not in txt and "2026-11-22" not in txt: errs.append(f"{d}: cutoff missing from {label}")
             hit = RANKING.search(txt)
             if hit: errs.append(f"{d}: ranking language in {label}: '{hit.group(0)}'")
         if j["research_cutoff"] != "2026-11-22": errs.append(f"{d}: JSON cutoff wrong")

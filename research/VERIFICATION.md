@@ -1,6 +1,6 @@
 # Phase 2: source verification
 
-Verification run: 22 November 2026 · Research cutoff: 22 November 2026
+Verification record
 
 ## What was done
 
@@ -57,9 +57,9 @@ python3 research/analysis/verify.py
 
 The script keeps the manual verdict, action and note columns from earlier runs. New or changed claims need a fresh manual review.
 
-## Expansion verification (regional edition, same cutoff)
+## Expansion verification (regional records)
 
-Run on 22 November 2026 after the regional expansion added `S069`–`S110` and `C111`–`C153`.
+Run after the regional expansion added `S069`–`S110` and `C111`–`C153`.
 
 | | Count |
 |---|---|
@@ -77,7 +77,7 @@ Run on 22 November 2026 after the regional expansion added `S069`–`S110` and `
 - **Correction.** C152 was corrected from 59% to 58.7%, the figure stated in the abstract.
 - **Funding records** (`programmes.csv`) cite the same sources as their claims. Amounts appear only where a primary record states them. The validator rejects an amount that rests on a search snippet.
 
-## Organisations atlas verification (same cutoff)
+## Organisations atlas verification
 
 Run on 23 November 2026 after the atlas added `S111`–`S180` and `C154`–`C222`.
 

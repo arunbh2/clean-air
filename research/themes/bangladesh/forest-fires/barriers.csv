@@ -1,0 +1,4 @@
+barrier_id,barrier,mechanism,evidence_rating,evidence_reason,claim_ids,what_would_change_it,intervention_ids
+B1,Fire is built into land use,Shifting cultivation and grazing use fire.,Moderate,A peer-reviewed satellite study.,C420,Land-use support that reduces burning.,worker-community-voice
+B2,The mangroves are drying,Silted creeks leave dry forest floors.,Limited/mixed,News reports citing officials and experts.,C418;C419,Re-excavating canals and creeks.,airshed-management-plans
+B3,Smoke is not measured,"Without monitoring, the health effect is unknown.",No adequate evidence found,No Bangladesh study of fire smoke exposure was found.,C410,Monitoring in hill districts during the fire season.,community-led-monitoring

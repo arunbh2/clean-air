@@ -140,7 +140,7 @@ def html_to_markdown(html_text, page_path, base, meta):
             "---", ""]
     if not re.search(r"^# ", body, re.M):
         head.append(f"# {meta['title']}\n")
-    foot = ["", "---", f"Markdown mirror of {meta['html_url']}. Research cutoff: {meta['cutoff']}. "
+    foot = ["", "---", f"Markdown mirror of {meta['html_url']}. "
             "Inclusion of an organisation does not imply endorsement. Not medical or investment advice. "
             f"Corrections: {base}about/corrections.html"]
     return "\n".join(head) + body + "\n" + "\n".join(foot) + "\n"

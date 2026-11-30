@@ -50,4 +50,4 @@ Clean Air Fund is the most visible dedicated funder in the reviewed material. It
 5. **Workers rarely take part in decisions.** The government's NCAP summary reviewed here reports on emissions, monitoring and funds but not on livelihoods or affected workers [C012]. Women workers fear raising pollution at work [C089].
 6. **Recurring services have identifiable owners.** Welfare boards (compensation), education departments (schools), municipal employers (sanitation workers), DUSIB (shelters) and state health departments all have legal or administrative responsibility. A grant that strengthens their delivery can outlast itself. A grant that replaces them cannot.
 
-No organisation was contacted for this study. Activities are as publicly reported at the cutoff.
+No organisation was contacted for this study. Activities are as publicly reported when checked.

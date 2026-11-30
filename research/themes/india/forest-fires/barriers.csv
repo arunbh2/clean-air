@@ -1,0 +1,4 @@
+barrier_id,barrier,mechanism,evidence_rating,evidence_reason,claim_ids,what_would_change_it,intervention_ids
+B1,Fire crews are seasonal and under-equipped,Daily-wage guards without equipment or timely pay cannot hold fire lines.,Limited/mixed,One state's guards reported in the press.,C408,"Paid, equipped community fire crews.",worker-community-voice;airshed-management-plans
+B2,Alerts arrive faster than response,"Satellite alerts reach departments several times a day, but response depends on crews on the ground.",Limited/mixed,Alert frequency is documented; response times were not found.,C405;C408,Linking alerts to staffed response.,airshed-management-plans
+B3,Fire risk is rising,More forest is rated fire-prone as conditions dry.,Moderate,Two national assessments and a research institute agree.,C406;C407,Fire planning in the most fire-prone districts.,airshed-management-plans

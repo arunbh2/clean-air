@@ -1,0 +1,16 @@
+# Forest and land fires: Indonesia. Thematic edition; every source was published on or before 22 November 2026.
+id: forest-fires-indonesia
+theme: forest-fires
+title: "Forest and land fires: Indonesia"
+country: indonesia
+researched: "30 November 2026"
+researched_iso: "2026-11-30"
+evidence_published_up_to: "22 November 2026"
+claim_ranges: ["C417-C417"]
+source_ranges: ["S281-S281"]
+gaps: []
+scope: >-
+  Peat and forest fires in Sumatra and Kalimantan: why peat smoke lasts for weeks, the 2015 haze, and the regional response.
+chain_caption: "Forest and land fires in Indonesia, from activity to exposure. Sources are linked by claim."
+cases_caption: "What has been tried in Indonesia, and what may not transfer."
+measure_caption: "Indicators, how each is collected and what each cannot show."

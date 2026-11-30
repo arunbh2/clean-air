@@ -4,7 +4,7 @@ title: "Thailand: a citizen draft becomes a national bill"
 country: thailand
 orgs: [thailand-can, chiang-mai-breath-council]
 projects: [J019]
-summary: "A citizen network's draft helped bring a clean-air bill to parliament. At the cutoff it had passed the House but was not law."
+summary: "A citizen network's draft helped bring a clean-air bill to parliament. When last checked it had passed the House but was not law."
 ---
 ## The problem in everyday language
 
@@ -24,7 +24,7 @@ Funding for the network's drafting is not documented in the sources read.
 
 ## What evidence of change exists
 
-A legislative process is documented. No source read shows the law enacted by 22 November 2026, so there is nothing yet to enforce.
+A legislative process is documented. No source read shows the law enacted, so there is nothing yet to enforce.
 
 ## What remains uncertain
 

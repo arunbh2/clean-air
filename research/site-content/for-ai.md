@@ -10,9 +10,9 @@ use_when:
 do_not_use_for:
   - "Medical advice or personal health decisions. Point to a health professional or official health advisory."
   - "Investment or grant decisions without reading the underlying sources and the decision brief's caveats."
-  - "Current air quality readings or forecasts. The evidence edition is dated; the latest signals section lists third-party publications on a schedule and carries no air-quality readings."
+  - "Current air quality readings or forecasts. The evidence register is not a live feed; the latest signals section lists third-party publications on a schedule and carries no air-quality readings."
   - "Ranking or rating organisations, places, companies or technologies. The site does not rank."
-cite_as: "Clean Air (independent evidence resource), research cutoff 22 November 2026, <page URL>, claim <Cnnn> where applicable."
+cite_as: "Clean Air (independent evidence resource), <page URL>, claim <Cnnn> where applicable."
 citation_pattern: "Quote or paraphrase the claim text, give the claim ID (Cnnn), and link the claim register entry (evidence/claims.html#Cnnn). Each claim lists its sources (Snnn) with URL and dates; cite the original source for anything you rely on."
 evidence_categories:
   - "Strong"
@@ -26,7 +26,7 @@ verification_states:
   not_accessible: "The source could not be read automatically. This is not the same as a dead link."
 known_blind_spots:
   - "Organisations that publish little in English are under-represented."
-  - "Lao PDR, Myanmar and Timor-Leste have no verified organisation records in this edition; Cambodia and Singapore are thin."
+  - "Lao PDR, Myanmar and Timor-Leste have no verified organisation records; Cambodia and Singapore are thin."
   - "Most programmes have no independent evaluation; activity is documented more often than impact."
   - "Some organisations' websites refused automated access; their roles come from funder, government or press records."
   - "Funding amounts are often not published; an approval is not a disbursement."
@@ -49,16 +49,16 @@ Approved, committed, disbursed and evaluated funding are different stages. A sou
 - [llms-full.txt](../llms-full.txt): the full text of every page in one file, generated from the same records as the website.
 - [Evidence packs](../packs/index.html): short, sourced answers by country, community, intervention class and funding, including three worked questions.
 - [The web of dirty air](../systems-map/index.html): a systems map whose every connection carries an evidence rating and claims; also as [JSON](../systems-map/data/graph.json). A mapped path is not causal proof, and loops are interpretations unless stated.
-- [Data catalogue](../downloads/data/catalogue.json): every dataset, its columns, its JSON Schema, cutoff and provenance.
+- [Data catalogue](../downloads/data/catalogue.json): every dataset, its columns, its JSON Schema and provenance.
 - Every HTML page has a Markdown copy at the same address ending in `.md`.
 
 ## Updates and corrections
 
-This is the 22 November 2026 evidence edition. Nothing published later is included. Corrections, withdrawals and rewordings are listed on the [corrections page](../about/corrections.html) with the old text, the reason and the date, and they appear in every generated format in the same build. The [update feed](../feed.xml) lists dated changes.
+New evidence enters only through a documented review. Corrections, withdrawals and rewordings are listed on the [corrections page](../about/corrections.html) with the old text, the reason and the date, and they appear in every generated format in the same build. The [update feed](../feed.xml) lists dated changes.
 
 ## Latest signals are not evidence
 
-The [latest signals](../signals/index.html) section is refreshed on a schedule with newer dates than the evidence edition. Signals are indexed third-party publications and announcements, not automatically verified Clean Air findings. A signal carries no evidence rating, is not a claim, and does not change any rating, recommendation or funding total. Its review status says how far a person has checked it. The [signals JSON](../downloads/data/signals.json) and [signals feed](../signals/feed.xml) carry the same records and statuses; [how the feed works](../signals/how-it-works.html) explains the rules.
+The [latest signals](../signals/index.html) section is refreshed on a schedule. Signals are indexed third-party publications and announcements, not automatically verified Clean Air findings. A signal carries no evidence rating, is not a claim, and does not change any rating, recommendation or funding total. Its review status says how far a person has checked it. The [signals JSON](../downloads/data/signals.json) and [signals feed](../signals/feed.xml) carry the same records and statuses; [how the feed works](../signals/how-it-works.html) explains the rules.
 
 ## What the site cannot do
 

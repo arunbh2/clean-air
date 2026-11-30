@@ -3,7 +3,7 @@
 <section class="hero">
   <h1>{{ home.headline }}</h1>
   <p class="lede">{{ home.lede }}</p>
-  <p class="cutoff">Evidence to {{ CUTOFF }} · South and Southeast Asia, country by country and source by source</p>
+  <p class="cutoff">South and Southeast Asia, country by country and source by source</p>
   <div class="entry-grid">
     {% for e in home.entry_points %}
     <a class="entry" href="{{ e.href }}"><strong>{{ e.label }}</strong><span>{{ e.text }}</span></a>
@@ -71,10 +71,10 @@
     <p class="sans"><a href="people/index.html">All communities</a> · <a href="support/index.html">Where support could make a difference</a></p>
   </div>
 </section>
-{{ sig_list(SIG_TIMELINE, rel, "Latest signals", "New third-party records found by the scheduled feed, last refreshed " ~ sig_stamp(SIG_LAST) ~ ". Source records, not reviewed evidence; the evidence edition is dated " ~ CUTOFF ~ ".", "signals/index.html", 3, "home-signals") }}
+{{ sig_list(SIG_TIMELINE, rel, "Latest signals", "New third-party records found by the scheduled feed, last refreshed " ~ sig_stamp(SIG_LAST) ~ ". Source records, not reviewed evidence; they do not change the evidence or its ratings.", "signals/index.html", 3, "home-signals") }}
 <section class="section-rule" aria-labelledby="updates"><div>
-  <h2 id="updates">Evidence edition and corrections</h2>
-  <p class="measure">This is the 22 November 2026 evidence edition. Every claim is listed in the <a href="evidence/claims.html">claim register</a>; coverage and open tasks are on the <a href="evidence/coverage.html">coverage page</a>. Found an error? See <a href="about/corrections.html">corrections</a>.</p>
+  <h2 id="updates">Evidence and corrections</h2>
+  <p class="measure">Every claim is listed in the <a href="evidence/claims.html">claim register</a>; coverage and open tasks are on the <a href="evidence/coverage.html">coverage page</a>. Found an error? See <a href="about/corrections.html">corrections</a>.</p>
   </div>
 </section>
 {% endblock %}

@@ -4,7 +4,7 @@
 {% if fm.answer %}<section class="layer simple" aria-labelledby="in-short"><h2 id="in-short" class="layer-label">In short</h2>
 <p class="simple-answer">{{ fm.answer|md(rel)|safe }}</p>
 {% if fm.limit %}<p class="layer-meta"><strong>Evidence limit:</strong> {{ fm.limit }}</p>{% endif %}
-<p class="layer-meta sans small">Draws on the World Bank's <a href="{{ rel }}evidence/breath-of-change.html">A Breath of Change</a> (2025), read through Clean Air's evidence standards. Research cutoff {{ CUTOFF }}.</p></section>{% endif %}
+<p class="layer-meta sans small">Draws on the World Bank's <a href="{{ rel }}evidence/breath-of-change.html">A Breath of Change</a> (2025), read through Clean Air's evidence standards.</p></section>{% endif %}
 {% if kind == 'origins' %}<div class="prose">{{ body_html|safe }}</div>
 {% for metric, cap in [('geographic origin', 'Where did this pollution originate? (share of annual average PM2.5 by place of origin)'), ('emitting sector', 'Which activities contribute most? (share of PM2.5 exposure by sector)')] %}
 <section aria-labelledby="t-{{ loop.index }}" class="section-rule"><h2 id="t-{{ loop.index }}">{{ cap.split(' (')[0] }}</h2>

@@ -3,12 +3,12 @@ id: method
 title: "How this study was done"
 nav: evidence
 order: 0
-summary: "Desk research to a 22 November 2026 cutoff, organised around five funding decisions, with every claim traced to a source and every rating explained."
+summary: "Desk research organised around five funding decisions, with every claim traced to a source and every rating explained."
 ---
 
 # How this study was done
 
-**Research cutoff: 22 November 2026.** Evidence published after this date is out of scope. The 2026–27 winter season was under way at the cutoff, so current-season figures are partial. Seasonal and long-term figures use the most recent complete periods available in each source.
+Current-season figures are partial where a winter season was still under way when sources were read. Seasonal and long-term figures use the most recent complete periods available in each source.
 
 ## The question
 
@@ -71,7 +71,7 @@ The Indian Air Quality Index (AQI), pollutant concentrations, exposure duration 
 ## Limitations
 
 - Earnings evidence for informal workers is thin. The study records gaps instead of filling them with national aggregates.
-- Several important documents were read only as abstracts or summaries. Examples are the full Delhi schools trial paper (not yet published at the cutoff) and the HAPIN trial papers.
+- Several important documents were read only as abstracts or summaries. Examples are the full Delhi schools trial paper (not yet published when read) and the HAPIN trial papers.
 - Hindi and other local-language sources were searched only lightly. This is a known gap.
 - Organisational reporting is used for what organisations say they do. It is not used to establish outcomes.
 - Phase 2 of this work will re-fetch every cited URL and flag anything unreachable or unsupported.

@@ -7,7 +7,7 @@ summary: What the feed collects, how records are chosen, what the dates mean, an
 
 Latest signals is a discovery layer. Twice a day a scheduled job reads a short list of tested feeds and public research indexes, keeps the records that are about air pollution in India, South Asia or Southeast Asia, removes duplicates and publishes them here with a link to the original source.
 
-A signal is an indexed third-party publication or announcement. It is not a verified Clean Air finding. A news report, a press release, a new paper or a funding announcement in this feed has not been assessed by Clean Air, carries no evidence rating, and does not change the research edition, the claim register, any evidence rating or any funding total. The research edition stays dated 22 November 2026; this feed has its own, later dates.
+A signal is an indexed third-party publication or announcement. It is not a verified Clean Air finding. A news report, a press release, a new paper or a funding announcement in this feed has not been assessed by Clean Air, carries no evidence rating, and does not change the claim register, any evidence rating or any funding total.
 
 ## How records are chosen
 
@@ -43,7 +43,7 @@ Every record starts as **source record, not assessed**. A curator can move it fo
 1. **Details checked:** title, date and publisher confirmed against the source.
 2. **Reviewed by Clean Air:** a reviewer has read the source. Only now can a "Why it may matter" note appear, labelled as Clean Air's interpretation and linked to the material it rests on, or a summary of what a study actually tested.
 3. **Proposed for the evidence register:** a new claim or an amendment is drafted through the normal research process, with a located passage.
-4. **Linked to the evidence register:** allowed only when a claim in a dated research edition cites this source. The feed cannot create a claim or change a rating.
+4. **Linked to the evidence register:** allowed only when a reviewed claim in the register cites this source. The feed cannot create a claim or change a rating.
 
 **How reviews work.** Every review follows the same rules: the source is read before any note is written, each note records what it rests on, and no review can create a claim or change a rating.
 

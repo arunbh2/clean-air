@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% block content %}
 <h1>Coverage and quality</h1>
-<p class="finding">What this 22 November 2026 edition covers, how well it is sourced, and what remains open. Generated from the research files at build time.</p>
+<p class="finding">What the evidence base covers, how well it is sourced, and what remains open. Generated from the research files at build time.</p>
 <div class="table-wrap"><table><caption>Records</caption><tbody>
 <tr><th scope="row">Claims</th><td class="num">{{ cov.claims }}</td><td>{{ cov.claims_read }} read in source; {{ cov.claims_prov|length }} provisional; {{ cov.verified }} confirmed in the verification pass</td></tr>
 <tr><th scope="row">Sources</th><td class="num">{{ cov.sources }}</td><td>{% for k, v in cov.src_access.most_common() %}{{ k }}: {{ v }}{% if not loop.last %}; {% endif %}{% endfor %}</td></tr>
@@ -18,5 +18,5 @@
 <h3>Funding records without a published amount</h3><ul class="sans">{% for p in cov.prog_noamt %}<li><a href="../organisations/funding/{{ p.programme_id|lower }}.html">{{ p.programme_id }}</a>: {{ p.title }}</li>{% endfor %}</ul>
 <h3>Funders named in the brief but not verified</h3><ul class="sans">{% for f in cov.funder_queue %}<li>{{ f.name }}</li>{% endfor %}</ul>
 <h3>Country dossiers by review date</h3><ul class="sans">{% for c in countries %}<li>{{ c.name }}: {{ c.coverage_status }} (reviewed {{ c.last_reviewed }})</li>{% endfor %}</ul>
-<p class="label-note">All sources, including those added in the regional expansion, were re-fetched and every claim reviewed on 22 November 2026. See the <a href="verification.html">verification record</a>.</p>
+<p class="label-note">All sources, including those added in the regional expansion, were re-fetched and every claim reviewed. See the <a href="verification.html">verification record</a>.</p>
 {% endblock %}

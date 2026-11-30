@@ -1,0 +1,16 @@
+# Forest and land fires: Bangladesh. Thematic edition; every source was published on or before 22 November 2026.
+id: forest-fires-bangladesh
+theme: forest-fires
+title: "Forest and land fires: Bangladesh"
+country: bangladesh
+researched: "30 November 2026"
+researched_iso: "2026-11-30"
+evidence_published_up_to: "22 November 2026"
+claim_ranges: ["C418-C420"]
+source_ranges: ["S282-S284"]
+gaps: []
+scope: >-
+  Fires in the Chittagong Hill Tracts and the Sundarbans mangroves: what starts them, when they peak, and what is known about the smoke.
+chain_caption: "Forest and land fires in Bangladesh, from activity to exposure. Sources are linked by claim."
+cases_caption: "What has been tried in Bangladesh, and what may not transfer."
+measure_caption: "Indicators, how each is collected and what each cannot show."

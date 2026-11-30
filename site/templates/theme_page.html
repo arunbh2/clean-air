@@ -5,7 +5,7 @@
 <section class="layer simple" aria-labelledby="in-short"><h2 id="in-short" class="layer-label">In short</h2>
 <p class="simple-answer">{{ fm.answer|md(rel)|safe }}</p>
 {% if fm.limit %}<p class="layer-meta"><strong>Evidence limit:</strong> {{ fm.limit }}</p>{% endif %}
-<p class="layer-meta sans small">Thematic edition researched {{ ed.researched }}; every source was published on or before the research cutoff of {{ CUTOFF }}. <a href="{{ base }}method.html">Method and edition</a>.</p></section>
+<p class="layer-meta sans small"><a href="{{ base }}method.html">How this section was researched</a>.</p></section>
 <nav class="sans small" aria-label="{{ ed._theme.short }} section"><ul class="inline-list">{% for s, l in ed._nav %}<li>{% if s == kind %}<strong aria-current="page">{{ l }}</strong>{% else %}<a href="{{ base }}{{ s }}.html">{{ l }}</a>{% endif %}</li>{% endfor %}</ul></nav>
 <div class="prose">{{ body_html|safe }}</div>
 {% set dl = rel ~ "downloads/data/themes-" ~ ed.country ~ "-" ~ ed.theme ~ "-" %}

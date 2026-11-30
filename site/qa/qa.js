@@ -30,7 +30,7 @@ const fail = []; const pass = (name, ok, detail = '') => { results.functional.pu
       ids: [...document.querySelectorAll('[id]')].map(e => e.id),
       links: [...document.querySelectorAll('a[href]')].map(a => a.getAttribute('href')),
       res: [...document.querySelectorAll('img[src],script[src],link[rel=stylesheet],link[rel=icon]')].map(e => e.getAttribute('src') || e.getAttribute('href')),
-      cutoff: document.body.innerText.includes('22 November 2026'),
+      cutoff: !/research cutoff|evidence to 22 November|researched (on )?\d{1,2} \w+ \d{4}/i.test(document.body.innerText),
       logoName: (document.querySelector('a.brand') || {}).getAttribute ? document.querySelector('a.brand').getAttribute('aria-label') : null,
       h1: document.querySelectorAll('h1').length,
     }));
@@ -52,7 +52,8 @@ const fail = []; const pass = (name, ok, detail = '') => { results.functional.pu
     for (const src of results[p].res) if (/^https?:/.test(src)) results.weight.externalResources = (results.weight.externalResources || []).concat([p + ' -> ' + src]);
   }
   // 3. functional checks
-  pass('every page shows the research cutoff', pages.filter(p => p !== '404.html').every(p => results[p].cutoff));
+  // Owner decision (30 November 2026): pages show no dated research-cutoff line; the cutoff stays in metadata.
+  pass('no page shows a dated research-cutoff line', pages.filter(p => p !== '404.html').every(p => results[p].cutoff));
   pass('every page has exactly one h1', pages.every(p => results[p].h1 === 1), pages.filter(p => results[p].h1 !== 1).join(', '));
   pass('home logo link named "Clean Air — home"', pages.every(p => results[p].logoName === 'Clean Air — home'));
   pass('no broken internal links or anchors', results.links.length === 0, results.links.length + ' problems');

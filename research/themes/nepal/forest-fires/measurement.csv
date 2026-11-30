@@ -1,0 +1,3 @@
+indicator_id,indicator,what_it_shows,how,limits,claim_ids
+M1,Fire incidents by day and season,Whether fire is growing,Satellite and disaster authority records,Small fires missed,C411;C414
+M2,PM2.5 in the valley in March to May,The smoke reaching people,City sensor networks,Mixes fire with other sources,C415;C416

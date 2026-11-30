@@ -1,13 +1,11 @@
 ---
-title: "Method and edition"
-summary: "How this section was researched: the edition date, the evidence window, source types, ratings and the gaps that remain."
-answer: "This is a dated thematic edition researched on 30 November 2026. Every source it cites was published on or before the site's research cutoff of 22 November 2026, so the cutoff does not move. Claims C268 to C323 and sources S184 to S216 belong to it."
+title: "Method"
+summary: "How this section was researched: source types, ratings and the gaps that remain."
+answer: "Claims C268 to C323 and sources S184 to S216 belong to this section; each claim was read against its source and its passage located."
 limit: "Several sources refused automated access and were not used. Many figures rest on news reports or implementer accounts; each claim is labelled with its source type."
 ---
-## Edition
+## Records
 
-- **Researched:** 30 November 2026.
-- **Evidence window:** sources published up to 22 November 2026, the site-wide research cutoff. No source in this edition falls after it.
 - **Records:** claims C268-C323; sources S184-S216; interventions marked with an organic waste focus; evidence gaps G21-G26; systems map nodes for organic waste, landfill methane, ground-level ozone and the compost market, with loop L8.
 
 ## How claims were checked
