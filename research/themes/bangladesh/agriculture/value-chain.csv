@@ -1,0 +1,5 @@
+stage_id,order,stage,who,what_happens_now,where_it_breaks,claim_ids
+activity,1,Activity,Rice farmers,Nitrogen fertiliser on rice; residue used as fuel.,Fertiliser application without matching loss controls.,C371;C363
+emissions,2,Emissions,Fields and homes,Ammonia from fields; smoke from burned residue.,Ammonia travels before forming particles.,C371;C237
+exposure,3,Exposure,Cities and villages downwind,Secondary particles add to city air.,Sources far from the city affect it.,C236;C287
+controls,4,Rules and controls,Agriculture extension,Field trials of organic amendments.,Not yet scaled.,C371

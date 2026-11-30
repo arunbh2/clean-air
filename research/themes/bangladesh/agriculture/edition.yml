@@ -1,0 +1,16 @@
+# Agriculture: crop burning, fertiliser and manure: Bangladesh. Thematic edition; every source was published on or before 22 November 2026.
+id: agriculture-bangladesh
+theme: agriculture
+title: "Agriculture: crop burning, fertiliser and manure: Bangladesh"
+country: bangladesh
+researched: "30 November 2026"
+researched_iso: "2026-11-30"
+evidence_published_up_to: "22 November 2026"
+claim_ranges: ["C371-C371"]
+source_ranges: ["S249-S249"]
+gaps: []
+scope: >-
+  Ammonia from fertiliser and manure in Bangladesh's rice fields, crop residue burned for fuel, and how farm emissions add to fine particles far from the field.
+chain_caption: "Agriculture: crop burning, fertiliser and manure in Bangladesh, from activity to exposure. Sources are linked by claim."
+cases_caption: "What has been tried in Bangladesh, and what may not transfer."
+measure_caption: "Indicators, how each is collected and what each cannot show."

@@ -1,7 +1,7 @@
 ---
 headline: "Shared air. Unequal protection."
 descriptor: "Air pollution, livelihoods and unequal protection."
-lede: "Air pollution in India is a mass health problem with an unequal economic edge. The air is shared, but the cost of breathing it, avoiding it and recovering from it falls hardest on people who work outdoors, live in informal housing and depend on daily earnings."
+lede: "Air pollution across South and Southeast Asia is a mass health problem with an unequal economic edge. The air is shared, but the cost of breathing it, avoiding it and recovering from it falls hardest on people who work outdoors, live in informal housing and depend on daily earnings."
 entry_points:
   - label: "Understand the impacts"
     href: "people/index.html"
@@ -16,7 +16,7 @@ entry_points:
 
 ## What the crisis is
 
-Fine-particle pollution (PM2.5) is linked to an estimated 1.67 million deaths in India in 2019, about one death in six [C016]. Studies using Indian death records find daily deaths rising with PM2.5 even below the national daily limit [C053]. India's annual standard is eight times the World Health Organization's guideline [C004]. The Air Quality Index stops at 500, and readings above 999 µg/m³ are left out of it, so the worst hours are hidden [C008][C010]. About 40% of districts have no government monitor [C033], and an unmonitored place is not a safe place [C035].
+In 2021 one death in three in Central, Southeast and South Asia was linked to air pollution [C146]. Bangladesh, Pakistan and Nepal had some of the highest average fine-particle (PM2.5) levels of any country in 2023 [C111][C113][C112], and nearly one billion people in the Indo-Gangetic Plains and Himalayan foothills breathe unhealthy air [C124]. India has the deepest evidence base: PM2.5 is linked to an estimated 1.67 million deaths there in 2019, about one death in six [C016], and studies using Indian death records find daily deaths rising with PM2.5 even below the national daily limit [C053]. India's annual standard is eight times the World Health Organization's guideline [C004]. The Air Quality Index stops at 500, and readings above 999 µg/m³ are left out of it, so the worst hours are hidden [C008][C010]. About 40% of districts have no government monitor [C033], and an unmonitored place is not a safe place [C035].
 
 ## Why the consequences are unequal
 

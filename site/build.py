@@ -202,10 +202,21 @@ env.globals.update(BASE_URL=BASE_URL, BUILT=BUILT, ARROW=ARROW, badge=badge, rec
 env.filters["md"] = lambda t, rel: md_inline(t, rel)
 env.filters["claims"] = lambda ids, rel: claim_links(ids, rel)
 env.filters["slug"] = slug
-_owp = os.path.join(RES, "organic-waste", "edition.yml")   # organic waste thematic edition (site/build_ow.py renders its pages)
-OW_ED = yaml.safe_load(open(_owp, encoding="utf-8")) if os.path.exists(_owp) else None
-if OW_ED: OW_ED["answer"] = front(os.path.join(RES, "site-content", "organic-waste", "index.md"))[0].get("answer", "")
-env.globals.update(OW_ED=OW_ED)
+# Country x theme sections (site/build_themes.py renders their pages; loaded here so country pages can link to them)
+_thr = os.path.join(RES, "themes", "themes.yml")
+TH_REG = yaml.safe_load(open(_thr, encoding="utf-8")) if os.path.exists(_thr) else {"countries": {}, "themes": {}}
+THEMES = []
+for _c in TH_REG["countries"]:
+    for _t in TH_REG["themes"]:
+        _d = os.path.join(RES, "themes", _c, _t)
+        if os.path.exists(os.path.join(_d, "edition.yml")):
+            _e = yaml.safe_load(open(os.path.join(_d, "edition.yml"), encoding="utf-8"))
+            _e.update(_dir=_d, _prose=os.path.join(RES, "site-content", "themes", _c, _t), _theme=TH_REG["themes"][_t], _nav=TH_REG["themes"][_t]["pages"])
+            _e["answer"] = front(os.path.join(_e["_prose"], "index.md"))[0].get("answer", "")
+            THEMES.append(_e)
+TH_BY_COUNTRY = OrderedDict((c, [e for e in THEMES if e["country"] == c]) for c in TH_REG["countries"])
+TH_DOSSIER = {c: ("places/index.html" if c == "india" else f"places/{c}.html") for c in TH_REG["countries"]}   # India's evidence sits under Places and its settings pages
+env.globals.update(THEMES=THEMES, TH_REG=TH_REG, TH_BY_COUNTRY=TH_BY_COUNTRY, TH_DOSSIER=TH_DOSSIER)
 exec(open(os.path.join(HERE, "signals_data.py"), encoding="utf-8").read())   # Latest Signals records for contextual lists (discovery only)
 
 def toc_for(html_text):
@@ -537,7 +548,7 @@ render("evidence/coverage.html", "coverage.html", "Coverage and quality", "What 
        home_c + [("Evidence", "evidence/index.html")], cov=cov, countries=countries)
 
 exec(open(os.path.join(HERE, "build_boc.py"), encoding="utf-8").read())
-if OW_ED: exec(open(os.path.join(HERE, "build_ow.py"), encoding="utf-8").read())
+exec(open(os.path.join(HERE, "build_themes.py"), encoding="utf-8").read())
 exec(open(os.path.join(HERE, "build_map.py"), encoding="utf-8").read())
 exec(open(os.path.join(HERE, "build_signals.py"), encoding="utf-8").read())
 exec(open(os.path.join(HERE, "build_agent.py"), encoding="utf-8").read())

@@ -1,0 +1,5 @@
+stage_id,order,stage,who,what_happens_now,where_it_breaks,claim_ids
+activity,1,Activity,"Bus, micro-bus and truck operators",Old diesel public vehicles in daily service.,Older vehicles stay on the road.,C381
+emissions,2,Emissions,Valley roads,Black smoke from diesel engines.,Most diesel vehicles tested did not pass.,C381;C382
+exposure,3,Exposure,"Commuters, drivers and roadside workers",People in and beside traffic.,Transport is the largest source in Kathmandu.,C235
+controls,4,Rules and controls,"Kathmandu Metropolitan City, traffic police, Department of Environment",Roadside testing; Euro VI for imports.,Testing paused for lack of staff.,C382;C384

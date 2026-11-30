@@ -1,0 +1,3 @@
+barrier_id,barrier,mechanism,evidence_rating,evidence_reason,claim_ids,what_would_change_it,intervention_ids
+B1,Cleaner technology costs more upfront,Owners face high costs and thin margins.,Moderate,Region-wide synthesis of kiln economics.,C245;C244,Finance and technical help for conversion.,kiln-transition;industrial-boiler-transition
+B2,Kiln emissions are rarely monitored,"Without monitoring, standards are hard to enforce.",Limited/mixed,An environment expert reported that some local units have started monitoring kilns.,C389,Routine kiln monitoring tied to permits.,continuous-emissions-monitoring

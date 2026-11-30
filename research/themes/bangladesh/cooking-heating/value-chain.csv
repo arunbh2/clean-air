@@ -1,0 +1,5 @@
+stage_id,order,stage,who,what_happens_now,where_it_breaks,claim_ids
+activity,1,Activity,Rural and urban households,"Firewood, crop waste and straw burned in traditional stoves; LPG mainly in cities.",Clean fuel costs more than collected biomass.,C363;C361
+emissions,2,Emissions,Kitchens,Smoke from biomass stoves.,Emissions occur where women and children spend the most time.,C233;C224
+exposure,3,Exposure,Households and neighbourhoods,Smoke reaches indoor and outdoor air.,Household smoke adds to the outdoor air everyone breathes.,C224;C233
+controls,4,Rules and controls,"Government, LPG suppliers",No national subsidy for switching; imports set prices.,"Without support, switching is slow.",C362

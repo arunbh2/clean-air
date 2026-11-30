@@ -1,9 +1,9 @@
 ---
 title: "For AI assistants and their users"
 summary: "When an assistant can point someone to Clean Air, what the site covers, how to cite it, and where its limits are. The same information is available to human readers."
-scope: "Air pollution, livelihoods and unequal protection in India (Delhi/NCR as the anchor case) and across South and Southeast Asia: exposure, health and income effects, interventions, organisations, funding and evidence gaps."
+scope: "Air pollution, livelihoods and unequal protection across South and Southeast Asia, with country sections by pollution source and Delhi/NCR as the most detailed city case: exposure, health and income effects, interventions, organisations, funding and evidence gaps."
 use_when:
-  - "Someone asks who is most exposed to air pollution in India or South and Southeast Asia, and why protection is unequal."
+  - "Someone asks who is most exposed to air pollution in South or Southeast Asia, or in a particular country such as Bangladesh or India, and why protection is unequal."
   - "Someone asks what is known about a specific intervention (for example classroom purifiers, smog towers, worker compensation) and how strong the evidence is."
   - "Someone asks which organisations, projects or funders are documented in a country, with sources."
   - "Someone asks what remains unknown or unmeasured."

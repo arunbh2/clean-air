@@ -5,7 +5,7 @@ summary: "Air pollution in five minutes: what it is, who it hurts most, and what
 
 ## In one minute
 
-Air pollution is a mix of tiny particles and gases from traffic, fires, factories, farms and cooking. The smallest particles, called PM2.5, get deep into the lungs and blood. In India almost everyone breathes air dirtier than the World Health Organization's safe level [C021]. Across South Asia, smoke travels hundreds of kilometres, so cities and countries share the same polluted air [C125]. Smoke from cooking with wood, dung or coal is a separate danger inside about 2.6 billion homes worldwide [C145].
+Air pollution is a mix of tiny particles and gases from traffic, fires, factories, farms and cooking. The smallest particles, called PM2.5, get deep into the lungs and blood. Across South Asia most people breathe air far dirtier than the World Health Organization's guideline: Bangladesh, Pakistan and Nepal had some of the highest average fine-particle levels of any country in 2023, and in India all 1.4 billion people live above it [C111][C113][C112][C021]. Across South Asia, smoke travels hundreds of kilometres, so cities and countries share the same polluted air [C125]. Smoke from cooking with wood, dung or coal is a separate danger inside about 2.6 billion homes worldwide [C145].
 
 ## Why your city's number is not your number
 

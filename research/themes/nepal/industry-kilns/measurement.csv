@@ -1,0 +1,3 @@
+indicator_id,indicator,what_it_shows,how,limits,claim_ids
+M1,Kilns using zigzag or cleaner designs,Whether the sector is changing,Department of Environment inventory,Counts date from 2017,C377;C378
+M2,Black carbon in winter,The kiln contribution to the valley's air,Source studies,Few studies; weather effects,C379

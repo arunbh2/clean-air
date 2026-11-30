@@ -1,0 +1,5 @@
+stage_id,order,stage,who,what_happens_now,where_it_breaks,claim_ids
+activity,1,Activity,Rural and low-income urban households,Biomass for cooking and heating; LPG stacked with traditional stoves.,Refills cost more than collected biomass.,C036;C037
+emissions,2,Emissions,Kitchens and homes,Smoke from biomass stoves and kerosene.,Household emissions add to outdoor air.,C226
+exposure,3,Exposure,"Women, children, neighbourhoods",Indoor and outdoor exposure.,Partial reductions leave exposure high.,C096;C017
+controls,4,Rules and controls,Ministry and oil companies,Connections scheme; refill pricing.,Connections without refills.,C036

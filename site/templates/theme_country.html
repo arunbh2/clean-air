@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>{{ title }}</h1>
+<section class="layer simple" aria-labelledby="in-short"><h2 id="in-short" class="layer-label">In short</h2>
+<p class="simple-answer">Air pollution in {{ country_lbl }} comes from several sources at once. Each section below takes one source and sets out what it is, why it persists, what has been tried, who is exposed and how change would be measured, with every figure linked to its source.</p>
+<p class="layer-meta sans small">Research cutoff {{ CUTOFF }}. <a href="{{ rel }}{{ TH_DOSSIER[country] }}">{{ country_lbl }} evidence</a> · <a href="{{ rel }}places/sources-by-country.html">Compare countries</a></p></section>
+<ul class="card-list">{% for e in eds %}<li class="card"><h2 class="h3"><a href="{{ rel }}{{ e._base }}index.html">{{ e._theme.label }}</a></h2><p>{{ e.answer|md(rel)|safe }}</p><p class="meta sans small">Researched {{ e.researched }}</p></li>{% endfor %}</ul>
+{% set missing = [] %}{% for t, tv in reg.themes.items() %}{% if not (eds|selectattr("theme", "equalto", t)|list) %}{% set _ = missing.append(tv.label) %}{% endif %}{% endfor %}
+{% if missing %}<p class="muted small">Not yet covered for {{ country_lbl }} in this edition: {{ missing|join("; ") }}.</p>{% endif %}
+{% endblock %}

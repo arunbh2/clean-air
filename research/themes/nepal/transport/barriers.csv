@@ -1,0 +1,3 @@
+barrier_id,barrier,mechanism,evidence_rating,evidence_reason,claim_ids,what_would_change_it,intervention_ids
+B1,Testing is intermittent,Campaigns depend on staff and stop when staff leave.,Moderate,Two reports document the pause and the results.,C382;C381,Permanent inspection and maintenance capacity.,vehicle-inspection-maintenance
+B2,Old diesel public vehicles stay in service,"New standards apply to imports, not to the existing fleet.",Limited/mixed,Standards cover imports; fleet age data were not found.,C384;C381,"Renewal of public fleets, including electric buses.",e-bus-fleet-renewal

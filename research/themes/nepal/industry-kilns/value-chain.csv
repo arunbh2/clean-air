@@ -1,0 +1,5 @@
+stage_id,order,stage,who,what_happens_now,where_it_breaks,claim_ids
+activity,1,Activity,Brick kilns and boiler-using industry,Kilns fire bricks from November to May; boilers burn diesel and biomass.,Demand for bricks follows construction.,C377
+emissions,2,Emissions,Kiln clusters in Bhaktapur and Lalitpur,"Smoke, black carbon and dust.",Older designs emit far more than zigzag kilns.,C379;C378
+exposure,3,Exposure,Valley residents and kiln workers,Smoke in the winter firing season.,The valley's bowl shape traps pollution.,C379;C380
+controls,4,Rules and controls,"Department of Environment, Department of Industry",Kiln monitoring; the 2026 clean-air credit for enterprises.,Technology finance has lagged.,C121;C389

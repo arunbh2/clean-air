@@ -1,0 +1,3 @@
+barrier_id,barrier,mechanism,evidence_rating,evidence_reason,claim_ids,what_would_change_it,intervention_ids
+B1,Exposure on the road is invisible,"Monitors measure background air, not what people in traffic breathe.",Strong,In-vehicle and rider studies.,C031;C099,Exposure measurement for transport workers.,occupational-protection
+B2,Old diesel fleets,Older trucks and buses emit far more.,Moderate,Inventory shares and entry rules.,C028;C015,Fleet renewal and inspection.,e-bus-fleet-renewal;vehicle-inspection-maintenance

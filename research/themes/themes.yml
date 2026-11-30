@@ -1,0 +1,39 @@
+# Country x theme sections ("thematic editions"). Each edition lives in research/themes/<country>/<theme>/ (edition.yml plus four
+# tables) with prose in research/site-content/themes/<country>/<theme>/. Built by site/build_themes.py; checked by tools/check_themes.py.
+# Every source an edition cites was published on or before the research cutoff (22 November 2026); an edition never moves the cutoff.
+countries:
+  bangladesh: Bangladesh
+  india: India
+  nepal: Nepal
+  indonesia: Indonesia
+themes:
+  organic-waste:
+    label: "Organic waste, methane and the air"
+    short: "Organic waste"
+    about: "How food and market waste becomes landfill methane and burning smoke, and why markets for compost, feed and biogas stay small."
+    pages: [["index", "Overview"], ["value-chain", "Where it goes"], ["markets", "Why markets stall"], ["cases", "What has been tried"], ["people", "Who does the work"], ["measurement", "How change is measured"], ["method", "Method and edition"]]
+  cooking-heating:
+    label: "Cooking and heating with solid fuels"
+    short: "Cooking and heating"
+    about: "Smoke from wood, dung, crop residue, coal and kerosene burned in homes, who breathes it, and what keeps cleaner fuels out of reach."
+    pages: [["index", "Overview"], ["value-chain", "Where it comes from"], ["markets", "Why it persists"], ["cases", "What has been tried"], ["people", "Who is exposed"], ["measurement", "How change is measured"], ["method", "Method and edition"]]
+  industry-kilns:
+    label: "Industry, power and brick kilns"
+    short: "Industry and kilns"
+    about: "Fossil fuels and biomass in factories, power plants and brick kilns without adequate pollution control."
+    pages: [["index", "Overview"], ["value-chain", "Where it comes from"], ["markets", "Why it persists"], ["cases", "What has been tried"], ["people", "Who is exposed"], ["measurement", "How change is measured"], ["method", "Method and edition"]]
+  transport:
+    label: "Transport and heavy-duty vehicles"
+    short: "Transport"
+    about: "Exhaust from internal combustion engines, especially old diesel trucks and buses, and who breathes it on the road."
+    pages: [["index", "Overview"], ["value-chain", "Where it comes from"], ["markets", "Why it persists"], ["cases", "What has been tried"], ["people", "Who is exposed"], ["measurement", "How change is measured"], ["method", "Method and edition"]]
+  agriculture:
+    label: "Agriculture: crop burning, fertiliser and manure"
+    short: "Agriculture"
+    about: "Smoke from burning crop residue, and ammonia from fertiliser and manure that forms fine particles downwind."
+    pages: [["index", "Overview"], ["value-chain", "Where it comes from"], ["markets", "Why it persists"], ["cases", "What has been tried"], ["people", "Who is exposed"], ["measurement", "How change is measured"], ["method", "Method and edition"]]
+  waste-dust:
+    label: "Waste burning, construction debris and road dust"
+    short: "Waste and dust"
+    about: "Open burning of municipal waste, poorly managed construction and demolition debris, and dust raised from roads."
+    pages: [["index", "Overview"], ["value-chain", "Where it comes from"], ["markets", "Why it persists"], ["cases", "What has been tried"], ["people", "Who is exposed"], ["measurement", "How change is measured"], ["method", "Method and edition"]]

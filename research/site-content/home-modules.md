@@ -39,7 +39,7 @@ airhard:
       href: "what-works/four-is.html"
       link: "See what it takes to implement"
   credit: "Draws on the World Bank's A Breath of Change (2025), read through Clean Air's evidence standards."
-regional: "India is the anchor of this resource. South Asia shares one huge polluted airshed across the Indo-Gangetic plain, where smoke travels hundreds of kilometres across borders [C125]. Southeast Asian cities face different mixes: traffic in Jakarta, seasonal burning in northern Thailand, and new national targets in Viet Nam [C133][C136][C137]."
+regional: "This resource covers South and Southeast Asia, with country sections on each major source of pollution and Delhi/NCR as its most detailed city case. South Asia shares one huge polluted airshed across the Indo-Gangetic plain, where smoke travels hundreds of kilometres across borders [C125]. Southeast Asian cities face different mixes: traffic in Jakarta, seasonal burning in northern Thailand, and new national targets in Viet Nam [C133][C136][C137]."
 action_ids: ["registration-compensation", "school-education", "entitlement-enrolment"]
 money: "Clean Air Fund's 2026 analysis found US$124.6 billion in air-quality-related international development funding committed in 2020-2024, but under 1% went to projects with outdoor air quality as an explicit goal [C141]. A separate analysis of foundations covers a different period and base, so the two cannot be added together [C142]."
 gap_ids: ["G1", "G13", "G16"]

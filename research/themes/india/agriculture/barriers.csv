@@ -1,0 +1,3 @@
+barrier_id,barrier,mechanism,evidence_rating,evidence_reason,claim_ids,what_would_change_it,intervention_ids
+B1,Alternatives cost more than burning,Machinery and time costs exceed burning for smallholders.,Moderate,Region-wide synthesis.,C263,Paying for residue so it has value.,crop-residue-markets;residue-machinery
+B2,Causes of the decline are unclear,"Fire counts fell, but the contribution of each measure is not evaluated.",Limited/mixed,Commission credits several measures.,C067,Independent evaluation of residue schemes.,independent-evaluation

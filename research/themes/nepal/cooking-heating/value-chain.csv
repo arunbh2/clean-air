@@ -1,0 +1,5 @@
+stage_id,order,stage,who,what_happens_now,where_it_breaks,claim_ids
+activity,1,Activity,"Rural households, especially in Karnali and the Terai",Firewood and dung burned in traditional stoves; LPG mainly in Bagmati.,Wood is collected; LPG is bought with cash.,C374;C375
+emissions,2,Emissions,Kitchens,Smoke from biomass stoves.,Emissions occur where women and children spend the most time.,C224;C233
+exposure,3,Exposure,Households and neighbourhoods,Smoke reaches indoor and outdoor air.,Household smoke adds to the outdoor air of the Terai.,C224;C238
+controls,4,Rules and controls,Government and fuel suppliers,Imported LPG; growing interest in electric cooking.,Gas shortages interrupt the switch.,C376

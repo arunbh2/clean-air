@@ -1,0 +1,3 @@
+barrier_id,barrier,mechanism,evidence_rating,evidence_reason,claim_ids,what_would_change_it,intervention_ids
+B1,Combine harvesting leaves straw in the field,"Without machines or labour to collect it, burning is the cheapest option.",Moderate,A household survey identifies combine use as a determinant.,C386,Machinery that handles residue and markets for straw.,residue-machinery;crop-residue-markets
+B2,Smoke crosses borders,Much of the Terai's pollution comes from India.,Moderate,Modelled source shares from the World Bank's 2025 book.,C232,Airshed cooperation across borders.,airshed-management-plans

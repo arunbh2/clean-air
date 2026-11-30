@@ -1,0 +1,3 @@
+barrier_id,barrier,mechanism,evidence_rating,evidence_reason,claim_ids,what_would_change_it,intervention_ids
+B1,Fire is the cheapest way to clear land,Burning costs less than mechanical clearing.,Moderate,Ministry data and reporting on causes.,C400,Fire prevention and enforcement with livelihood alternatives.,airshed-management-plans
+B2,Smoke crosses borders,Haze affects neighbouring countries.,Moderate,Repeated episodes are documented.,C401;C220,Regional cooperation.,airshed-management-plans

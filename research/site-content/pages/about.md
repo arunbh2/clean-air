@@ -3,7 +3,7 @@ title: "About Clean Air"
 summary: "An independent evidence resource on air pollution, livelihoods and unequal protection."
 ---
 
-Clean Air is an independent, evidence-led public resource. It explains how air pollution affects people in India and across South and Southeast Asia, and what could realistically improve their situation.
+Clean Air is an independent, evidence-led public resource. It explains how air pollution affects people across South and Southeast Asia, where it comes from country by country, and what could realistically improve their situation. India has the deepest evidence base, with Delhi/NCR as its most detailed city case.
 
 **Independence.** Clean Air is not a fundraising campaign and does not rank organisations. Mention of an organisation, funder or programme does not imply its endorsement. Clean Air is not affiliated with Practical Action or any organisation named in the research.
 

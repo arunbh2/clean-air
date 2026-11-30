@@ -1,0 +1,3 @@
+indicator_id,indicator,what_it_shows,how,limits,claim_ids
+M1,Share of diesel vehicles passing roadside tests,Whether high emitters are being found and fixed,City testing campaigns,Campaigns are not random samples,C381;C382
+M2,EV share of vehicle imports,The pace of electrification,Customs data,Imports are not the fleet in use,C383

@@ -214,7 +214,7 @@
     "css_total": 40000,
     "html_page_default": 120000,
     "html_page_exceptions": {
-      "evidence/claims.html": 400000,
+      "evidence/claims.html": 450000,
       "evidence/sources.html": 250000,
       "organisations/index.html": 250000,
       "evidence/verification.html": 200000,
@@ -222,7 +222,8 @@
       "systems-map/links.html": 250000
     },
     "markdown_page_default": 120000,
-    "llms_full_txt": 3000000,
+    "llms_full_txt": 3500000,
+    "_changes": "30 November 2026: claims.html exception 400000 -> 450000 and llms_full_txt 3000000 -> 3500000, because the country x theme editions added claims C324-C403 and 15 source-sector sections. No page is truncated; packs and signal lists still carry pointers.",
     "js_files": {
       "js/site.js": 15000,
       "js/systems-map.js": 25000,

@@ -1,0 +1,3 @@
+barrier_id,barrier,mechanism,evidence_rating,evidence_reason,claim_ids,what_would_change_it,intervention_ids
+B1,Small units are invisible,"Inventories miss informal units, so action targets the wrong places.",Moderate,Receptor and inventory results differ in Mumbai.,C066,Measurement that includes informal units.,continuous-emissions-monitoring
+B2,Conversion depends on workers,Converted kilns need trained workers to reach efficiency.,Moderate,Bihar owner accounts.,C070;C059,Kiln conversion with worker training and standards.,kiln-transition

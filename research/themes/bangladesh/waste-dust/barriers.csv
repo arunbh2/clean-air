@@ -1,0 +1,3 @@
+barrier_id,barrier,mechanism,evidence_rating,evidence_reason,claim_ids,what_would_change_it,intervention_ids
+B1,Waste has nowhere to go,Uncollected and unseparated waste is burned to reduce volume.,Moderate,Collection rates and site reports agree.,C277;C281;C284,Collection and organic waste outlets that remove the reason to burn.,landfill-fire-burning-control;bulk-generator-organics-contracts
+B2,Dust rules are not applied,Materials are left uncovered and sites unsprayed despite rules.,Limited/mixed,Press site reports.,C372;C373,Site rules enforced at the contract level.,airshed-management-plans

@@ -1,0 +1,3 @@
+indicator_id,indicator,what_it_shows,how,limits,claim_ids
+M1,Coal combustion share of city fine particles,The plant-to-city link,Source apportionment,Three sites,C133
+M2,Stack emissions against national standards,Whether rules are applied,Continuous monitoring,Data access,C397

@@ -1,0 +1,4 @@
+barrier_id,barrier,mechanism,evidence_rating,evidence_reason,claim_ids,what_would_change_it,intervention_ids
+B1,Cleaner kilns cost more upfront,"Owners face high upfront costs and thin margins, so they keep older kilns even with attractive paybacks.",Moderate,Region-wide synthesis of kiln economics.,C245;C244,Finance and technical help for conversion with worker standards.,kiln-transition
+B2,Alternatives lag closures,Closing kilns without enough blocks or cleaner kilns leaves demand unmet.,Moderate,Closure figures and the block target shortfall are documented.,C366;C367,Building alternative supply alongside closures.,kiln-transition
+B3,Industry emissions are not continuously monitored,"Without monitoring, enforcement against large sources is weak.",Limited/mixed,The national clean-air project plans continuous monitoring of major industrial sources.,C120,Continuous emissions monitoring tied to enforcement.,continuous-emissions-monitoring

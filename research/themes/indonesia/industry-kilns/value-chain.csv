@@ -1,0 +1,5 @@
+stage_id,order,stage,who,what_happens_now,where_it_breaks,claim_ids
+activity,1,Activity,Coal power plants and industry around Jakarta,Coal burned for electricity and manufacturing.,Coal dominates power generation.,C392
+emissions,2,Emissions,Plants in Banten and West Java,Fine particles and precursor gases.,Standards not fully enforced.,C397
+exposure,3,Exposure,"Jakarta, Serang and Cilegon",Coal particles detected in the city's air.,Pollution crosses city boundaries.,C133;C392
+controls,4,Rules and controls,"Ministry of Environment, courts",National standards; a citizens' lawsuit won.,Enforcement lags.,C208;C209

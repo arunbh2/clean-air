@@ -1,0 +1,16 @@
+# Agriculture: crop burning, fertiliser and manure: Indonesia. Thematic edition; every source was published on or before 22 November 2026.
+id: agriculture-indonesia
+theme: agriculture
+title: "Agriculture: crop burning, fertiliser and manure: Indonesia"
+country: indonesia
+researched: "30 November 2026"
+researched_iso: "2026-11-30"
+evidence_published_up_to: "22 November 2026"
+claim_ranges: ["C391-C391","C400-C401"]
+source_ranges: ["S268-S268"]
+gaps: []
+scope: >-
+  Forest, peat and land fires set to clear land for plantations, crop burning around Jakarta, and smoke that crosses borders.
+chain_caption: "Agriculture: crop burning, fertiliser and manure in Indonesia, from activity to exposure. Sources are linked by claim."
+cases_caption: "What has been tried in Indonesia, and what may not transfer."
+measure_caption: "Indicators, how each is collected and what each cannot show."

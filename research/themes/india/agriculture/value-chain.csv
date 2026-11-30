@@ -1,0 +1,5 @@
+stage_id,order,stage,who,what_happens_now,where_it_breaks,claim_ids
+activity,1,Activity,Rice and wheat farmers,Residue burned between harvest and sowing.,Short windows and costly alternatives.,C263
+emissions,2,Emissions,Fields,Smoke in the burning season; ammonia from fertiliser.,Ammonia forms particles far away.,C236
+exposure,3,Exposure,Villages and downwind cities,Children's lung function falls in burning periods.,Villagers breathe the most.,C068
+controls,4,Rules and controls,"CAQM, states","Machinery subsidies, enforcement, straw use.",Smallholders priced out.,C067;C093

@@ -1,0 +1,16 @@
+# Transport and heavy-duty vehicles: Indonesia. Thematic edition; every source was published on or before 22 November 2026.
+id: transport-indonesia
+theme: transport
+title: "Transport and heavy-duty vehicles: Indonesia"
+country: indonesia
+researched: "30 November 2026"
+researched_iso: "2026-11-30"
+evidence_published_up_to: "22 November 2026"
+claim_ranges: ["C398-C399"]
+source_ranges: ["S266-S267"]
+gaps: []
+scope: >-
+  Vehicles as the largest measured source of Jakarta's fine particles, and what the city's emission testing and ticketing reached in 2023.
+chain_caption: "Transport and heavy-duty vehicles in Indonesia, from activity to exposure. Sources are linked by claim."
+cases_caption: "What has been tried in Indonesia, and what may not transfer."
+measure_caption: "Indicators, how each is collected and what each cannot show."

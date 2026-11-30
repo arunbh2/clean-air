@@ -1,0 +1,3 @@
+barrier_id,barrier,mechanism,evidence_rating,evidence_reason,claim_ids,what_would_change_it,intervention_ids
+B1,Old vehicles stay on the road,"Owners have little incentive to retire vehicles, and removal deadlines lack enforcement.",Moderate,Repeated deadlines and vehicle counts are documented.,C368;C370,Scrappage support tied to enforcement.,vehicle-inspection-maintenance;e-bus-fleet-renewal
+B2,No emission testing at scale,"Without testing, high emitters cannot be identified.",Limited/mixed,The clean-air project plans inspection centres and mobile testing units.,C120,Inspection and maintenance that finds and fixes high emitters.,vehicle-inspection-maintenance
