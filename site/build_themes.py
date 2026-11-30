@@ -17,7 +17,7 @@ for ed in THEMES:
         txt = safe_csv_text(open(os.path.join(ed["_dir"], f), encoding="utf-8").read())
         open(os.path.join(DIST, "downloads", "data", f"themes-{ed['country']}-{ed['theme']}-{f}"), "w", encoding="utf-8").write(txt)
     country_lbl = TH_REG["countries"][ed["country"]]
-    crumbs_base = TH_PAGES_C + [(country_lbl, f"places/{ed['country']}.html")]
+    crumbs_base = TH_PAGES_C + [(country_lbl, TH_DOSSIER[ed["country"]])]
     for slug_, label_ in ed["_nav"]:
         fm_, body_ = front(os.path.join(ed["_prose"], slug_ + ".md"))
         crumbs_ = crumbs_base if slug_ == "index" else crumbs_base + [(ed["_theme"]["short"], base + "index.html")]
@@ -34,7 +34,7 @@ for c, lbl in TH_REG["countries"].items():
     if not eds: continue
     render(f"places/{c}/index.html", "theme_country.html", f"{lbl}: where the air pollution comes from",
            f"Source-by-source sections for {lbl}: what each source is, why it persists, what has been tried, who is exposed and how change would be measured.",
-           "places", TH_PAGES_C + [(lbl, f"places/{c}.html")], country=c, country_lbl=lbl, eds=eds, reg=TH_REG)
+           "places", TH_PAGES_C + [(lbl, TH_DOSSIER[c])], country=c, country_lbl=lbl, eds=eds, reg=TH_REG)
 render("places/sources-by-country.html", "theme_matrix.html", "Where the air pollution comes from, country by country",
        "Sections on each major source of air pollution, for Bangladesh, India, Nepal and Indonesia: what is covered, how strong the evidence is, and what is not yet covered.",
        "places", TH_PAGES_C, reg=TH_REG, by_country=TH_BY_COUNTRY, eds_by={(e["country"], e["theme"]): e for e in THEMES})

@@ -1,0 +1,5 @@
+indicator_id,indicator,what_it_shows,how,limits,claim_ids
+M1,Tonnes of separated wet waste received by each plant,Whether plants get the feedstock they were built for,"Weighbridge records at the plant, compared with design capacity","Shows supply, not methane",C325;C329
+M2,Share of compressed biogas from municipal waste,Whether city waste is reaching the gas market,National plant data by feedstock,Plant-level data are uneven,C327
+M3,Households served by organised collectors,Coverage and inclusion of waste pickers,Cooperative and city records,Records are organisation-reported,C331;C333
+M4,Dumpsite fire incidents,The air-quality link at legacy sites,Fire service logs and monitors near sites,Attribution of air changes is hard,C336

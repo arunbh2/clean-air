@@ -1,0 +1,7 @@
+stage_id,order,stage,who,what_happens_now,where_it_breaks,claim_ids
+generate,1,Generation,"Households, markets, hotels in Kathmandu Valley and other towns","Organic waste was 54 per cent of municipal waste nationally in 2018/19; Kathmandu Valley generates about 1,200 tonnes a day, over 75 per cent biodegradable by the city's estimate.",Most organic waste leaves homes mixed.,C340;C338;C339
+separate,2,Separation at source,"Households, local governments",The 2011 Act requires separation into at least organic and inorganic waste.,Kathmandu has never been able to implement it.,C337
+collect,3,Collection,Private collection companies and municipalities,Collection depends on access to one landfill for the whole Valley.,"When locals block the landfill, door-to-door collection stops.",C342;C343
+treat,4,Treatment,Small compost and biogas efforts; municipalities,Some towns compost a share of waste; a large fertiliser plant for Kathmandu was proposed two decades ago.,Large-scale treatment has not been built; compost quality assurance was flagged as a risk.,C347;C344;C345
+sell,5,Sale and use,"Farmers, agriculture ministry subsidy",Nepal has subsidised compost purchases at about half the cost.,Quality assurance was perceived as a challenge for the subsidy.,C345
+dispose,6,Disposal,Bancharedanda landfill; town dumps; burning; riversides,"Municipalities mostly pile waste in landfills, burn it or dump it by rivers.",Burning adds smoke to town air; riverside dumping pollutes water.,C341;C347

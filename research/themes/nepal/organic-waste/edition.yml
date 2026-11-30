@@ -1,0 +1,16 @@
+# Organic waste, methane and the air: Nepal. Thematic edition; every source was published on or before 22 November 2026.
+id: organic-waste-nepal
+theme: organic-waste
+title: "Organic waste, methane and the air: Nepal"
+country: nepal
+researched: "30 November 2026"
+researched_iso: "2026-11-30"
+evidence_published_up_to: "22 November 2026"
+claim_ranges: ["C337-C348"]
+source_ranges: ["S225-S232"]
+gaps: [G28, G22, G24]
+scope: >-
+  How Nepal's municipal organic waste, more than half of what towns collect, ends up dumped or burned, why Kathmandu Valley depends on one contested landfill, and what composting and worker protection could change.
+chain_caption: "The organic waste chain in Nepal's towns, stage by stage. Sources are linked by claim."
+cases_caption: "Organic waste cases in Nepal. No case has an independent evaluation."
+measure_caption: "Indicators for organic waste, burning and methane, with what each cannot show."

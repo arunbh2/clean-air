@@ -215,7 +215,8 @@ for _c in TH_REG["countries"]:
             _e["answer"] = front(os.path.join(_e["_prose"], "index.md"))[0].get("answer", "")
             THEMES.append(_e)
 TH_BY_COUNTRY = OrderedDict((c, [e for e in THEMES if e["country"] == c]) for c in TH_REG["countries"])
-env.globals.update(THEMES=THEMES, TH_REG=TH_REG, TH_BY_COUNTRY=TH_BY_COUNTRY)
+TH_DOSSIER = {c: ("places/index.html" if c == "india" else f"places/{c}.html") for c in TH_REG["countries"]}   # India's evidence sits under Places and its settings pages
+env.globals.update(THEMES=THEMES, TH_REG=TH_REG, TH_BY_COUNTRY=TH_BY_COUNTRY, TH_DOSSIER=TH_DOSSIER)
 exec(open(os.path.join(HERE, "signals_data.py"), encoding="utf-8").read())   # Latest Signals records for contextual lists (discovery only)
 
 def toc_for(html_text):

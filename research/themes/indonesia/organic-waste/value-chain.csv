@@ -1,0 +1,7 @@
+stage_id,order,stage,who,what_happens_now,where_it_breaks,claim_ids
+generate,1,Generation,"Households, markets, restaurants",Indonesia generated 32.8 million tons of waste in 2024 in 303 districts and cities; about 40 per cent was food waste.,Most food waste ends up in final disposal sites.,C349;C351
+separate,2,Separation and recovery,"Households, waste banks, waste pickers",Thousands of community waste banks recover recyclables; food waste is mostly not separated.,Some waste banks exclude waste pickers.,C358;C359
+collect,3,Collection,"Municipal services, informal collectors","A significant share of waste remains unmanaged, leaking into the environment.",Uncollected waste is dumped or burned.,C350
+treat,4,Treatment,"Insect farms, compost, waste-to-energy plants",Black soldier fly companies process a few tonnes of food waste a day; the government is accelerating waste-to-energy.,Treatment volumes are tiny relative to generation.,C357;C360
+sell,5,Sale and use,"Feed makers, electricity buyers",Insect larvae are sold to animal and fish feed makers.,Feed markets are small; waste-to-energy faces cost and regulatory hurdles.,C357;C360
+dispose,6,Disposal,Bantargebang and other open dumps,"Bantargebang receives 6,500-7,000 tons a day despite a 2008 ban on open landfills; it emits more than six tons of methane an hour.","Fires, a fatal collapse and plans to close hundreds of dumps.",C353;C354;C356;C352

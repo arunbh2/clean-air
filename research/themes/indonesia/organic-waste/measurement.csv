@@ -1,0 +1,5 @@
+indicator_id,indicator,what_it_shows,how,limits,claim_ids
+M1,Food waste diverted from open dumps,Whether organic waste leaves the dump stream,Weighbridge and processor records,Does not show methane directly,C349
+M2,Methane from large dumps,The scale of emissions and change over time,Satellite detection and ground checks,Snapshots; uncertainty,C356
+M3,Fires and collapses at dumps,Safety and the air-quality link,Fire service and disaster records,Under-reporting,C355;C353
+M4,Waste pickers' work after closures,Who loses or gains,Before and after surveys at closing sites,Hard-to-reach workers,C352

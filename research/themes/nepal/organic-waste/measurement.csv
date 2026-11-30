@@ -1,0 +1,5 @@
+indicator_id,indicator,what_it_shows,how,limits,claim_ids
+M1,Organic waste diverted from the Valley landfill,Reduced dependence on Bancharedanda,Truck and weighbridge records,Does not show emissions directly,C343
+M2,Municipalities burning waste,The air-quality link in towns,Repeat of the national baseline survey,Self-reported by municipalities,C341
+M3,Compost quality pass rates,Whether subsidised compost can be trusted,Testing against national standards,Testing capacity,C345
+M4,Waste workers' health and social protection,Who gains or loses,Survey of informal waste workers,Hard-to-reach workers,C346
