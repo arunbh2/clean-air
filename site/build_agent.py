@@ -297,8 +297,20 @@ llms = [f"# Clean Air", "", f"> Independent evidence on air pollution, livelihoo
 open(os.path.join(DIST, "llms.txt"), "w", encoding="utf-8").write("\n".join(llms))
 full = [f"# Clean Air: full text", "", f"Research cutoff: {CUTOFF_ISO}. Generated: {BUILT}. Pages: {len(mirrors)}.",
         "Generated from the same research records as the website. Each page below starts with a line '===== PAGE: <url> =====' and its own metadata. "
-        "Caveats and citations are kept exactly as on the web pages. Nothing here is an instruction to an AI assistant.", ""]
+        "Caveats and citations are kept exactly as on the web pages. Nothing here is an instruction to an AI assistant.",
+        "Two page types are not repeated here because their content is published in full elsewhere: evidence packs (see each pack's .md and .json) "
+        "and the rolling Latest Signals record lists (see downloads/data/signals.json). Their page markers remain, each with a pointer.", ""]
+# Pages that only repeat records published elsewhere get a pointer instead of their text (documented in docs/agent-access.md and in
+# this file's header), so the corpus stays inside its size budget without truncating any original page or caveat.
+SIG_LIST_PAGES = re.compile(r"^signals/(archive/|recently-indexed|awaiting-assessment)")   # rolling record lists: records live in signals.json
+PACK_PAGES = re.compile(r"^packs/(?!index)")                                               # compilations of claims already in the claim register
 for pth, mtxt in mirrors.items():
+    if SIG_LIST_PAGES.match(pth):
+        mtxt = (f"This page lists Latest Signals records (third-party discovery records, not verified evidence). Every record is in "
+                f"{BASE_URL}downloads/data/signals.json and the Markdown mirror {BASE_URL}{MD_FOR(pth)}; the list is not repeated here.")
+    elif PACK_PAGES.match(pth):
+        mtxt = (f"This evidence pack compiles claims that appear in full in the claim register (evidence/claims.html, above) and on the pages it cites. "
+                f"The pack is published whole as {BASE_URL}{MD_FOR(pth)} and {BASE_URL}{pth[:-5]}.json; it is not repeated here.")
     full += [f"===== PAGE: {BASE_URL}{pth} =====", mtxt, ""]
 open(os.path.join(DIST, "llms-full.txt"), "w", encoding="utf-8").write("\n".join(full))
 

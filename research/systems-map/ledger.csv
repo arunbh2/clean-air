@@ -16,3 +16,4 @@ X2,edge,Health-service demand rising during episodes,research queue,The Health M
 X3,edge,School closures cause measurable learning loss,research queue,Digital access gaps documented; no learning-loss measurement found.,C055
 X4,edge,Pollution-related illness causes caregiver income loss (mostly women),research queue,No direct evidence found (consequence pathway P2).,
 X5,edge,Cross-border transport is the dominant source in Delhi,rejected,Delhi DSS analysis shows local sources at about 35% and NCR at about 26% in recent winters; neither dominant alone.,C029
+OW1,loop,"Mixed organic waste, poor compost, no buyers, no money for separation",accepted as interpretive loop (L8),Closes over two new edges; both reasoned from plant and market reports; unmeasured end to end.,C298;C303;C305;C310

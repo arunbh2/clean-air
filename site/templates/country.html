@@ -10,6 +10,9 @@
 </section>
 <h2 class="layer-label">Where the evidence points</h2>
 {{ dl([("Average fine particles (PM2.5), 2023", (c.pm25_2023 ~ " µg/m³ (satellite estimate, AQLI; WHO guideline 5)")|e), ("National annual standard", c.national_annual_standard|e), ("Main sources", c.main_sources|e), ("How sure we are about sources", c.source_evidence_note|e), ("Who is most exposed", c.most_exposed|e), ("Who regulates, funds and delivers", c.who_acts|e), ("Interventions and experiments", c.interventions_and_experiments|e)]) }}
+{% if OW_ED and c.country_id == OW_ED.country %}<section class="section-rule" aria-labelledby="ow-h"><h2 id="ow-h">Organic waste, methane and the air</h2>
+<p>{{ OW_ED.answer }}</p>
+<p class="sans"><a href="organic-waste/index.html">Read the organic waste section</a>: where the waste goes, why markets stall, what has been tried, who does the work and how change would be measured. <span class="muted small">Thematic edition researched {{ OW_ED.researched }}.</span></p></section>{% endif %}
 {% if progs %}<h2>Who funded what here</h2>
 <div class="table-wrap"><table><caption>Verified funding records</caption><thead><tr><th scope="col">Programme</th><th scope="col">Funder</th><th scope="col">Amount</th><th scope="col">Stage</th><th scope="col">Results</th></tr></thead><tbody>
 {% for p in progs %}<tr><th scope="row"><a href="../organisations/funding/{{ p.programme_id|lower }}.html">{{ p.title }}</a></th><td>{% for f in p.funder_ids.split(';') %}{{ F_BY[f].name }}{% if not loop.last %}; {% endif %}{% endfor %}</td><td>{{ fmt_amount(p) }}</td><td>{{ p.approval_stage }}</td><td>{{ p.evidence_stage }}</td></tr>{% endfor %}
