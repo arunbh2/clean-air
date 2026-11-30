@@ -236,6 +236,14 @@ with open(os.path.join(res, "signals", "review-decisions.csv"), "w", newline="")
 check("a valid metadata check passes", validate.validate_reviews(res, {r["signal_id"] for r in doc["records"]}) == [])
 shutil.rmtree(tmp)
 
+import classify  # noqa: E402
+_rules = classify.Rules(os.path.join(ROOT, "research"))
+_ok, _why, _f = _rules.classify({"title": "Dhaka markets turn food scraps into compost and biogas to curb smoke and air pollution", "summary": "",
+                                 "url": "https://news.example.org/a", "published": "2026-11-20"}, {"id": "fx", "requires": ["pollution", "place"], "default_type": "news", "provenance_kind": "independent_reporting", "org_type": "newsroom", "publisher": "Fixture News"})
+check("compost and biogas titles tagged to the waste theme", _ok and "waste" in _f.get("subjects", []), (_ok, _why, _f.get("subjects")))
+_ok2, _why2, _f2 = _rules.classify({"title": "Compost prices rise in Dhaka", "summary": "", "url": "https://news.example.org/b", "published": "2026-11-20"},
+                                   {"id": "fx", "requires": ["pollution", "place"], "default_type": "news", "provenance_kind": "independent_reporting", "org_type": "newsroom", "publisher": "Fixture News"})
+check("compost story without an air-pollution term stays out", not _ok2, _why2)
 print(f"signals tests: {passed} passed, {len(failures)} failed")
 for f in failures: print("FAIL", f)
 sys.exit(1 if failures else 0)

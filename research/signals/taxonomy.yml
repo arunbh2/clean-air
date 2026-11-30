@@ -173,10 +173,10 @@ themes:
     related_nodes: [crop-burning, fertilizer-manure]
   waste:
     label: Waste
-    patterns: ['waste', 'garbage', 'landfill', 'open burning', 'trash']
-    related_interventions: [entitlement-enrolment]
+    patterns: ['waste', 'garbage', 'landfill', 'open burning', 'trash', 'compost', 'biogas', 'anaerobic digest', 'black soldier fly']
+    related_interventions: [entitlement-enrolment, bulk-generator-organics-contracts, compost-quality-offtake, landfill-fire-burning-control, waste-worker-organics-cooperatives]
     related_groups: [waste-pickers, sanitation-workers]
-    related_nodes: [waste-burning]
+    related_nodes: [waste-burning, organic-waste, landfill-methane]
   monitoring:
     label: Monitoring and sensors
     patterns: ['sensor', 'monitor', 'satellite', 'measurement', 'forecast']

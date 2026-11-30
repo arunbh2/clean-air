@@ -17,6 +17,7 @@ Descriptor: *Air pollution, livelihoods and unequal protection.* Tagline: *Share
 | `docs/systems-map-master-brief.md` | The Web of Dirty Air: the interactive systems map (`/systems-map/`), its graph data, loops, levers and journeys | the site brief on the systems map only; never over the evidence standards, cutoff, IDs, verdicts, design tokens or three-audience governance above |
 | `docs/breath-of-change-integration-brief.md` | Integrating the World Bank's *A Breath of Change* (2025) across the site: sources explainer, 4Is, what works by job, funding lens, systems map, regional collaboration | the site brief on these integrations only; never over the evidence standards, cutoff, IDs, verdicts, design tokens, three-audience governance or systems-map rules above. The PDF lives in `sources/private/` (git-ignored, copyright World Bank) |
 | `docs/live-signals-master-brief.md` | Latest Signals (`/signals/`): a scheduled, curated discovery feed of external news, research, reports, policy and funding, with its own source registry, schema, review queue and Atom/JSON outputs | the site brief on the signals section only; never over the evidence standards, cutoff, IDs, verdicts, design tokens or three-audience governance above. Signals are discovery records, not evidence: they never change the research cutoff, claims, ratings or funding totals without a documented review |
+| `research/organic-waste/edition.yml` (thematic edition, owner decision 30 November 2026) | Organic waste, methane and the air in Bangladesh (`/places/organic-waste/`): value chain, market barriers, cases, workers, measurement | the site brief on this section only; never over the evidence standards, cutoff, IDs, verdicts, design tokens or three-audience governance above |
 
 The website **is** in scope. The site brief overrides the research brief's line about not building one.
 The expansion brief (owner instruction, 22 November 2026) is the updated mandate. It extends the site in place: keep existing
@@ -151,6 +152,17 @@ Every change serves the human reader, the maintainer and the AI agent from **one
   Read the source before any note; never write a claim or change a rating from a signal.
 - Enforced by `tools/signals/test_signals.py`, `tools/signals/validate.py`, `tools/check_signals.py` and `tools/signals/test_base_url.py` (all in `tools/check_all.py`).
   Audit and owner decisions: `docs/LIVE_SIGNALS_AUDIT.md`. Method: `docs/live-signals-method.md`. Maintenance: `docs/live-signals-maintenance.md`.
+
+### 11. Organic waste, methane and the air: Bangladesh (thematic edition)
+- A dated thematic edition (`research/organic-waste/edition.yml`), researched 30 November 2026. Every source it cites was published on or before
+  22 November 2026, so the cutoff does not move. Claims C268-C323, sources S184-S216, interventions with an organic waste focus, gaps G21-G26,
+  systems-map nodes `organic-waste`, `landfill-methane`, `ground-ozone`, `compost-demand` and loop L8.
+- Organic waste belongs on this site through its air links only: open burning and landfill fires (fine particles), methane as an ozone precursor,
+  and waste workers' exposure. Methane's warming metric is never merged into health claims; ozone benefits are modelled co-benefits only.
+- The site speaks independently. No page speaks as an applicant or fundraiser or names any funding call; organisations appear only through sourced,
+  verified roles, and implementer accounts are labelled as such. News, implementer and modelled sources are labelled on each claim.
+- Pages: `site/build_ow.py`, `site/templates/ow_page.html`, prose in `research/site-content/organic-waste/`. Enforced by `tools/check_ow.py`
+  (in `tools/check_all.py`). Method: `research/site-content/organic-waste/method.md`.
 
 ## Which skill for which job
 
