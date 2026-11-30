@@ -1,0 +1,4 @@
+barrier_id,barrier,mechanism,evidence_rating,evidence_reason,claim_ids,what_would_change_it,intervention_ids
+B1,Fire is used to renew grazing,Burning slopes is a low-cost way to get new grass.,Moderate,Reported by journalists and officials over several seasons.,C388,Grazing practices that do not depend on fire.,worker-community-voice
+B2,Dry winters lengthen the season,Fires start earlier and spread fast.,Moderate,Reported across seasons.,C388;C411,Early warning and preparedness before spring.,health-readiness;airshed-management-plans
+B3,Firefighting is dangerous and stretched,Crews and soldiers face injury and death.,Moderate,Deaths and deployments are documented.,C413;C423,"Trained, equipped community crews.",worker-community-voice

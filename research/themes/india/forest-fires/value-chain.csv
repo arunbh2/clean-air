@@ -1,0 +1,5 @@
+stage_id,order,stage,who,what_happens_now,where_it_breaks,claim_ids
+activity,1,Activity,"Forest users, farmers and passers-by; dry weather",Fires start in dry deciduous and pine forests before the monsoon.,Most fires start with people; heat and drought spread them.,C406;C409
+emissions,2,Emissions,"Forests in central India, the north-east and the Himalaya",Smoke from burning litter and undergrowth.,Fire-prone area is growing.,C404;C406
+exposure,3,Exposure,Hill towns and villages near forests,Smoke settles over towns such as Nainital.,Residents with asthma are hit hardest.,C409
+controls,4,Rules and controls,"State forest departments, Forest Survey of India",Satellite alerts; seasonal fire guards.,Guards report late pay and little equipment.,C405;C408

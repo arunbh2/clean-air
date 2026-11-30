@@ -37,3 +37,8 @@ themes:
     short: "Waste and dust"
     about: "Open burning of municipal waste, poorly managed construction and demolition debris, and dust raised from roads."
     pages: [["index", "Overview"], ["value-chain", "Where it comes from"], ["markets", "Why it persists"], ["cases", "What has been tried"], ["people", "Who is exposed"], ["measurement", "How change is measured"], ["method", "Method"]]
+  forest-fires:
+    label: "Forest and land fires"
+    short: "Forest fires"
+    about: "Smoke from forest, peat and hill fires, most of them set by people to clear land, renew grazing or by accident, and how it reaches towns and cities in the dry season."
+    pages: [["index", "Overview"], ["value-chain", "Where it comes from"], ["markets", "Why it persists"], ["cases", "What has been tried"], ["people", "Who is exposed"], ["measurement", "How change is measured"], ["method", "Method"]]

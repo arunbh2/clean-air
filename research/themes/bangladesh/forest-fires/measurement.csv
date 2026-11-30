@@ -1,0 +1,3 @@
+indicator_id,indicator,what_it_shows,how,limits,claim_ids
+M1,Satellite hotspots by month,Fire timing and location,Satellite detection,Small fires missed,C420
+M2,Fire incidents in the Sundarbans,Mangrove fire risk,Forest Department records,Counts differ by source,C418;C419

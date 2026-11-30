@@ -159,7 +159,7 @@ Every change serves the human reader, the maintainer and the AI agent from **one
 
 ### 11. Country x theme sections (thematic editions)
 - Registry `research/themes/themes.yml`: countries (Bangladesh, India, Nepal, Indonesia) and themes (organic waste; cooking and heating;
-  industry and kilns; transport; agriculture; waste and dust). Each edition lives in `research/themes/<country>/<theme>/` (edition.yml,
+  industry and kilns; transport; agriculture; waste and dust; forest and land fires). Each edition lives in `research/themes/<country>/<theme>/` (edition.yml,
   value-chain, barriers, measurement, cases) with prose in `research/site-content/themes/<country>/<theme>/`, and builds to
   `/places/<country>/<theme>/`. Every edition's sources were published on or before 22 November 2026; an edition never moves the cutoff.
   Built by `site/build_themes.py` (template `theme_page.html`); enforced by `tools/check_themes.py` (in `tools/check_all.py`).
@@ -170,7 +170,7 @@ Every change serves the human reader, the maintainer and the AI agent from **one
 - Later editions (researched 30 November 2026, sources on or before the cutoff): organic waste for India, Nepal and Indonesia (C324-C360,
   S217-S240, G27-G29); the five source sectors for Bangladesh (C361-C373, S241-S251), Nepal (C374-C389, S252-S262) and Indonesia
   (C390-C403, S263-S269, reusing S107); India's sector editions reuse existing claims. Indonesian-language passages are recorded as manual
-  reviews in `passage-reviews.csv`.
+  reviews in `passage-reviews.csv`. Forest and land fires for all four countries: C404-C423, S270-S284.
 - Organic waste belongs on this site through its air links only: open burning and landfill fires (fine particles), methane as an ozone precursor,
   and waste workers' exposure. Methane's warming metric is never merged into health claims; ozone benefits are modelled co-benefits only.
 - The site speaks independently. No page speaks as an applicant or fundraiser or names any funding call; organisations appear only through sourced,

@@ -1,0 +1,5 @@
+stage_id,order,stage,who,what_happens_now,where_it_breaks,claim_ids
+activity,1,Activity,Plantation developers and farmers,"Land cleared by fire, often on drained peat.",Fire is the cheapest clearing method.,C400;C417
+emissions,2,Emissions,Peatlands in Sumatra and Kalimantan,Smouldering peat fires.,Peat burns for weeks.,C417
+exposure,3,Exposure,Provinces and neighbouring countries,Haze over large areas.,Smoke crosses borders.,C401;C417
+controls,4,Rules and controls,"Government, ASEAN haze centre",Fire prevention; regional coordination.,Dry years overwhelm response.,C220;C400

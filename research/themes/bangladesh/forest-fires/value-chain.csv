@@ -1,0 +1,5 @@
+stage_id,order,stage,who,what_happens_now,where_it_breaks,claim_ids
+activity,1,Activity,"Shifting cultivators, herders, forest users",Fire used to clear land and for grazing; accidental fires in the mangroves.,Fire is part of land use.,C420;C419
+emissions,2,Emissions,Chittagong Hill forests; East Sundarbans,Smoke from hill and mangrove fires.,Fires peak in March and April.,C420;C418
+exposure,3,Exposure,Hill communities; northern districts,Local smoke; haze from Himalayan fires.,Air impact is not measured.,C410
+controls,4,Rules and controls,"Forest Department, environment ministry",Inquiry committees; a planned fire procedure.,Recommendations are rarely acted on.,C419;C418

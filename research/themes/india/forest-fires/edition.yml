@@ -1,0 +1,16 @@
+# Forest and land fires: India. Thematic edition; every source was published on or before 22 November 2026.
+id: forest-fires-india
+theme: forest-fires
+title: "Forest and land fires: India"
+country: india
+researched: "30 November 2026"
+researched_iso: "2026-11-30"
+evidence_published_up_to: "22 November 2026"
+claim_ranges: ["C404-C409","C421-C421"]
+source_ranges: ["S270-S274"]
+gaps: []
+scope: >-
+  Forest fires across India's dry deciduous forests and Himalayan pine belts: how many there are, why they are rising, who fights them and who breathes the smoke.
+chain_caption: "Forest and land fires in India, from activity to exposure. Sources are linked by claim."
+cases_caption: "What has been tried in India, and what may not transfer."
+measure_caption: "Indicators, how each is collected and what each cannot show."

@@ -1,0 +1,3 @@
+barrier_id,barrier,mechanism,evidence_rating,evidence_reason,claim_ids,what_would_change_it,intervention_ids
+B1,Peat smoulders,Peat fires burn underground and are hard to put out.,Moderate,Described in a peer-reviewed modelling study's summary.,C417,Keeping peat wet so it does not burn.,airshed-management-plans
+B2,Fire clears land cheaply,Burning is cheaper than mechanical clearing.,Moderate,Ministry data and reporting on causes.,C400,Enforcement with livelihood alternatives.,airshed-management-plans

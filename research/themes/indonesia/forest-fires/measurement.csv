@@ -1,0 +1,3 @@
+indicator_id,indicator,what_it_shows,how,limits,claim_ids
+M1,"Burned area by year, peat and non-peat",Whether fires fall,Ministry and satellite data,Methods differ,C400
+M2,Haze health burden,Health impact,Modelling studies,Estimates vary by method,C417

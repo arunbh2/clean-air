@@ -1,0 +1,5 @@
+stage_id,order,stage,who,what_happens_now,where_it_breaks,claim_ids
+activity,1,Activity,"Farmers, herders and passers-by; dry winters",Slopes burned for grazing; fires spread in dry forests.,Winter drought lengthens the season.,C388;C411
+emissions,2,Emissions,Chure range and hill forests,Smoke from hundreds of fires a day at the peak.,Fires reach most districts.,C412;C414
+exposure,3,Exposure,Kathmandu Valley and hill towns,Smoke trapped in the valley bowl.,PM2.5 reaches hazardous levels.,C415;C416
+controls,4,Rules and controls,"Disaster authority, forest department, army",Firefighting crews and army deployment.,Responders are injured and killed.,C423;C413
