@@ -4,6 +4,10 @@
 {{ simple_layer(sec, rel) }}
 <h2 class="layer-label">Where the evidence points</h2>
 <p class="finding">{{ sec.intro }}</p>
+<section class="section-rule" aria-labelledby="by-source"><h2 id="by-source">Country by country, source by source</h2>
+<p>Sections for Bangladesh, India, Nepal and Indonesia on each major source: cooking and heating, industry and brick kilns, transport, agriculture, and waste and dust, with organic waste as its own section. Each sets out what the source is, why it persists, what has been tried, who is exposed and how change would be measured.</p>
+<p class="sans"><a href="sources-by-country.html">See which sections are available</a>{% for c, eds in TH_BY_COUNTRY.items() %}{% if eds %} · <a href="{{ c }}/index.html">{{ TH_REG.countries[c] }}</a>{% endif %}{% endfor %}</p></section>
+<h2 class="layer-label">Settings and airsheds</h2>
 <p class="sans hubs"><a href="where-air-comes-from.html">Where does the pollution in our air come from?</a> · <a href="one-airshed.html">One airshed, many governments</a> · <a href="south-asia.html">South Asia airshed and countries</a> · <a href="southeast-asia.html">Southeast Asia</a> · <a href="compare.html">Compare countries fairly</a></p>
 <div class="table-wrap"><table>
 <caption>Settings compared</caption>

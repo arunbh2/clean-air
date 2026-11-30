@@ -39,4 +39,4 @@ Starting there makes three things possible at once: clean feedstock, a buyer agr
 - [How change would be measured](measurement.html), including what cannot be claimed
 - [Method and edition](method.html): sources, dates and the gaps that remain
 
-Related evidence elsewhere on the site: the [Bangladesh dossier](../bangladesh.html), the systems map's [loop on mixed waste and untrusted compost](../../systems-map/loops/l8.html), and the intervention pages listed on the [markets page](markets.html).
+Related evidence elsewhere on the site: the [Bangladesh dossier](../../bangladesh.html), the systems map's [loop on mixed waste and untrusted compost](../../../systems-map/loops/l8.html), and the intervention pages listed on the [markets page](markets.html).

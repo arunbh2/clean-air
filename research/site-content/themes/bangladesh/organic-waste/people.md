@@ -20,4 +20,4 @@ The clearest Bangladeshi example comes from faecal sludge rather than food waste
 
 ## What this means for design
 
-Organic waste schemes reach the people in this chain only if contracts, cooperatives and protective equipment are written in from the start, and if income is measured separately for women, men and young workers. The [cooperative intervention page](../../what-works/waste-worker-organics-cooperatives.html) sets out the evidence and risks; the [measurement page](measurement.html) lists the indicators.
+Organic waste schemes reach the people in this chain only if contracts, cooperatives and protective equipment are written in from the start, and if income is measured separately for women, men and young workers. The [cooperative intervention page](../../../what-works/waste-worker-organics-cooperatives.html) sets out the evidence and risks; the [measurement page](measurement.html) lists the indicators.

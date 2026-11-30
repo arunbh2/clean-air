@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>{{ title }}</h1>
+<section class="layer simple" aria-labelledby="in-short"><h2 id="in-short" class="layer-label">In short</h2>
+<p class="simple-answer">The same handful of sources drive air pollution across South and Southeast Asia: cooking and heating with solid fuels, industry and brick kilns, transport, agriculture, and waste and dust. How much each matters differs by country and city, so each country has its own section for each source.</p>
+<p class="layer-meta sans small">Research cutoff {{ CUTOFF }}. A blank cell means the source is not yet covered for that country in this edition, not that it does not matter there.</p></section>
+<div class="table-wrap"><table class="data"><caption>Source sections by country</caption>
+<thead><tr><th scope="col">Source</th>{% for c, lbl in reg.countries.items() %}<th scope="col">{{ lbl }}</th>{% endfor %}</tr></thead><tbody>
+{% for t, tv in reg.themes.items() %}<tr><th scope="row">{{ tv.label }}<br><span class="muted small">{{ tv.about }}</span></th>
+{% for c, lbl in reg.countries.items() %}{% set e = eds_by.get((c, t)) %}<td>{% if e %}<a href="{{ rel }}{{ e._base }}index.html">{{ lbl }}: {{ tv.short|lower }}</a>{% else %}<span class="muted">Not yet covered</span>{% endif %}</td>{% endfor %}</tr>{% endfor %}
+</tbody></table></div>
+{% endblock %}

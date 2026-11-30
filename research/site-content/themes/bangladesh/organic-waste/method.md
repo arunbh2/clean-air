@@ -20,4 +20,4 @@ Barrier ratings describe the evidence that a barrier operates in Bangladesh. Int
 
 ## What remains unknown
 
-The open questions are listed on the [evidence gaps page](../../evidence/gaps.html) as G21 to G26: measured burning contributions in Dhaka, farmer demand for tested compost, contract terms that keep separation reliable, effects on waste workers' incomes, agreed landfill methane estimates, and feed safety for insect larvae.
+The open questions are listed on the [evidence gaps page](../../../evidence/gaps.html) as G21 to G26: measured burning contributions in Dhaka, farmer demand for tested compost, contract terms that keep separation reliable, effects on waste workers' incomes, agreed landfill methane estimates, and feed safety for insect larvae.

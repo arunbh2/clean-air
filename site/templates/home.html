@@ -3,7 +3,7 @@
 <section class="hero">
   <h1>{{ home.headline }}</h1>
   <p class="lede">{{ home.lede }}</p>
-  <p class="cutoff">Evidence to {{ CUTOFF }} · Delhi/NCR anchor case with five contrasting Indian settings</p>
+  <p class="cutoff">Evidence to {{ CUTOFF }} · South and Southeast Asia, country by country and source by source</p>
   <div class="entry-grid">
     {% for e in home.entry_points %}
     <a class="entry" href="{{ e.href }}"><strong>{{ e.label }}</strong><span>{{ e.text }}</span></a>
@@ -38,9 +38,9 @@
   <p class="sans"><a href="{{ mods.vignette.href }}">Follow her story through the evidence</a></p>
 </section>
 <section class="section-rule" aria-labelledby="regional">
-  <h2 id="regional">India, South Asia and Southeast Asia</h2>
+  <h2 id="regional">Across South and Southeast Asia</h2>
   <p class="measure">{{ mods.regional|md("")|safe }}</p>
-  <p class="sans"><a href="places/south-asia.html">South Asia</a> · <a href="places/southeast-asia.html">Southeast Asia</a> · <a href="places/compare.html">Compare countries fairly</a></p>
+  <p class="sans"><a href="places/sources-by-country.html">Where pollution comes from, country by country</a> · <a href="places/south-asia.html">South Asia</a> · <a href="places/southeast-asia.html">Southeast Asia</a> · <a href="places/compare.html">Compare countries fairly</a></p>
 </section>
 <section class="section-rule" aria-labelledby="action">
   <h2 id="action">Action is possible</h2>

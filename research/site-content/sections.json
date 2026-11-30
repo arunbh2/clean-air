@@ -7,7 +7,7 @@
    "health"
   ],
   "simple": {
-   "answer": "Air pollution means tiny particles and gases that get into your lungs and blood. In India almost everyone breathes air dirtier than the World Health Organization's safe level, and studies link it to more than a million early deaths a year [C016][C021].",
+   "answer": "Air pollution means tiny particles and gases that get into your lungs and blood. Across South and Southeast Asia, one death in three in 2021 was linked to it [C146]; in India almost everyone breathes air dirtier than the World Health Organization's safe level, and studies link it to more than a million early deaths a year [C016][C021].",
    "example": "On a smoggy day in Delhi, a rickshaw passenger breathes more soot than the nearest monitor shows [C031].",
    "limitation": "Death totals are model estimates, and the number changes with the assumptions used [C020]."
   }
@@ -28,7 +28,7 @@
  },
  "places": {
   "label": "Places",
-  "intro": "Delhi/NCR in depth, and five contrasting settings that each show something Delhi cannot.",
+  "intro": "Countries and cities across South and Southeast Asia, source by source, with Delhi/NCR and five contrasting Indian settings as detailed cases.",
   "report": [
    "places"
   ],
