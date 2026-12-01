@@ -244,6 +244,9 @@ check("compost and biogas titles tagged to the waste theme", _ok and "waste" in 
 _ok2, _why2, _f2 = _rules.classify({"title": "Compost prices rise in Dhaka", "summary": "", "url": "https://news.example.org/b", "published": "2026-11-20"},
                                    {"id": "fx", "requires": ["pollution", "place"], "default_type": "news", "provenance_kind": "independent_reporting", "org_type": "newsroom", "publisher": "Fixture News"})
 check("compost story without an air-pollution term stays out", not _ok2, _why2)
+_ok3, _why3, _f3 = _rules.classify({"title": "Knowledge, attitude, and practices regarding indoor air pollution among rural women in Dehradun, Uttarakhand", "summary": "",
+                                    "url": "https://journal.example.org/c", "published": "2026-11-20"}, {"id": "fx", "requires": ["pollution", "place"], "default_type": "research", "provenance_kind": "peer_reviewed", "org_type": "publisher", "publisher": "Fixture Journal"})
+check("Indian state and city names (Dehradun, Uttarakhand) tag India", _ok3 and "india" in _f3.get("countries", []), (_ok3, _why3, _f3.get("countries")))
 print(f"signals tests: {passed} passed, {len(failures)} failed")
 for f in failures: print("FAIL", f)
 sys.exit(1 if failures else 0)

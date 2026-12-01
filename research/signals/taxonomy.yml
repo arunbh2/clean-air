@@ -59,7 +59,7 @@ instruction_like:         # titles that read like instructions to an automated s
 countries:
   india:
     label: India
-    patterns: ['\bindia\b(?! ocean)', '\bindian\b(?! ocean)', '\bdelhi\b', '\bncr\b', 'mumbai', 'kolkata', 'chennai', 'bengaluru|bangalore', 'uttar pradesh', '\bbihar\b', 'haryana', 'lucknow', 'kanpur', '\bpatna\b', 'ahmedabad', 'gujarat', 'maharashtra', '\bpune\b', 'jharkhand', 'rajasthan', 'chandigarh', 'odisha', 'kerala', 'tamil nadu', 'karnataka', 'telangana', 'west bengal']
+    patterns: ['\bindia\b(?! ocean)', '\bindian\b(?! ocean)', '\bdelhi\b', '\bncr\b', 'mumbai', 'kolkata', 'chennai', 'bengaluru|bangalore', 'uttar pradesh', '\bbihar\b', 'haryana', 'lucknow', 'kanpur', '\bpatna\b', 'ahmedabad', 'gujarat', 'maharashtra', '\bpune\b', 'jharkhand', 'rajasthan', 'chandigarh', 'odisha', 'kerala', 'tamil nadu', 'karnataka', 'telangana', 'west bengal', 'uttarakhand', 'dehradun', 'himachal', 'madhya pradesh', 'chhattisgarh', 'andhra pradesh', '\bassam\b', 'guwahati', 'jaipur', 'bhopal', 'varanasi', 'nagpur', 'visakhapatnam', 'mizoram', 'meghalaya']
   bangladesh:
     label: Bangladesh
     patterns: ['bangladesh', '\bdhaka\b', 'chattogram|chittagong', 'gazipur', 'narayanganj']
