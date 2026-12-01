@@ -116,7 +116,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-11-30T11:39:08Z",
+   "last_checked_at": "2026-12-01T04:44:25Z",
    "countries": [],
    "country_basis": "",
    "cross_border_region": false,
@@ -643,7 +643,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-11-30T11:39:08Z",
+   "last_checked_at": "2026-12-01T04:44:25Z",
    "countries": [
     "india"
    ],
@@ -783,7 +783,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-11-30T11:39:08Z",
+   "last_checked_at": "2026-12-01T04:44:25Z",
    "countries": [],
    "country_basis": "",
    "cross_border_region": false,
@@ -1385,6 +1385,49 @@
    "feed_run_id": "run-20261123T114338Z"
   },
   {
+   "signal_id": "sig-38a0f4c42457",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.1016/j.seta.2026.105603",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.1016/j.seta.2026.105603",
+   "title_original": "Urban heat island and air quality modelling in India: Mapping the Central India evidence gap",
+   "language": "en",
+   "publisher": "Elsevier BV",
+   "journal": "Sustainable Energy Technologies and Assessments",
+   "publication_type_in_source": "journal-article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2026-12-01",
+   "published_date_precision": "month",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-11-20T10:19:22Z",
+   "discovered_at": "2026-12-01T04:44:25Z",
+   "last_checked_at": "2026-12-01T04:44:25Z",
+   "countries": [
+    "india"
+   ],
+   "country_basis": "title names India",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [],
+   "organisation_ids": [],
+   "related_intervention_ids": [],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (air quality); title names India",
+   "content_flags": [],
+   "feed_run_id": "run-20261201T044425Z"
+  },
+  {
    "signal_id": "sig-3bcfa5d4f6f2",
    "source_registry_id": "europepmc",
    "also_listed_by": [],
@@ -1514,7 +1557,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-30T11:39:08Z",
-   "last_checked_at": "2026-11-30T11:39:08Z",
+   "last_checked_at": "2026-12-01T04:44:25Z",
    "countries": [
     "thailand"
    ],
@@ -2001,7 +2044,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-30T11:39:08Z",
-   "last_checked_at": "2026-11-30T11:39:08Z",
+   "last_checked_at": "2026-12-01T04:44:25Z",
    "countries": [
     "indonesia"
    ],
@@ -2742,6 +2785,56 @@
    "feed_run_id": "run-20261123T114338Z"
   },
   {
+   "signal_id": "sig-948c4b54892d",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.1016/j.atmosenv.2026.122423",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.1016/j.atmosenv.2026.122423",
+   "title_original": "Air quality impacts of post-monsoon crop residue burning in northern India based on regional and global emission inventories",
+   "language": "en",
+   "publisher": "Elsevier BV",
+   "journal": "Atmospheric Environment",
+   "publication_type_in_source": "journal-article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2026-12-01",
+   "published_date_precision": "month",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-10-28T13:38:12Z",
+   "discovered_at": "2026-12-01T04:44:25Z",
+   "last_checked_at": "2026-12-01T04:44:25Z",
+   "countries": [
+    "india"
+   ],
+   "country_basis": "title names India",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "agriculture",
+    "sources-airsheds"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "airshed-management-plans",
+    "crop-residue-markets",
+    "residue-machinery"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (air quality); title names India",
+   "content_flags": [],
+   "feed_run_id": "run-20261201T044425Z"
+  },
+  {
    "signal_id": "sig-95e68c8bbb3e",
    "source_registry_id": "europepmc",
    "also_listed_by": [],
@@ -2856,7 +2949,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-11-30T11:39:08Z",
+   "last_checked_at": "2026-12-01T04:44:25Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -3392,7 +3485,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-11-30T11:39:08Z",
+   "last_checked_at": "2026-12-01T04:44:25Z",
    "countries": [
     "india"
    ],
@@ -3440,7 +3533,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-30T11:39:08Z",
-   "last_checked_at": "2026-11-30T11:39:08Z",
+   "last_checked_at": "2026-12-01T04:44:25Z",
    "countries": [
     "thailand"
    ],
@@ -3579,7 +3672,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-24T12:32:09Z",
-   "last_checked_at": "2026-11-30T11:39:08Z",
+   "last_checked_at": "2026-12-01T04:44:25Z",
    "countries": [
     "india"
    ],
@@ -3710,7 +3803,9 @@
   {
    "signal_id": "sig-d3de5241a971",
    "source_registry_id": "europepmc",
-   "also_listed_by": [],
+   "also_listed_by": [
+    "crossref"
+   ],
    "canonical_url": "https://doi.org/10.1016/j.dialog.2026.100369",
    "previous_urls": [],
    "doi_or_persistent_id": "10.1016/j.dialog.2026.100369",
@@ -3729,7 +3824,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-11-14",
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-11-23T11:43:38Z",
+   "last_checked_at": "2026-12-01T04:44:25Z",
    "countries": [
     "thailand"
    ],
