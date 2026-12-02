@@ -2,6 +2,51 @@
  "schema_version": "1.0",
  "records": [
   {
+   "signal_id": "sig-01264a365e5d",
+   "source_registry_id": "vnexpress",
+   "also_listed_by": [],
+   "canonical_url": "https://e.vnexpress.net/photo/environment/haze-so-thick-in-hanoi-that-drivers-struggle-to-read-road-signs-10-m-away-5151408.html",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "Haze so thick in Hanoi that drivers struggle to read road signs 10 m away",
+   "language": "en",
+   "publisher": "VnExpress",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2026-12-02T04:49:05Z",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2026-12-02T12:29:55Z",
+   "last_checked_at": "2026-12-02T12:29:55Z",
+   "countries": [
+    "vietnam"
+   ],
+   "country_basis": "title names Vietnam",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "cross-border-smoke"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (\\bhaze\\b); title names Vietnam",
+   "content_flags": [],
+   "feed_run_id": "run-20261202T122955Z"
+  },
+  {
    "signal_id": "sig-02ba30647ceb",
    "source_registry_id": "europepmc",
    "also_listed_by": [],
@@ -301,7 +346,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-11-28",
    "discovered_at": "2026-11-28T10:29:30Z",
-   "last_checked_at": "2026-11-30T11:39:08Z",
+   "last_checked_at": "2026-12-02T12:29:55Z",
    "countries": [
     "philippines"
    ],
@@ -323,6 +368,114 @@
    "inclusion_reason": "included: air-pollution term in title (pm ?2\\.5); title names Philippines",
    "content_flags": [],
    "feed_run_id": "run-20261128T102930Z"
+  },
+  {
+   "signal_id": "sig-0f17d108ee03",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.21203/rs.3.rs-11687029/v1",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.21203/rs.3.rs-11687029/v1",
+   "title_original": "Seasonal Variations in Bioaerosols and Indoor Air Quality in a Hospital in Northern Thailand",
+   "language": "en",
+   "publisher": "Springer Science and Business Media LLC",
+   "journal": null,
+   "publication_type_in_source": "posted-content",
+   "source_type": "preprint",
+   "provenance_kind": "preprint",
+   "is_preprint": true,
+   "published_at": "2026-12-02",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-02T10:09:05Z",
+   "discovered_at": "2026-12-02T12:29:55Z",
+   "last_checked_at": "2026-12-02T12:29:55Z",
+   "countries": [
+    "thailand"
+   ],
+   "country_basis": "title names Thailand",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "exposure",
+    "health",
+    "indoor-protection",
+    "monitoring"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "classroom-purifiers",
+    "community-led-monitoring",
+    "health-readiness",
+    "low-cost-sensors-action",
+    "mass-masks",
+    "new-clean-air-shelters",
+    "night-shelter-filtration"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (air quality); title names Thailand",
+   "content_flags": [],
+   "feed_run_id": "run-20261202T122955Z"
+  },
+  {
+   "signal_id": "sig-0f36acaa8096",
+   "source_registry_id": "dawn",
+   "also_listed_by": [],
+   "canonical_url": "https://www.dawn.com/news/2048515/lahores-aqi-crosses-500-as-provincial-capital-tops-list-of-most-polluted-major-cities-worldwide",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "Lahore's AQI crosses 500 as provincial capital tops list of most polluted major cities worldwide",
+   "language": "en",
+   "publisher": "Dawn (Pakistan)",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2026-12-02T06:31:55Z",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2026-12-02T12:29:55Z",
+   "last_checked_at": "2026-12-02T12:29:55Z",
+   "countries": [
+    "india",
+    "pakistan"
+   ],
+   "country_basis": "title names Pakistan; summary names India",
+   "cross_border_region": false,
+   "ambiguous_places": [
+    "punjab"
+   ],
+   "subjects": [
+    "exposure",
+    "governance"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "airshed-management-plans",
+    "independent-evaluation"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (\\baqi\\b|air quality index); title names Pakistan; summary names India",
+   "content_flags": [],
+   "feed_run_id": "run-20261202T122955Z"
   },
   {
    "signal_id": "sig-13a8ad9a9f87",
@@ -443,7 +596,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-11-23T06:14:44Z",
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-11-30T11:39:08Z",
+   "last_checked_at": "2026-12-02T12:29:55Z",
    "countries": [],
    "country_basis": "names a region in scope (south asia)",
    "cross_border_region": true,
@@ -545,7 +698,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-11-23T21:12:17Z",
    "discovered_at": "2026-11-24T01:42:06Z",
-   "last_checked_at": "2026-11-30T11:39:08Z",
+   "last_checked_at": "2026-12-02T12:29:55Z",
    "countries": [
     "india"
    ],
@@ -643,7 +796,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-01T04:44:25Z",
+   "last_checked_at": "2026-12-02T12:29:55Z",
    "countries": [
     "india"
    ],
@@ -783,7 +936,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-01T04:44:25Z",
+   "last_checked_at": "2026-12-02T12:29:55Z",
    "countries": [],
    "country_basis": "",
    "cross_border_region": false,
@@ -1406,7 +1559,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-11-20T10:19:22Z",
    "discovered_at": "2026-12-01T04:44:25Z",
-   "last_checked_at": "2026-12-01T04:44:25Z",
+   "last_checked_at": "2026-12-02T12:29:55Z",
    "countries": [
     "india"
    ],
@@ -2044,7 +2197,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-30T11:39:08Z",
-   "last_checked_at": "2026-12-01T04:44:25Z",
+   "last_checked_at": "2026-12-02T12:29:55Z",
    "countries": [
     "indonesia"
    ],
@@ -2457,7 +2610,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-11-27",
    "discovered_at": "2026-11-27T10:54:42Z",
-   "last_checked_at": "2026-11-30T11:39:08Z",
+   "last_checked_at": "2026-12-02T12:29:55Z",
    "countries": [
     "pakistan"
    ],
@@ -2785,6 +2938,94 @@
    "feed_run_id": "run-20261123T114338Z"
   },
   {
+   "signal_id": "sig-92e81d31e109",
+   "source_registry_id": "vnexpress",
+   "also_listed_by": [],
+   "canonical_url": "https://e.vnexpress.net/news/news/environment/hanoi-s-air-ranked-third-worst-among-world-s-major-cities-tuesday-morning-5150988.html",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "Hanoi's air ranked third-worst among world's major cities Tuesday morning",
+   "language": "en",
+   "publisher": "VnExpress",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2026-12-01T06:58:08Z",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2026-12-02T12:29:55Z",
+   "last_checked_at": "2026-12-02T12:29:55Z",
+   "countries": [
+    "india",
+    "pakistan",
+    "vietnam"
+   ],
+   "country_basis": "title names Vietnam; summary names India, Pakistan",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [],
+   "organisation_ids": [],
+   "related_intervention_ids": [],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: two or more air-pollution terms in summary; title names Vietnam; summary names India, Pakistan",
+   "content_flags": [],
+   "feed_run_id": "run-20261202T122955Z"
+  },
+  {
+   "signal_id": "sig-93fff78aa41e",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.1007/s44274-026-01257-3",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.1007/s44274-026-01257-3",
+   "title_original": "Spatiotemporal assessment of urban air pollution in Bengaluru, India from 2018 to 2025",
+   "language": "en",
+   "publisher": "Springer Science and Business Media LLC",
+   "journal": "Discover Environment",
+   "publication_type_in_source": "journal-article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2026-12-02",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-02T11:09:37Z",
+   "discovered_at": "2026-12-02T12:29:55Z",
+   "last_checked_at": "2026-12-02T12:29:55Z",
+   "countries": [
+    "india"
+   ],
+   "country_basis": "title names India",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [],
+   "organisation_ids": [],
+   "related_intervention_ids": [],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (air pollut); title names India",
+   "content_flags": [],
+   "feed_run_id": "run-20261202T122955Z"
+  },
+  {
    "signal_id": "sig-948c4b54892d",
    "source_registry_id": "crossref",
    "also_listed_by": [],
@@ -2806,7 +3047,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-10-28T13:38:12Z",
    "discovered_at": "2026-12-01T04:44:25Z",
-   "last_checked_at": "2026-12-01T04:44:25Z",
+   "last_checked_at": "2026-12-02T12:29:55Z",
    "countries": [
     "india"
    ],
@@ -2949,7 +3190,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-01T04:44:25Z",
+   "last_checked_at": "2026-12-02T12:29:55Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -3241,7 +3482,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-11-24",
    "discovered_at": "2026-11-24T12:32:09Z",
-   "last_checked_at": "2026-11-30T11:39:08Z",
+   "last_checked_at": "2026-12-02T12:29:55Z",
    "countries": [
     "india"
    ],
@@ -3485,7 +3726,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-01T04:44:25Z",
+   "last_checked_at": "2026-12-02T12:29:55Z",
    "countries": [
     "india"
    ],
@@ -3533,7 +3774,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-30T11:39:08Z",
-   "last_checked_at": "2026-12-01T04:44:25Z",
+   "last_checked_at": "2026-12-02T12:29:55Z",
    "countries": [
     "thailand"
    ],
@@ -3601,6 +3842,51 @@
    "inclusion_reason": "included: air-pollution term in title (pm ?2\\.5); title names Thailand",
    "content_flags": [],
    "feed_run_id": "run-20261123T114338Z"
+  },
+  {
+   "signal_id": "sig-c9bc4085e5bb",
+   "source_registry_id": "europepmc",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.21203/rs.3.rs-11513001/v1",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.21203/rs.3.rs-11513001/v1",
+   "title_original": "Environmental Changes in Ghaziabad (India) during the COVID-19 Lockdown: AQI and Surface Temperature Analysis",
+   "language": "en",
+   "publisher": "Research Square",
+   "journal": "Research Square",
+   "publication_type_in_source": "Preprint",
+   "source_type": "preprint",
+   "provenance_kind": "preprint",
+   "is_preprint": true,
+   "published_at": "2026-11-30",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-01",
+   "discovered_at": "2026-12-02T12:29:55Z",
+   "last_checked_at": "2026-12-02T12:29:55Z",
+   "countries": [
+    "india"
+   ],
+   "country_basis": "title names India",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "exposure"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (\\baqi\\b|air quality index); title names India",
+   "content_flags": [],
+   "feed_run_id": "run-20261202T122955Z"
   },
   {
    "signal_id": "sig-caf5ebc2f2c4",
@@ -3672,7 +3958,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-24T12:32:09Z",
-   "last_checked_at": "2026-12-01T04:44:25Z",
+   "last_checked_at": "2026-12-02T12:29:55Z",
    "countries": [
     "india"
    ],
@@ -3720,7 +4006,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-11-26",
    "discovered_at": "2026-11-26T10:56:09Z",
-   "last_checked_at": "2026-11-30T11:39:08Z",
+   "last_checked_at": "2026-12-02T12:29:55Z",
    "countries": [
     "bangladesh"
    ],
@@ -3748,6 +4034,57 @@
    "inclusion_reason": "included: air-pollution term in title (air quality); title names Bangladesh",
    "content_flags": [],
    "feed_run_id": "run-20261126T105609Z"
+  },
+  {
+   "signal_id": "sig-d1102103e059",
+   "source_registry_id": "europepmc",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.21203/rs.3.rs-11737293/v1",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.21203/rs.3.rs-11737293/v1",
+   "title_original": "Fine particulate matter and modelled attributable fractions of mortality in Koshi Province, Nepal, 2000–2024: a district-level analysis of satellite-derived estimates",
+   "language": "en",
+   "publisher": "Research Square",
+   "journal": "Research Square",
+   "publication_type_in_source": "Preprint",
+   "source_type": "preprint",
+   "provenance_kind": "preprint",
+   "is_preprint": true,
+   "published_at": "2026-11-30",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-01",
+   "discovered_at": "2026-12-02T12:29:55Z",
+   "last_checked_at": "2026-12-02T12:29:55Z",
+   "countries": [
+    "nepal"
+   ],
+   "country_basis": "title names Nepal; names a region in scope (south asia)",
+   "cross_border_region": true,
+   "ambiguous_places": [],
+   "subjects": [
+    "exposure",
+    "health",
+    "monitoring"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "community-led-monitoring",
+    "health-readiness",
+    "low-cost-sensors-action"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (particulate); title names Nepal; names a region in scope (south asia)",
+   "content_flags": [],
+   "feed_run_id": "run-20261202T122955Z"
   },
   {
    "signal_id": "sig-d25ad40c2f47",
@@ -3824,7 +4161,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-11-14",
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-01T04:44:25Z",
+   "last_checked_at": "2026-12-02T12:29:55Z",
    "countries": [
     "thailand"
    ],
