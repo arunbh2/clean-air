@@ -23,7 +23,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-02T12:29:55Z",
-   "last_checked_at": "2026-12-02T12:29:55Z",
+   "last_checked_at": "2026-12-03T16:37:38Z",
    "countries": [
     "vietnam"
    ],
@@ -346,7 +346,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-11-28",
    "discovered_at": "2026-11-28T10:29:30Z",
-   "last_checked_at": "2026-12-02T12:29:55Z",
+   "last_checked_at": "2026-12-03T16:37:38Z",
    "countries": [
     "philippines"
    ],
@@ -372,7 +372,9 @@
   {
    "signal_id": "sig-0f17d108ee03",
    "source_registry_id": "crossref",
-   "also_listed_by": [],
+   "also_listed_by": [
+    "europepmc"
+   ],
    "canonical_url": "https://doi.org/10.21203/rs.3.rs-11687029/v1",
    "previous_urls": [],
    "doi_or_persistent_id": "10.21203/rs.3.rs-11687029/v1",
@@ -391,7 +393,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-02T10:09:05Z",
    "discovered_at": "2026-12-02T12:29:55Z",
-   "last_checked_at": "2026-12-02T12:29:55Z",
+   "last_checked_at": "2026-12-03T16:37:38Z",
    "countries": [
     "thailand"
    ],
@@ -547,7 +549,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-11-24T01:42:06Z",
+   "last_checked_at": "2026-12-03T16:37:38Z",
    "countries": [
     "myanmar"
    ],
@@ -796,7 +798,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-02T12:29:55Z",
+   "last_checked_at": "2026-12-03T16:37:38Z",
    "countries": [
     "india"
    ],
@@ -915,6 +917,70 @@
    "feed_run_id": "run-20261123T114338Z"
   },
   {
+   "signal_id": "sig-246b1604b463",
+   "source_registry_id": "dawn",
+   "also_listed_by": [],
+   "canonical_url": "https://www.dawn.com/news/2048750/air-quality-deteriorates-further-across-punjab-faisalabad-tops-national-list-followed-by-lahore",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "Air quality deteriorates further across Punjab; Faisalabad tops national list, followed by Lahore",
+   "language": "en",
+   "publisher": "Dawn (Pakistan)",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2026-12-03T09:45:04Z",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2026-12-03T16:37:38Z",
+   "last_checked_at": "2026-12-03T16:37:38Z",
+   "countries": [
+    "india",
+    "pakistan"
+   ],
+   "country_basis": "title names Pakistan; summary names India",
+   "cross_border_region": false,
+   "ambiguous_places": [
+    "punjab"
+   ],
+   "subjects": [
+    "exposure",
+    "governance",
+    "health",
+    "kilns-industry",
+    "monitoring",
+    "transport"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "airshed-management-plans",
+    "community-led-monitoring",
+    "continuous-emissions-monitoring",
+    "e-bus-fleet-renewal",
+    "health-readiness",
+    "independent-evaluation",
+    "industrial-boiler-transition",
+    "kiln-transition",
+    "low-cost-sensors-action",
+    "vehicle-inspection-maintenance"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (air quality); title names Pakistan; summary names India",
+   "content_flags": [],
+   "feed_run_id": "run-20261203T163738Z"
+  },
+  {
    "signal_id": "sig-24e5c9c3d630",
    "source_registry_id": "the-hindu-environment",
    "also_listed_by": [],
@@ -936,7 +1002,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-02T12:29:55Z",
+   "last_checked_at": "2026-12-03T16:37:38Z",
    "countries": [],
    "country_basis": "",
    "cross_border_region": false,
@@ -1559,7 +1625,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-11-20T10:19:22Z",
    "discovered_at": "2026-12-01T04:44:25Z",
-   "last_checked_at": "2026-12-02T12:29:55Z",
+   "last_checked_at": "2026-12-03T16:37:38Z",
    "countries": [
     "india"
    ],
@@ -1651,7 +1717,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-11-24T01:42:06Z",
+   "last_checked_at": "2026-12-03T16:37:38Z",
    "countries": [
     "indonesia",
     "singapore",
@@ -2031,6 +2097,53 @@
    "feed_run_id": "run-20261128T102930Z"
   },
   {
+   "signal_id": "sig-48cc0e110fae",
+   "source_registry_id": "europepmc",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.21203/rs.3.rs-11822033/v1",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.21203/rs.3.rs-11822033/v1",
+   "title_original": "Household biomass cooking, passive tobacco smoke, and oral functional decline among midlife and older women in China and India: a parallel cross-national cohort and survey analysis",
+   "language": "en",
+   "publisher": "Research Square",
+   "journal": "Research Square",
+   "publication_type_in_source": "Preprint",
+   "source_type": "preprint",
+   "provenance_kind": "preprint",
+   "is_preprint": true,
+   "published_at": "2026-11-30",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-01",
+   "discovered_at": "2026-12-03T16:37:38Z",
+   "last_checked_at": "2026-12-03T16:37:38Z",
+   "countries": [
+    "india"
+   ],
+   "country_basis": "title names India",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "clean-cooking"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "clean-cooking-sustained"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (biomass cooking|household biomass|biomass fuels?); title names India",
+   "content_flags": [],
+   "feed_run_id": "run-20261203T163738Z"
+  },
+  {
    "signal_id": "sig-4a6f04f4d551",
    "source_registry_id": "europepmc",
    "also_listed_by": [],
@@ -2074,6 +2187,52 @@
    "inclusion_reason": "included: air-pollution term in title (pm ?2\\.5); title names Vietnam",
    "content_flags": [],
    "feed_run_id": "run-20261123T114338Z"
+  },
+  {
+   "signal_id": "sig-4f8ed58086b3",
+   "source_registry_id": "the-hindu-environment",
+   "also_listed_by": [],
+   "canonical_url": "https://www.thehindu.com/sci-tech/energy-and-environment/earthshot-prize-finalists-offer-climate-solutions-for-mumbai-from-wildfire-detection-to-coastal-protection-and-heat-resilience/article71727370.ece",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "Earthshot Prize finalists offer climate solutions for Mumbai, from wildfire detection to coastal protection and heat resilience",
+   "language": "en",
+   "publisher": "The Hindu",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2026-11-21T06:06:30Z",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2026-12-03T16:37:38Z",
+   "last_checked_at": "2026-12-03T16:37:38Z",
+   "countries": [
+    "india"
+   ],
+   "country_basis": "title names India",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "climate",
+    "cross-border-smoke"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (wildfires?|forest fires?|land fires?|fire-free farming); title names India",
+   "content_flags": [],
+   "feed_run_id": "run-20261203T163738Z"
   },
   {
    "signal_id": "sig-50ac95a1421c",
@@ -2197,7 +2356,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-30T11:39:08Z",
-   "last_checked_at": "2026-12-02T12:29:55Z",
+   "last_checked_at": "2026-12-03T16:37:38Z",
    "countries": [
     "indonesia"
    ],
@@ -2325,6 +2484,51 @@
    "feed_run_id": "run-20261123T114338Z"
   },
   {
+   "signal_id": "sig-5e13620a92ea",
+   "source_registry_id": "eco-business",
+   "also_listed_by": [],
+   "canonical_url": "https://www.eco-business.com/news/indonesian-communities-turn-to-fire-free-farming-as-wildfires-spread/",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "Indonesian communities turn to fire-free farming as wildfires spread",
+   "language": "en",
+   "publisher": "Eco-Business",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2026-11-28T16:30:00Z",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2026-12-03T16:37:38Z",
+   "last_checked_at": "2026-12-03T16:37:38Z",
+   "countries": [
+    "indonesia"
+   ],
+   "country_basis": "title names Indonesia",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "cross-border-smoke"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (wildfires?|forest fires?|land fires?|fire-free farming); title names Indonesia",
+   "content_flags": [],
+   "feed_run_id": "run-20261203T163738Z"
+  },
+  {
    "signal_id": "sig-6024b26882a2",
    "source_registry_id": "europepmc",
    "also_listed_by": [],
@@ -2429,6 +2633,57 @@
    "feed_run_id": "run-20261123T114338Z"
   },
   {
+   "signal_id": "sig-606f2e210141",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.3126/njs.v3i1.102418",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.3126/njs.v3i1.102418",
+   "title_original": "Increasing Vehicular Consumption and Rising Urban Air Pollution: Introspecting the Ecological Self within a Risk Society",
+   "language": "en",
+   "publisher": "Nepal Journals Online (JOL)",
+   "journal": "Nepal Journal of Sociology",
+   "publication_type_in_source": "journal-article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2026-12-03",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-03T09:09:39Z",
+   "discovered_at": "2026-12-03T16:37:38Z",
+   "last_checked_at": "2026-12-03T16:37:38Z",
+   "countries": [
+    "nepal"
+   ],
+   "country_basis": "summary names Nepal; names a region in scope (south asia)",
+   "cross_border_region": true,
+   "ambiguous_places": [],
+   "subjects": [
+    "cross-border-smoke",
+    "finance",
+    "justice",
+    "transport"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "e-bus-fleet-renewal",
+    "vehicle-inspection-maintenance"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (air pollut); summary names Nepal; names a region in scope (south asia)",
+   "content_flags": [],
+   "feed_run_id": "run-20261203T163738Z"
+  },
+  {
    "signal_id": "sig-610c5f74986c",
    "source_registry_id": "state-of-global-air",
    "also_listed_by": [],
@@ -2450,7 +2705,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-11-24T01:42:06Z",
+   "last_checked_at": "2026-12-03T16:37:38Z",
    "countries": [
     "india",
     "myanmar"
@@ -2610,7 +2865,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-11-27",
    "discovered_at": "2026-11-27T10:54:42Z",
-   "last_checked_at": "2026-12-02T12:29:55Z",
+   "last_checked_at": "2026-12-03T16:37:38Z",
    "countries": [
     "pakistan"
    ],
@@ -2959,7 +3214,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-02T12:29:55Z",
-   "last_checked_at": "2026-12-02T12:29:55Z",
+   "last_checked_at": "2026-12-03T16:37:38Z",
    "countries": [
     "india",
     "pakistan",
@@ -3004,7 +3259,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-02T11:09:37Z",
    "discovered_at": "2026-12-02T12:29:55Z",
-   "last_checked_at": "2026-12-02T12:29:55Z",
+   "last_checked_at": "2026-12-03T16:37:38Z",
    "countries": [
     "india"
    ],
@@ -3047,7 +3302,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-10-28T13:38:12Z",
    "discovered_at": "2026-12-01T04:44:25Z",
-   "last_checked_at": "2026-12-02T12:29:55Z",
+   "last_checked_at": "2026-12-03T16:37:38Z",
    "countries": [
     "india"
    ],
@@ -3190,7 +3445,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-02T12:29:55Z",
+   "last_checked_at": "2026-12-03T16:37:38Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -3219,6 +3474,59 @@
    "inclusion_reason": "included: air-pollution term in title (air pollut); names a region in scope (south[- ]east asia)",
    "content_flags": [],
    "feed_run_id": "run-20261123T114338Z"
+  },
+  {
+   "signal_id": "sig-9eb23ab6e49b",
+   "source_registry_id": "europepmc",
+   "also_listed_by": [
+    "crossref"
+   ],
+   "canonical_url": "https://doi.org/10.1007/s13312-026-00452-y",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.1007/s13312-026-00452-y",
+   "title_original": "Viral Trends, Clinical Profile, and Ambient Air Quality in Children Hospitalized With Acute Lower Respiratory Tract Infections: A Single-Center Study From Northern India.",
+   "language": "en",
+   "publisher": "Indian pediatrics",
+   "journal": "Indian pediatrics",
+   "publication_type_in_source": "IM; Journal Article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2026-12-02",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-03",
+   "discovered_at": "2026-12-03T16:37:38Z",
+   "last_checked_at": "2026-12-03T16:37:38Z",
+   "countries": [
+    "india"
+   ],
+   "country_basis": "title names India",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "children-schools",
+    "exposure",
+    "health"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "classroom-purifiers",
+    "health-readiness",
+    "school-education"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (air quality); title names India",
+   "content_flags": [],
+   "feed_run_id": "run-20261203T163738Z"
   },
   {
    "signal_id": "sig-a1a494e5d67d",
@@ -3363,6 +3671,54 @@
    "feed_run_id": "run-20261123T114338Z"
   },
   {
+   "signal_id": "sig-a37267e8074f",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.36685/jehs.v3i3.1832",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.36685/jehs.v3i3.1832",
+   "title_original": "Distribution of Air Pollution Sources on Changes in Public Health in North Konawe Regency",
+   "language": "en",
+   "publisher": "Indonesian Public Health Association",
+   "journal": "Journal of Epidemiology and Health Science",
+   "publication_type_in_source": "journal-article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2026-12-03",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-03T03:04:37Z",
+   "discovered_at": "2026-12-03T16:37:38Z",
+   "last_checked_at": "2026-12-03T16:37:38Z",
+   "countries": [
+    "indonesia"
+   ],
+   "country_basis": "summary names Indonesia",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "exposure",
+    "health"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "health-readiness"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (air pollut); summary names Indonesia",
+   "content_flags": [],
+   "feed_run_id": "run-20261203T163738Z"
+  },
+  {
    "signal_id": "sig-a4125006eaca",
    "source_registry_id": "europepmc",
    "also_listed_by": [],
@@ -3429,7 +3785,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-11-24T01:42:06Z",
+   "last_checked_at": "2026-12-03T16:37:38Z",
    "countries": [],
    "country_basis": "names a region in scope (south asia)",
    "cross_border_region": true,
@@ -3649,6 +4005,53 @@
    "feed_run_id": "run-20261123T114338Z"
   },
   {
+   "signal_id": "sig-b4a2a8319ad2",
+   "source_registry_id": "vnexpress",
+   "also_listed_by": [],
+   "canonical_url": "https://e.vnexpress.net/news/news/environment/one-morning-in-hanoi-s-toxic-air-can-harm-lungs-like-smoking-two-packs-of-cigarettes-expert-5151522.html",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "One morning in Hanoi's toxic air can harm lungs like smoking two packs of cigarettes: expert",
+   "language": "en",
+   "publisher": "VnExpress",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2026-12-02T23:02:59Z",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2026-12-03T16:37:38Z",
+   "last_checked_at": "2026-12-03T16:37:38Z",
+   "countries": [
+    "vietnam"
+   ],
+   "country_basis": "title names Vietnam",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "health"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "health-readiness"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (toxic air|dirty air|breathable air); title names Vietnam",
+   "content_flags": [],
+   "feed_run_id": "run-20261203T163738Z"
+  },
+  {
    "signal_id": "sig-b99afa889715",
    "source_registry_id": "europepmc",
    "also_listed_by": [],
@@ -3705,6 +4108,55 @@
    "feed_run_id": "run-20261123T114338Z"
   },
   {
+   "signal_id": "sig-bc7545280bcb",
+   "source_registry_id": "bangkok-post",
+   "also_listed_by": [],
+   "canonical_url": "https://www.bangkokpost.com/thailand/general/3365676/city-hall-prepares-for-pm25-season-in-bangkok",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "City Hall prepares for PM2.5 season in Bangkok",
+   "language": "en",
+   "publisher": "Bangkok Post",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2026-12-03T07:29:00Z",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2026-12-03T16:37:38Z",
+   "last_checked_at": "2026-12-03T16:37:38Z",
+   "countries": [
+    "thailand"
+   ],
+   "country_basis": "title names Thailand",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "exposure",
+    "governance"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "airshed-management-plans",
+    "independent-evaluation"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (pm ?2\\.5); title names Thailand",
+   "content_flags": [],
+   "feed_run_id": "run-20261203T163738Z"
+  },
+  {
    "signal_id": "sig-bdb0cbf49447",
    "source_registry_id": "hei",
    "also_listed_by": [],
@@ -3726,7 +4178,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-02T12:29:55Z",
+   "last_checked_at": "2026-12-03T16:37:38Z",
    "countries": [
     "india"
    ],
@@ -3774,7 +4226,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-30T11:39:08Z",
-   "last_checked_at": "2026-12-02T12:29:55Z",
+   "last_checked_at": "2026-12-03T16:37:38Z",
    "countries": [
     "thailand"
    ],
@@ -3865,7 +4317,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-01",
    "discovered_at": "2026-12-02T12:29:55Z",
-   "last_checked_at": "2026-12-02T12:29:55Z",
+   "last_checked_at": "2026-12-03T16:37:38Z",
    "countries": [
     "india"
    ],
@@ -3958,7 +4410,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-24T12:32:09Z",
-   "last_checked_at": "2026-12-02T12:29:55Z",
+   "last_checked_at": "2026-12-03T16:37:38Z",
    "countries": [
     "india"
    ],
@@ -4057,7 +4509,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-01",
    "discovered_at": "2026-12-02T12:29:55Z",
-   "last_checked_at": "2026-12-02T12:29:55Z",
+   "last_checked_at": "2026-12-03T16:37:38Z",
    "countries": [
     "nepal"
    ],
@@ -4161,7 +4613,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-11-14",
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-02T12:29:55Z",
+   "last_checked_at": "2026-12-03T16:37:38Z",
    "countries": [
     "thailand"
    ],
@@ -4428,6 +4880,51 @@
    "inclusion_reason": "included: air-pollution term in title (ground-level ozone|ozone pollution); title names India",
    "content_flags": [],
    "feed_run_id": "run-20261123T114338Z"
+  },
+  {
+   "signal_id": "sig-e5f2baa9a63a",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.3390/air4040035",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.3390/air4040035",
+   "title_original": "Air Pollution Knowledge and Protective Practices Among Adults in an Urban Resettlement Community in Delhi, India",
+   "language": "en",
+   "publisher": "MDPI AG",
+   "journal": "Air",
+   "publication_type_in_source": "journal-article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2026-12-02",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-02T13:11:00Z",
+   "discovered_at": "2026-12-03T16:37:38Z",
+   "last_checked_at": "2026-12-03T16:37:38Z",
+   "countries": [
+    "india"
+   ],
+   "country_basis": "title names India",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "justice"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (air pollut); title names India",
+   "content_flags": [],
+   "feed_run_id": "run-20261203T163738Z"
   },
   {
    "signal_id": "sig-e7219b17fa3c",
