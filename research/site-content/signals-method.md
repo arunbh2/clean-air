@@ -15,7 +15,7 @@ Inclusion follows written rules (published in the [source registry](sources.html
 
 - **An air-pollution term.** For research indexes the term has to be in the title; for news and institutional feeds it can be in the title, or appear at least twice in the publisher's own summary.
 - **A place in scope.** A country, city or state from the list, or a named region such as South Asia, the Indo-Gangetic Plain or ASEAN. Feeds that only cover the region are exempt from this test.
-- **Exclusions.** Water, plastic, noise and soil pollution without an air term; tobacco; airlines and air forces; stock-market items. Titles that read like instructions to an automated system are held back for a person to look at.
+- **Exclusions.** Water, plastic, noise and soil pollution, and tobacco, without an air term; airlines and air forces; stock-market items. Titles that read like instructions to an automated system are held back for a person to look at.
 - **A safe link.** Only HTTPS links are kept. Tracking parameters are removed.
 
 Country tags need the country, a city or a state in the title or the publisher's summary. A record that names more than four countries is tagged as regional rather than country by country. An ambiguous name such as Punjab gives no country tag on its own. Topic tags come from words in the same text and say what the record mentions, not what it shows.

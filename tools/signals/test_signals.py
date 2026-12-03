@@ -247,6 +247,13 @@ check("compost story without an air-pollution term stays out", not _ok2, _why2)
 _ok3, _why3, _f3 = _rules.classify({"title": "Knowledge, attitude, and practices regarding indoor air pollution among rural women in Dehradun, Uttarakhand", "summary": "",
                                     "url": "https://journal.example.org/c", "published": "2026-11-20"}, {"id": "fx", "requires": ["pollution", "place"], "default_type": "research", "provenance_kind": "peer_reviewed", "org_type": "publisher", "publisher": "Fixture Journal"})
 check("Indian state and city names (Dehradun, Uttarakhand) tag India", _ok3 and "india" in _f3.get("countries", []), (_ok3, _why3, _f3.get("countries")))
+_src = {"id": "fx", "requires": ["pollution", "place"], "default_type": "research", "provenance_kind": "peer_reviewed", "org_type": "publisher", "publisher": "Fixture Journal"}
+_ok4, _why4, _ = _rules.classify({"title": "Household biomass cooking, passive tobacco smoke, and oral functional decline among women in China and India", "summary": "", "url": "https://journal.example.org/d", "published": "2026-11-20"}, _src)
+check("household biomass cooking with tobacco co-exposure is kept", _ok4, _why4)
+_ok5, _why5, _ = _rules.classify({"title": "Smoking cessation clinic opens in Delhi", "summary": "", "url": "https://journal.example.org/e", "published": "2026-11-20"}, _src)
+check("tobacco story without an air-pollution term stays out", not _ok5, _why5)
+_ok6, _why6, _ = _rules.classify({"title": "Indonesian communities turn to fire-free farming as wildfires spread", "summary": "", "url": "https://journal.example.org/f", "published": "2026-11-20"}, _src)
+check("wildfire and fire-free farming stories in scope are kept", _ok6, _why6)
 print(f"signals tests: {passed} passed, {len(failures)} failed")
 for f in failures: print("FAIL", f)
 sys.exit(1 if failures else 0)
