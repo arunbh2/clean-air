@@ -29,6 +29,8 @@ pollution_terms:
   - 'toxic air|dirty air|breathable air'
   - 'dust pollution|road dust'
   - 'wildfire smoke|forest fire smoke|peat(land)? fires?|transboundary haze'
+  - 'wildfires?|forest fires?|land fires?|fire-free farming'   # forest and land fires sections
+  - 'biomass cooking|household biomass|biomass fuels?'
   - 'air purifier'
   - '\bgrap\b|graded response action plan'
   - '\bncap\b|national clean air programme'
@@ -39,8 +41,8 @@ exclude_terms:            # excluded unless a specific air-pollution term above 
   - 'noise pollution'
   - 'light pollution'
   - 'soil pollution'
+  - 'tobacco|smoking cessation|e-cigarette'   # kept when the title also names household or ambient air pollution
 exclude_always:           # excluded whatever else matches
-  - 'tobacco|smoking cessation|e-cigarette'
   - 'sensex|nifty|stock price|share price|shares (rose|fell|surge|slump)'
   - '\bair force\b|\bair ?strike|\bairline|\bair india\b|air traffic'
   - 'tomato leaf curl'
