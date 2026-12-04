@@ -23,7 +23,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-02T12:29:55Z",
-   "last_checked_at": "2026-12-03T16:37:38Z",
+   "last_checked_at": "2026-12-04T13:42:34Z",
    "countries": [
     "vietnam"
    ],
@@ -346,7 +346,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-11-28",
    "discovered_at": "2026-11-28T10:29:30Z",
-   "last_checked_at": "2026-12-03T16:37:38Z",
+   "last_checked_at": "2026-12-04T13:42:34Z",
    "countries": [
     "philippines"
    ],
@@ -393,7 +393,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-02T10:09:05Z",
    "discovered_at": "2026-12-02T12:29:55Z",
-   "last_checked_at": "2026-12-03T16:37:38Z",
+   "last_checked_at": "2026-12-04T13:42:34Z",
    "countries": [
     "thailand"
    ],
@@ -981,6 +981,58 @@
    "feed_run_id": "run-20261203T163738Z"
   },
   {
+   "signal_id": "sig-246f1c3130cb",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.48175/ijarsct-41357",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.48175/ijarsct-41357",
+   "title_original": "An Explainable Artificial Intelligence-Driven Framework for Air Pollution Monitoring, Prediction and Control in Pune City",
+   "language": "en",
+   "publisher": "Naksh Solutions",
+   "journal": "International Journal of Advanced Research in Science Communication and Technology",
+   "publication_type_in_source": "journal-article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2026-12-04",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-04T11:06:26Z",
+   "discovered_at": "2026-12-04T13:42:34Z",
+   "last_checked_at": "2026-12-04T13:42:34Z",
+   "countries": [
+    "india"
+   ],
+   "country_basis": "title names India",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "dust-construction",
+    "monitoring",
+    "transport"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "community-led-monitoring",
+    "e-bus-fleet-renewal",
+    "low-cost-sensors-action",
+    "vehicle-inspection-maintenance"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (air pollut); title names India",
+   "content_flags": [],
+   "feed_run_id": "run-20261204T134234Z"
+  },
+  {
    "signal_id": "sig-24e5c9c3d630",
    "source_registry_id": "the-hindu-environment",
    "also_listed_by": [],
@@ -1002,7 +1054,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-03T16:37:38Z",
+   "last_checked_at": "2026-12-04T13:42:34Z",
    "countries": [],
    "country_basis": "",
    "cross_border_region": false,
@@ -1625,7 +1677,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-11-20T10:19:22Z",
    "discovered_at": "2026-12-01T04:44:25Z",
-   "last_checked_at": "2026-12-03T16:37:38Z",
+   "last_checked_at": "2026-12-04T13:42:34Z",
    "countries": [
     "india"
    ],
@@ -2118,7 +2170,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-01",
    "discovered_at": "2026-12-03T16:37:38Z",
-   "last_checked_at": "2026-12-03T16:37:38Z",
+   "last_checked_at": "2026-12-04T13:42:34Z",
    "countries": [
     "india"
    ],
@@ -2210,7 +2262,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-03T16:37:38Z",
-   "last_checked_at": "2026-12-03T16:37:38Z",
+   "last_checked_at": "2026-12-04T13:42:34Z",
    "countries": [
     "india"
    ],
@@ -2356,7 +2408,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-30T11:39:08Z",
-   "last_checked_at": "2026-12-03T16:37:38Z",
+   "last_checked_at": "2026-12-04T13:42:34Z",
    "countries": [
     "indonesia"
    ],
@@ -2484,6 +2536,54 @@
    "feed_run_id": "run-20261123T114338Z"
   },
   {
+   "signal_id": "sig-5b03a4dafa99",
+   "source_registry_id": "europepmc",
+   "also_listed_by": [],
+   "canonical_url": "https://europepmc.org/article/PMC/PMC13830647",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "Health management under PM2.5 pollution: perspectives of patients, families, communities, and health-care providers in Northern Thailand",
+   "language": "en",
+   "publisher": "Frontiers in public health",
+   "journal": "Frontiers in public health",
+   "publication_type_in_source": "research-article; Journal Article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2026-12-04",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-04",
+   "discovered_at": "2026-12-04T13:42:34Z",
+   "last_checked_at": "2026-12-04T13:42:34Z",
+   "countries": [
+    "thailand"
+   ],
+   "country_basis": "title names Thailand",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "exposure",
+    "health"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "health-readiness"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (pm ?2\\.5); title names Thailand",
+   "content_flags": [],
+   "feed_run_id": "run-20261204T134234Z"
+  },
+  {
    "signal_id": "sig-5e13620a92ea",
    "source_registry_id": "eco-business",
    "also_listed_by": [],
@@ -2505,7 +2605,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-03T16:37:38Z",
-   "last_checked_at": "2026-12-03T16:37:38Z",
+   "last_checked_at": "2026-12-04T13:42:34Z",
    "countries": [
     "indonesia"
    ],
@@ -2654,7 +2754,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-03T09:09:39Z",
    "discovered_at": "2026-12-03T16:37:38Z",
-   "last_checked_at": "2026-12-03T16:37:38Z",
+   "last_checked_at": "2026-12-04T13:42:34Z",
    "countries": [
     "nepal"
    ],
@@ -3214,7 +3314,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-02T12:29:55Z",
-   "last_checked_at": "2026-12-03T16:37:38Z",
+   "last_checked_at": "2026-12-04T13:42:34Z",
    "countries": [
     "india",
     "pakistan",
@@ -3259,7 +3359,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-02T11:09:37Z",
    "discovered_at": "2026-12-02T12:29:55Z",
-   "last_checked_at": "2026-12-03T16:37:38Z",
+   "last_checked_at": "2026-12-04T13:42:34Z",
    "countries": [
     "india"
    ],
@@ -3302,7 +3402,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-10-28T13:38:12Z",
    "discovered_at": "2026-12-01T04:44:25Z",
-   "last_checked_at": "2026-12-03T16:37:38Z",
+   "last_checked_at": "2026-12-04T13:42:34Z",
    "countries": [
     "india"
    ],
@@ -3445,7 +3545,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-03T16:37:38Z",
+   "last_checked_at": "2026-12-04T13:42:34Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -3499,7 +3599,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-03",
    "discovered_at": "2026-12-03T16:37:38Z",
-   "last_checked_at": "2026-12-03T16:37:38Z",
+   "last_checked_at": "2026-12-04T13:42:34Z",
    "countries": [
     "india"
    ],
@@ -3692,7 +3792,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-03T03:04:37Z",
    "discovered_at": "2026-12-03T16:37:38Z",
-   "last_checked_at": "2026-12-03T16:37:38Z",
+   "last_checked_at": "2026-12-04T13:42:34Z",
    "countries": [
     "indonesia"
    ],
@@ -3962,6 +4062,51 @@
    "feed_run_id": "run-20261123T114338Z"
   },
   {
+   "signal_id": "sig-b1c8ddf02aee",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.26434/chemrxiv.15013303/v1",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.26434/chemrxiv.15013303/v1",
+   "title_original": "Tackling India’s Air Pollution Requires Focusing on Informal Rural Sources",
+   "language": "en",
+   "publisher": "American Chemical Society (ACS)",
+   "journal": null,
+   "publication_type_in_source": "posted-content",
+   "source_type": "preprint",
+   "provenance_kind": "preprint",
+   "is_preprint": true,
+   "published_at": "2026-12-03",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-04T07:12:54Z",
+   "discovered_at": "2026-12-04T13:42:34Z",
+   "last_checked_at": "2026-12-04T13:42:34Z",
+   "countries": [
+    "india"
+   ],
+   "country_basis": "title names India",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "exposure"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (air pollut); title names India",
+   "content_flags": [],
+   "feed_run_id": "run-20261204T134234Z"
+  },
+  {
    "signal_id": "sig-b31c9af99ce3",
    "source_registry_id": "crossref",
    "also_listed_by": [],
@@ -4026,7 +4171,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-03T16:37:38Z",
-   "last_checked_at": "2026-12-03T16:37:38Z",
+   "last_checked_at": "2026-12-04T13:42:34Z",
    "countries": [
     "vietnam"
    ],
@@ -4178,7 +4323,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-03T16:37:38Z",
+   "last_checked_at": "2026-12-04T13:42:34Z",
    "countries": [
     "india"
    ],
@@ -4226,7 +4371,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-30T11:39:08Z",
-   "last_checked_at": "2026-12-03T16:37:38Z",
+   "last_checked_at": "2026-12-04T13:42:34Z",
    "countries": [
     "thailand"
    ],
@@ -4317,7 +4462,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-01",
    "discovered_at": "2026-12-02T12:29:55Z",
-   "last_checked_at": "2026-12-03T16:37:38Z",
+   "last_checked_at": "2026-12-04T13:42:34Z",
    "countries": [
     "india"
    ],
@@ -4410,7 +4555,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-24T12:32:09Z",
-   "last_checked_at": "2026-12-03T16:37:38Z",
+   "last_checked_at": "2026-12-04T13:42:34Z",
    "countries": [
     "india"
    ],
@@ -4509,7 +4654,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-01",
    "discovered_at": "2026-12-02T12:29:55Z",
-   "last_checked_at": "2026-12-03T16:37:38Z",
+   "last_checked_at": "2026-12-04T13:42:34Z",
    "countries": [
     "nepal"
    ],
@@ -4613,7 +4758,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-11-14",
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-03T16:37:38Z",
+   "last_checked_at": "2026-12-04T13:42:34Z",
    "countries": [
     "thailand"
    ],
@@ -4903,7 +5048,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-02T13:11:00Z",
    "discovered_at": "2026-12-03T16:37:38Z",
-   "last_checked_at": "2026-12-03T16:37:38Z",
+   "last_checked_at": "2026-12-04T13:42:34Z",
    "countries": [
     "india"
    ],
@@ -5162,6 +5307,57 @@
    "inclusion_reason": "included: air-pollution term in title (air pollut); title names India",
    "content_flags": [],
    "feed_run_id": "run-20261123T114338Z"
+  },
+  {
+   "signal_id": "sig-ff22ada81653",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.21203/rs.3.rs-11850434/v1",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.21203/rs.3.rs-11850434/v1",
+   "title_original": "Seasonal air pollution regimes in Lahore, Pakistan, and their implications for mental health: a multi-satellite descriptive study",
+   "language": "en",
+   "publisher": "Springer Science and Business Media LLC",
+   "journal": null,
+   "publication_type_in_source": "posted-content",
+   "source_type": "preprint",
+   "provenance_kind": "preprint",
+   "is_preprint": true,
+   "published_at": "2026-12-04",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-04T12:06:03Z",
+   "discovered_at": "2026-12-04T13:42:34Z",
+   "last_checked_at": "2026-12-04T13:42:34Z",
+   "countries": [
+    "pakistan"
+   ],
+   "country_basis": "title names Pakistan",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "exposure",
+    "health",
+    "monitoring"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "community-led-monitoring",
+    "health-readiness",
+    "low-cost-sensors-action"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (air pollut); title names Pakistan",
+   "content_flags": [],
+   "feed_run_id": "run-20261204T134234Z"
   }
  ]
 }
