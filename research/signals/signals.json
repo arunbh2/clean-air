@@ -23,7 +23,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-02T12:29:55Z",
-   "last_checked_at": "2026-12-04T22:01:01Z",
+   "last_checked_at": "2026-12-05T10:45:08Z",
    "countries": [
     "vietnam"
    ],
@@ -346,7 +346,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-11-28",
    "discovered_at": "2026-11-28T10:29:30Z",
-   "last_checked_at": "2026-12-04T22:01:01Z",
+   "last_checked_at": "2026-12-05T10:45:08Z",
    "countries": [
     "philippines"
    ],
@@ -393,7 +393,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-02T10:09:05Z",
    "discovered_at": "2026-12-02T12:29:55Z",
-   "last_checked_at": "2026-12-04T22:01:01Z",
+   "last_checked_at": "2026-12-05T10:45:08Z",
    "countries": [
     "thailand"
    ],
@@ -1002,7 +1002,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-04T11:06:26Z",
    "discovered_at": "2026-12-04T13:42:34Z",
-   "last_checked_at": "2026-12-04T22:01:01Z",
+   "last_checked_at": "2026-12-05T10:45:08Z",
    "countries": [
     "india"
    ],
@@ -1054,7 +1054,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-04T22:01:01Z",
+   "last_checked_at": "2026-12-05T10:45:08Z",
    "countries": [],
    "country_basis": "",
    "cross_border_region": false,
@@ -1677,7 +1677,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-11-20T10:19:22Z",
    "discovered_at": "2026-12-01T04:44:25Z",
-   "last_checked_at": "2026-12-04T22:01:01Z",
+   "last_checked_at": "2026-12-05T10:45:08Z",
    "countries": [
     "india"
    ],
@@ -2170,7 +2170,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-01",
    "discovered_at": "2026-12-03T16:37:38Z",
-   "last_checked_at": "2026-12-04T22:01:01Z",
+   "last_checked_at": "2026-12-05T10:45:08Z",
    "countries": [
     "india"
    ],
@@ -2262,7 +2262,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-03T16:37:38Z",
-   "last_checked_at": "2026-12-04T22:01:01Z",
+   "last_checked_at": "2026-12-05T10:45:08Z",
    "countries": [
     "india"
    ],
@@ -2408,7 +2408,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-30T11:39:08Z",
-   "last_checked_at": "2026-12-04T22:01:01Z",
+   "last_checked_at": "2026-12-05T10:45:08Z",
    "countries": [
     "indonesia"
    ],
@@ -2557,7 +2557,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-04",
    "discovered_at": "2026-12-04T13:42:34Z",
-   "last_checked_at": "2026-12-04T22:01:01Z",
+   "last_checked_at": "2026-12-05T10:45:08Z",
    "countries": [
     "thailand"
    ],
@@ -2605,7 +2605,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-03T16:37:38Z",
-   "last_checked_at": "2026-12-04T22:01:01Z",
+   "last_checked_at": "2026-12-05T10:45:08Z",
    "countries": [
     "indonesia"
    ],
@@ -2754,7 +2754,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-03T09:09:39Z",
    "discovered_at": "2026-12-03T16:37:38Z",
-   "last_checked_at": "2026-12-04T22:01:01Z",
+   "last_checked_at": "2026-12-05T10:45:08Z",
    "countries": [
     "nepal"
    ],
@@ -3196,6 +3196,49 @@
    "feed_run_id": "run-20261123T114338Z"
   },
   {
+   "signal_id": "sig-85fa178ea7f6",
+   "source_registry_id": "mongabay-global",
+   "also_listed_by": [],
+   "canonical_url": "https://news.mongabay.com/2026/12/indonesias-latest-fire-crackdown-raises-questions-over-corporate-accountability/",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "Indonesia’s latest fire crackdown raises questions over corporate accountability",
+   "language": "en",
+   "publisher": "Mongabay",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2026-12-03T06:43:10Z",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2026-12-05T10:45:08Z",
+   "last_checked_at": "2026-12-05T10:45:08Z",
+   "countries": [
+    "indonesia"
+   ],
+   "country_basis": "title names Indonesia",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [],
+   "organisation_ids": [],
+   "related_intervention_ids": [],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (wildfires?|forest fires?|land fires?|fire-free farming|fire crackdown|karhutla); title names Indonesia",
+   "content_flags": [],
+   "feed_run_id": "run-20261205T104508Z"
+  },
+  {
    "signal_id": "sig-8d2fd5951d67",
    "source_registry_id": "europepmc",
    "also_listed_by": [],
@@ -3314,7 +3357,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-02T12:29:55Z",
-   "last_checked_at": "2026-12-04T22:01:01Z",
+   "last_checked_at": "2026-12-05T10:45:08Z",
    "countries": [
     "india",
     "pakistan",
@@ -3359,7 +3402,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-02T11:09:37Z",
    "discovered_at": "2026-12-02T12:29:55Z",
-   "last_checked_at": "2026-12-04T22:01:01Z",
+   "last_checked_at": "2026-12-05T10:45:08Z",
    "countries": [
     "india"
    ],
@@ -3545,7 +3588,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-04T22:01:01Z",
+   "last_checked_at": "2026-12-05T10:45:08Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -3599,7 +3642,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-03",
    "discovered_at": "2026-12-03T16:37:38Z",
-   "last_checked_at": "2026-12-04T22:01:01Z",
+   "last_checked_at": "2026-12-05T10:45:08Z",
    "countries": [
     "india"
    ],
@@ -3792,7 +3835,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-03T03:04:37Z",
    "discovered_at": "2026-12-03T16:37:38Z",
-   "last_checked_at": "2026-12-04T22:01:01Z",
+   "last_checked_at": "2026-12-05T10:45:08Z",
    "countries": [
     "indonesia"
    ],
@@ -4083,7 +4126,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-04T07:12:54Z",
    "discovered_at": "2026-12-04T13:42:34Z",
-   "last_checked_at": "2026-12-04T22:01:01Z",
+   "last_checked_at": "2026-12-05T10:45:08Z",
    "countries": [
     "india"
    ],
@@ -4171,7 +4214,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-03T16:37:38Z",
-   "last_checked_at": "2026-12-04T22:01:01Z",
+   "last_checked_at": "2026-12-05T10:45:08Z",
    "countries": [
     "vietnam"
    ],
@@ -4323,7 +4366,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-04T22:01:01Z",
+   "last_checked_at": "2026-12-05T10:45:08Z",
    "countries": [
     "india"
    ],
@@ -4371,7 +4414,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-30T11:39:08Z",
-   "last_checked_at": "2026-12-04T22:01:01Z",
+   "last_checked_at": "2026-12-05T10:45:08Z",
    "countries": [
     "thailand"
    ],
@@ -4462,7 +4505,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-01",
    "discovered_at": "2026-12-02T12:29:55Z",
-   "last_checked_at": "2026-12-04T22:01:01Z",
+   "last_checked_at": "2026-12-05T10:45:08Z",
    "countries": [
     "india"
    ],
@@ -4555,7 +4598,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-24T12:32:09Z",
-   "last_checked_at": "2026-12-04T22:01:01Z",
+   "last_checked_at": "2026-12-05T10:45:08Z",
    "countries": [
     "india"
    ],
@@ -4654,7 +4697,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-01",
    "discovered_at": "2026-12-02T12:29:55Z",
-   "last_checked_at": "2026-12-04T22:01:01Z",
+   "last_checked_at": "2026-12-05T10:45:08Z",
    "countries": [
     "nepal"
    ],
@@ -4758,7 +4801,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-11-14",
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-04T22:01:01Z",
+   "last_checked_at": "2026-12-05T10:45:08Z",
    "countries": [
     "thailand"
    ],
@@ -5048,7 +5091,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-02T13:11:00Z",
    "discovered_at": "2026-12-03T16:37:38Z",
-   "last_checked_at": "2026-12-04T22:01:01Z",
+   "last_checked_at": "2026-12-05T10:45:08Z",
    "countries": [
     "india"
    ],
@@ -5311,7 +5354,9 @@
   {
    "signal_id": "sig-ff22ada81653",
    "source_registry_id": "crossref",
-   "also_listed_by": [],
+   "also_listed_by": [
+    "europepmc"
+   ],
    "canonical_url": "https://doi.org/10.21203/rs.3.rs-11850434/v1",
    "previous_urls": [],
    "doi_or_persistent_id": "10.21203/rs.3.rs-11850434/v1",
@@ -5330,7 +5375,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-04T12:06:03Z",
    "discovered_at": "2026-12-04T13:42:34Z",
-   "last_checked_at": "2026-12-04T22:01:01Z",
+   "last_checked_at": "2026-12-05T10:45:08Z",
    "countries": [
     "pakistan"
    ],
