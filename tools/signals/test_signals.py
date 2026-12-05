@@ -254,6 +254,8 @@ _ok5, _why5, _ = _rules.classify({"title": "Smoking cessation clinic opens in De
 check("tobacco story without an air-pollution term stays out", not _ok5, _why5)
 _ok6, _why6, _ = _rules.classify({"title": "Indonesian communities turn to fire-free farming as wildfires spread", "summary": "", "url": "https://journal.example.org/f", "published": "2026-11-20"}, _src)
 check("wildfire and fire-free farming stories in scope are kept", _ok6, _why6)
+_ok7, _why7, _ = _rules.classify({"title": "Indonesia's latest fire crackdown raises questions over corporate accountability", "summary": "", "url": "https://journal.example.org/g", "published": "2026-11-20"}, _src)
+check("land-fire enforcement stories in scope are kept", _ok7, _why7)
 print(f"signals tests: {passed} passed, {len(failures)} failed")
 for f in failures: print("FAIL", f)
 sys.exit(1 if failures else 0)
