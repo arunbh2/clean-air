@@ -29,7 +29,7 @@ pollution_terms:
   - 'toxic air|dirty air|breathable air'
   - 'dust pollution|road dust'
   - 'wildfire smoke|forest fire smoke|peat(land)? fires?|transboundary haze'
-  - 'wildfires?|forest fires?|land fires?|fire-free farming'   # forest and land fires sections
+  - 'wildfires?|forest fires?|land fires?|fire-free farming|fire crackdown|karhutla'   # forest and land fires sections
   - 'biomass cooking|household biomass|biomass fuels?'
   - 'air purifier'
   - '\bgrap\b|graded response action plan'
