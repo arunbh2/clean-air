@@ -23,7 +23,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-02T12:29:55Z",
-   "last_checked_at": "2026-12-06T21:54:26Z",
+   "last_checked_at": "2026-12-07T11:36:11Z",
    "countries": [
     "vietnam"
    ],
@@ -393,7 +393,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-02T10:09:05Z",
    "discovered_at": "2026-12-02T12:29:55Z",
-   "last_checked_at": "2026-12-06T21:54:26Z",
+   "last_checked_at": "2026-12-07T11:36:11Z",
    "countries": [
     "thailand"
    ],
@@ -1002,7 +1002,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-04T11:06:26Z",
    "discovered_at": "2026-12-04T13:42:34Z",
-   "last_checked_at": "2026-12-06T21:54:26Z",
+   "last_checked_at": "2026-12-07T11:36:11Z",
    "countries": [
     "india"
    ],
@@ -1944,6 +1944,55 @@
    "feed_run_id": "run-20261123T114338Z"
   },
   {
+   "signal_id": "sig-3f7b9f24aa43",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.56810/jkjagri.006.04.0500",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.56810/jkjagri.006.04.0500",
+   "title_original": "Particulate Matter (PM2.5 and PM10) Concentrations at Construction Sites in Khyber Pakhtunkhwa, Pakistan: Inhalation Exposure, Air Quality Index, and Comparison with WHO 2021 Guidelines",
+   "language": "en",
+   "publisher": "University of Poonch Rawalakot",
+   "journal": "Jammu Kashmir Journal of Agriculture",
+   "publication_type_in_source": "journal-article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2026-12-05",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-07T10:04:44Z",
+   "discovered_at": "2026-12-07T11:36:11Z",
+   "last_checked_at": "2026-12-07T11:36:11Z",
+   "countries": [
+    "pakistan"
+   ],
+   "country_basis": "title names Pakistan",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "dust-construction",
+    "exposure",
+    "health"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "health-readiness"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (\\baqi\\b|air quality index); title names Pakistan",
+   "content_flags": [],
+   "feed_run_id": "run-20261207T113611Z"
+  },
+  {
    "signal_id": "sig-413c89bc0fbf",
    "source_registry_id": "crossref",
    "also_listed_by": [],
@@ -2170,7 +2219,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-01",
    "discovered_at": "2026-12-03T16:37:38Z",
-   "last_checked_at": "2026-12-06T21:54:26Z",
+   "last_checked_at": "2026-12-07T11:36:11Z",
    "countries": [
     "india"
    ],
@@ -2262,7 +2311,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-03T16:37:38Z",
-   "last_checked_at": "2026-12-06T21:54:26Z",
+   "last_checked_at": "2026-12-07T11:36:11Z",
    "countries": [
     "india"
    ],
@@ -2754,7 +2803,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-03T09:09:39Z",
    "discovered_at": "2026-12-03T16:37:38Z",
-   "last_checked_at": "2026-12-06T21:54:26Z",
+   "last_checked_at": "2026-12-07T11:36:11Z",
    "countries": [
     "nepal"
    ],
@@ -3217,7 +3266,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-05T10:45:08Z",
-   "last_checked_at": "2026-12-05T21:54:42Z",
+   "last_checked_at": "2026-12-07T11:36:11Z",
    "countries": [
     "indonesia"
    ],
@@ -3357,7 +3406,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-02T12:29:55Z",
-   "last_checked_at": "2026-12-06T21:54:26Z",
+   "last_checked_at": "2026-12-07T11:36:11Z",
    "countries": [
     "india",
     "pakistan",
@@ -3402,7 +3451,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-02T11:09:37Z",
    "discovered_at": "2026-12-02T12:29:55Z",
-   "last_checked_at": "2026-12-06T21:54:26Z",
+   "last_checked_at": "2026-12-07T11:36:11Z",
    "countries": [
     "india"
    ],
@@ -3588,7 +3637,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-06T21:54:26Z",
+   "last_checked_at": "2026-12-07T11:36:11Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -3642,7 +3691,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-03",
    "discovered_at": "2026-12-03T16:37:38Z",
-   "last_checked_at": "2026-12-06T21:54:26Z",
+   "last_checked_at": "2026-12-07T11:36:11Z",
    "countries": [
     "india"
    ],
@@ -3835,7 +3884,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-03T03:04:37Z",
    "discovered_at": "2026-12-03T16:37:38Z",
-   "last_checked_at": "2026-12-06T21:54:26Z",
+   "last_checked_at": "2026-12-07T11:36:11Z",
    "countries": [
     "indonesia"
    ],
@@ -4126,7 +4175,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-04T07:12:54Z",
    "discovered_at": "2026-12-04T13:42:34Z",
-   "last_checked_at": "2026-12-06T21:54:26Z",
+   "last_checked_at": "2026-12-07T11:36:11Z",
    "countries": [
     "india"
    ],
@@ -4214,7 +4263,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-03T16:37:38Z",
-   "last_checked_at": "2026-12-06T21:54:26Z",
+   "last_checked_at": "2026-12-07T11:36:11Z",
    "countries": [
     "vietnam"
    ],
@@ -4366,7 +4415,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-06T21:54:26Z",
+   "last_checked_at": "2026-12-07T11:36:11Z",
    "countries": [
     "india"
    ],
@@ -4414,7 +4463,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-30T11:39:08Z",
-   "last_checked_at": "2026-12-06T21:54:26Z",
+   "last_checked_at": "2026-12-07T11:36:11Z",
    "countries": [
     "thailand"
    ],
@@ -4505,7 +4554,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-01",
    "discovered_at": "2026-12-02T12:29:55Z",
-   "last_checked_at": "2026-12-06T21:54:26Z",
+   "last_checked_at": "2026-12-07T11:36:11Z",
    "countries": [
     "india"
    ],
@@ -4598,7 +4647,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-24T12:32:09Z",
-   "last_checked_at": "2026-12-06T21:54:26Z",
+   "last_checked_at": "2026-12-07T11:36:11Z",
    "countries": [
     "india"
    ],
@@ -4697,7 +4746,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-01",
    "discovered_at": "2026-12-02T12:29:55Z",
-   "last_checked_at": "2026-12-06T21:54:26Z",
+   "last_checked_at": "2026-12-07T11:36:11Z",
    "countries": [
     "nepal"
    ],
@@ -4801,7 +4850,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-11-14",
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-06T21:54:26Z",
+   "last_checked_at": "2026-12-07T11:36:11Z",
    "countries": [
     "thailand"
    ],
@@ -4831,6 +4880,53 @@
    "inclusion_reason": "included: air-pollution term in title (air quality); title names Thailand",
    "content_flags": [],
    "feed_run_id": "run-20261123T114338Z"
+  },
+  {
+   "signal_id": "sig-d54f7f9172c8",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.7759/cureus.120794",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.7759/cureus.120794",
+   "title_original": "Household Air Pollution and Depression Among Middle-Aged and Older Adults in Developing Countries: A Harmonized Analysis of China and India",
+   "language": "en",
+   "publisher": "Springer Science and Business Media LLC",
+   "journal": "Cureus",
+   "publication_type_in_source": "journal-article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2026-12-06",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-07T01:02:25Z",
+   "discovered_at": "2026-12-07T11:36:11Z",
+   "last_checked_at": "2026-12-07T11:36:11Z",
+   "countries": [
+    "india"
+   ],
+   "country_basis": "title names India",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "clean-cooking"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "clean-cooking-sustained"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (air pollut); title names India",
+   "content_flags": [],
+   "feed_run_id": "run-20261207T113611Z"
   },
   {
    "signal_id": "sig-d96d5ba0a2e1",
@@ -5091,7 +5187,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-02T13:11:00Z",
    "discovered_at": "2026-12-03T16:37:38Z",
-   "last_checked_at": "2026-12-06T21:54:26Z",
+   "last_checked_at": "2026-12-07T11:36:11Z",
    "countries": [
     "india"
    ],
@@ -5375,7 +5471,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-04T12:06:03Z",
    "discovered_at": "2026-12-04T13:42:34Z",
-   "last_checked_at": "2026-12-06T21:54:26Z",
+   "last_checked_at": "2026-12-07T11:36:11Z",
    "countries": [
     "pakistan"
    ],
