@@ -23,7 +23,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-02T12:29:55Z",
-   "last_checked_at": "2026-12-08T03:33:31Z",
+   "last_checked_at": "2026-12-09T00:43:56Z",
    "countries": [
     "vietnam"
    ],
@@ -93,6 +93,53 @@
    "inclusion_reason": "included: air-pollution term in title (\\bno2\\b); title names Sri Lanka",
    "content_flags": [],
    "feed_run_id": "run-20261123T114338Z"
+  },
+  {
+   "signal_id": "sig-03553061b2f7",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.18502/japh.v11i4.23422",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.18502/japh.v11i4.23422",
+   "title_original": "Air pollution as an emerging risk factor for human infertility: Global epidemiological evidence and biological mechanisms",
+   "language": "en",
+   "publisher": "Knowledge E DMCC",
+   "journal": "Journal of Air Pollution and Health",
+   "publication_type_in_source": "journal-article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2026-12-08",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-08T09:04:01Z",
+   "discovered_at": "2026-12-09T00:43:56Z",
+   "last_checked_at": "2026-12-09T00:43:56Z",
+   "countries": [],
+   "country_basis": "names a region in scope (south asia)",
+   "cross_border_region": true,
+   "ambiguous_places": [],
+   "subjects": [
+    "livelihoods-workers"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "occupational-protection",
+    "restriction-income-design",
+    "worker-community-voice"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (air pollut); names a region in scope (south asia)",
+   "content_flags": [],
+   "feed_run_id": "run-20261209T004356Z"
   },
   {
    "signal_id": "sig-03a58fd9897c",
@@ -274,6 +321,54 @@
    "feed_run_id": "run-20261123T114338Z"
   },
   {
+   "signal_id": "sig-0ad865a80877",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.59784/glosains.v7i6.1017",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.59784/glosains.v7i6.1017",
+   "title_original": "Determinants of Air Pollution Control Policy Implementation in the Special Capital Region of Jakarta Province",
+   "language": "en",
+   "publisher": "Sekolah Tinggi Agama Islam Kuningan",
+   "journal": "Glosains: Jurnal Sains Global Indonesia",
+   "publication_type_in_source": "journal-article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2026-12-08",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-08T05:02:43Z",
+   "discovered_at": "2026-12-09T00:43:56Z",
+   "last_checked_at": "2026-12-09T00:43:56Z",
+   "countries": [
+    "indonesia"
+   ],
+   "country_basis": "title names Indonesia",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "governance"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "airshed-management-plans",
+    "independent-evaluation"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (air pollut); title names Indonesia",
+   "content_flags": [],
+   "feed_run_id": "run-20261209T004356Z"
+  },
+  {
    "signal_id": "sig-0b94e8526a58",
    "source_registry_id": "europepmc",
    "also_listed_by": [],
@@ -393,7 +488,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-02T10:09:05Z",
    "discovered_at": "2026-12-02T12:29:55Z",
-   "last_checked_at": "2026-12-08T03:33:31Z",
+   "last_checked_at": "2026-12-09T00:43:56Z",
    "countries": [
     "thailand"
    ],
@@ -917,6 +1012,51 @@
    "feed_run_id": "run-20261123T114338Z"
   },
   {
+   "signal_id": "sig-2287c92e1fd7",
+   "source_registry_id": "europepmc",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.1016/j.envpol.2026.129696",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.1016/j.envpol.2026.129696",
+   "title_original": "Abrupt Regime Shifts in Dhaka's Air Pollution: A Bayesian Change-Point Analysis, 2012-2024.",
+   "language": "en",
+   "publisher": "Environmental pollution (Barking, Essex : 1987)",
+   "journal": "Environmental pollution (Barking, Essex : 1987)",
+   "publication_type_in_source": "Journal Article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2026-12-07",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-08",
+   "discovered_at": "2026-12-09T00:43:56Z",
+   "last_checked_at": "2026-12-09T00:43:56Z",
+   "countries": [
+    "bangladesh"
+   ],
+   "country_basis": "title names Bangladesh",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "exposure"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (air pollut); title names Bangladesh",
+   "content_flags": [],
+   "feed_run_id": "run-20261209T004356Z"
+  },
+  {
    "signal_id": "sig-246b1604b463",
    "source_registry_id": "dawn",
    "also_listed_by": [],
@@ -1002,7 +1142,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-04T11:06:26Z",
    "discovered_at": "2026-12-04T13:42:34Z",
-   "last_checked_at": "2026-12-08T03:33:31Z",
+   "last_checked_at": "2026-12-09T00:43:56Z",
    "countries": [
     "india"
    ],
@@ -1611,6 +1751,54 @@
    "feed_run_id": "run-20261123T114338Z"
   },
   {
+   "signal_id": "sig-33e46a6ed077",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.18502/japh.v11i4.23416",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.18502/japh.v11i4.23416",
+   "title_original": "Household kitchens as chemical-biological exposure systems: PM₂.₅ bound PAHs, airborne microbes, and women’s health risk in Northern India, Lucknow",
+   "language": "en",
+   "publisher": "Knowledge E DMCC",
+   "journal": "Journal of Air Pollution and Health",
+   "publication_type_in_source": "journal-article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2026-12-08",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-08T09:04:55Z",
+   "discovered_at": "2026-12-09T00:43:56Z",
+   "last_checked_at": "2026-12-09T00:43:56Z",
+   "countries": [
+    "india"
+   ],
+   "country_basis": "title names India",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "exposure",
+    "health"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "health-readiness"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (pm ?2\\.5); title names India",
+   "content_flags": [],
+   "feed_run_id": "run-20261209T004356Z"
+  },
+  {
    "signal_id": "sig-386b9238ce7b",
    "source_registry_id": "europepmc",
    "also_listed_by": [],
@@ -1965,7 +2153,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-07T10:04:44Z",
    "discovered_at": "2026-12-07T11:36:11Z",
-   "last_checked_at": "2026-12-08T03:33:31Z",
+   "last_checked_at": "2026-12-09T00:43:56Z",
    "countries": [
     "pakistan"
    ],
@@ -2311,7 +2499,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-03T16:37:38Z",
-   "last_checked_at": "2026-12-08T03:33:31Z",
+   "last_checked_at": "2026-12-09T00:43:56Z",
    "countries": [
     "india"
    ],
@@ -2803,7 +2991,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-03T09:09:39Z",
    "discovered_at": "2026-12-03T16:37:38Z",
-   "last_checked_at": "2026-12-08T03:33:31Z",
+   "last_checked_at": "2026-12-09T00:43:56Z",
    "countries": [
     "nepal"
    ],
@@ -3063,7 +3251,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-08T03:33:31Z",
-   "last_checked_at": "2026-12-08T03:33:31Z",
+   "last_checked_at": "2026-12-09T00:43:56Z",
    "countries": [
     "indonesia"
    ],
@@ -3494,7 +3682,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-02T11:09:37Z",
    "discovered_at": "2026-12-02T12:29:55Z",
-   "last_checked_at": "2026-12-08T03:33:31Z",
+   "last_checked_at": "2026-12-09T00:43:56Z",
    "countries": [
     "india"
    ],
@@ -3680,7 +3868,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-08T03:33:31Z",
+   "last_checked_at": "2026-12-09T00:43:56Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -3734,7 +3922,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-03",
    "discovered_at": "2026-12-03T16:37:38Z",
-   "last_checked_at": "2026-12-08T03:33:31Z",
+   "last_checked_at": "2026-12-09T00:43:56Z",
    "countries": [
     "india"
    ],
@@ -3927,7 +4115,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-03T03:04:37Z",
    "discovered_at": "2026-12-03T16:37:38Z",
-   "last_checked_at": "2026-12-08T03:33:31Z",
+   "last_checked_at": "2026-12-09T00:43:56Z",
    "countries": [
     "indonesia"
    ],
@@ -4218,7 +4406,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-04T07:12:54Z",
    "discovered_at": "2026-12-04T13:42:34Z",
-   "last_checked_at": "2026-12-08T03:33:31Z",
+   "last_checked_at": "2026-12-09T00:43:56Z",
    "countries": [
     "india"
    ],
@@ -4306,7 +4494,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-03T16:37:38Z",
-   "last_checked_at": "2026-12-08T03:33:31Z",
+   "last_checked_at": "2026-12-09T00:43:56Z",
    "countries": [
     "vietnam"
    ],
@@ -4458,7 +4646,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-08T03:33:31Z",
+   "last_checked_at": "2026-12-09T00:43:56Z",
    "countries": [
     "india"
    ],
@@ -4690,7 +4878,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-24T12:32:09Z",
-   "last_checked_at": "2026-12-08T03:33:31Z",
+   "last_checked_at": "2026-12-09T00:43:56Z",
    "countries": [
     "india"
    ],
@@ -4946,7 +5134,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-07T01:02:25Z",
    "discovered_at": "2026-12-07T11:36:11Z",
-   "last_checked_at": "2026-12-08T03:33:31Z",
+   "last_checked_at": "2026-12-09T00:43:56Z",
    "countries": [
     "india"
    ],
@@ -5230,7 +5418,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-02T13:11:00Z",
    "discovered_at": "2026-12-03T16:37:38Z",
-   "last_checked_at": "2026-12-08T03:33:31Z",
+   "last_checked_at": "2026-12-09T00:43:56Z",
    "countries": [
     "india"
    ],
@@ -5514,7 +5702,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-04T12:06:03Z",
    "discovered_at": "2026-12-04T13:42:34Z",
-   "last_checked_at": "2026-12-08T03:33:31Z",
+   "last_checked_at": "2026-12-09T00:43:56Z",
    "countries": [
     "pakistan"
    ],
