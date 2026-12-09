@@ -116,7 +116,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-08T09:04:01Z",
    "discovered_at": "2026-12-09T00:43:56Z",
-   "last_checked_at": "2026-12-09T00:43:56Z",
+   "last_checked_at": "2026-12-09T14:55:35Z",
    "countries": [],
    "country_basis": "names a region in scope (south asia)",
    "cross_border_region": true,
@@ -342,7 +342,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-08T05:02:43Z",
    "discovered_at": "2026-12-09T00:43:56Z",
-   "last_checked_at": "2026-12-09T00:43:56Z",
+   "last_checked_at": "2026-12-09T14:55:35Z",
    "countries": [
     "indonesia"
    ],
@@ -488,7 +488,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-02T10:09:05Z",
    "discovered_at": "2026-12-02T12:29:55Z",
-   "last_checked_at": "2026-12-09T00:43:56Z",
+   "last_checked_at": "2026-12-09T14:55:35Z",
    "countries": [
     "thailand"
    ],
@@ -1033,7 +1033,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-08",
    "discovered_at": "2026-12-09T00:43:56Z",
-   "last_checked_at": "2026-12-09T00:43:56Z",
+   "last_checked_at": "2026-12-09T14:55:35Z",
    "countries": [
     "bangladesh"
    ],
@@ -1142,7 +1142,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-04T11:06:26Z",
    "discovered_at": "2026-12-04T13:42:34Z",
-   "last_checked_at": "2026-12-09T00:43:56Z",
+   "last_checked_at": "2026-12-09T14:55:35Z",
    "countries": [
     "india"
    ],
@@ -1772,7 +1772,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-08T09:04:55Z",
    "discovered_at": "2026-12-09T00:43:56Z",
-   "last_checked_at": "2026-12-09T00:43:56Z",
+   "last_checked_at": "2026-12-09T14:55:35Z",
    "countries": [
     "india"
    ],
@@ -2153,7 +2153,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-07T10:04:44Z",
    "discovered_at": "2026-12-07T11:36:11Z",
-   "last_checked_at": "2026-12-09T00:43:56Z",
+   "last_checked_at": "2026-12-09T14:55:35Z",
    "countries": [
     "pakistan"
    ],
@@ -2499,7 +2499,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-03T16:37:38Z",
-   "last_checked_at": "2026-12-09T00:43:56Z",
+   "last_checked_at": "2026-12-09T14:55:35Z",
    "countries": [
     "india"
    ],
@@ -2991,7 +2991,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-03T09:09:39Z",
    "discovered_at": "2026-12-03T16:37:38Z",
-   "last_checked_at": "2026-12-09T00:43:56Z",
+   "last_checked_at": "2026-12-09T14:55:35Z",
    "countries": [
     "nepal"
    ],
@@ -3251,7 +3251,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-08T03:33:31Z",
-   "last_checked_at": "2026-12-09T00:43:56Z",
+   "last_checked_at": "2026-12-09T14:55:35Z",
    "countries": [
     "indonesia"
    ],
@@ -3682,7 +3682,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-02T11:09:37Z",
    "discovered_at": "2026-12-02T12:29:55Z",
-   "last_checked_at": "2026-12-09T00:43:56Z",
+   "last_checked_at": "2026-12-09T14:55:35Z",
    "countries": [
     "india"
    ],
@@ -3868,7 +3868,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-09T00:43:56Z",
+   "last_checked_at": "2026-12-09T14:55:35Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -3922,7 +3922,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-03",
    "discovered_at": "2026-12-03T16:37:38Z",
-   "last_checked_at": "2026-12-09T00:43:56Z",
+   "last_checked_at": "2026-12-09T14:55:35Z",
    "countries": [
     "india"
    ],
@@ -4115,7 +4115,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-03T03:04:37Z",
    "discovered_at": "2026-12-03T16:37:38Z",
-   "last_checked_at": "2026-12-09T00:43:56Z",
+   "last_checked_at": "2026-12-09T14:55:35Z",
    "countries": [
     "indonesia"
    ],
@@ -4406,7 +4406,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-04T07:12:54Z",
    "discovered_at": "2026-12-04T13:42:34Z",
-   "last_checked_at": "2026-12-09T00:43:56Z",
+   "last_checked_at": "2026-12-09T14:55:35Z",
    "countries": [
     "india"
    ],
@@ -4646,7 +4646,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-09T00:43:56Z",
+   "last_checked_at": "2026-12-09T14:55:35Z",
    "countries": [
     "india"
    ],
@@ -4878,7 +4878,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-24T12:32:09Z",
-   "last_checked_at": "2026-12-09T00:43:56Z",
+   "last_checked_at": "2026-12-09T14:55:35Z",
    "countries": [
     "india"
    ],
@@ -5134,7 +5134,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-07T01:02:25Z",
    "discovered_at": "2026-12-07T11:36:11Z",
-   "last_checked_at": "2026-12-09T00:43:56Z",
+   "last_checked_at": "2026-12-09T14:55:35Z",
    "countries": [
     "india"
    ],
@@ -5418,7 +5418,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-02T13:11:00Z",
    "discovered_at": "2026-12-03T16:37:38Z",
-   "last_checked_at": "2026-12-09T00:43:56Z",
+   "last_checked_at": "2026-12-09T14:55:35Z",
    "countries": [
     "india"
    ],
@@ -5536,6 +5536,51 @@
    "inclusion_reason": "included: air-pollution term in title (\\bpm ?10\\b); title names India",
    "content_flags": [],
    "feed_run_id": "run-20261123T114338Z"
+  },
+  {
+   "signal_id": "sig-f41c9745c5ee",
+   "source_registry_id": "kathmandu-post",
+   "also_listed_by": [],
+   "canonical_url": "https://kathmandupost.com/visual-stories/2026/12/09/kathmandu-under-a-veil-of-haze",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "Kathmandu under a veil of haze",
+   "language": "en",
+   "publisher": "The Kathmandu Post",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2026-12-09",
+   "published_date_precision": "day",
+   "date_basis": "article address",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2026-12-09T14:55:35Z",
+   "last_checked_at": "2026-12-09T14:55:35Z",
+   "countries": [
+    "nepal"
+   ],
+   "country_basis": "title names Nepal",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "cross-border-smoke"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (\\bhaze\\b); title names Nepal",
+   "content_flags": [],
+   "feed_run_id": "run-20261209T145535Z"
   },
   {
    "signal_id": "sig-f86b874aeba4",
@@ -5702,7 +5747,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-04T12:06:03Z",
    "discovered_at": "2026-12-04T13:42:34Z",
-   "last_checked_at": "2026-12-09T00:43:56Z",
+   "last_checked_at": "2026-12-09T14:55:35Z",
    "countries": [
     "pakistan"
    ],
