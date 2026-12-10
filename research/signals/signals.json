@@ -116,7 +116,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-08T09:04:01Z",
    "discovered_at": "2026-12-09T00:43:56Z",
-   "last_checked_at": "2026-12-09T14:55:35Z",
+   "last_checked_at": "2026-12-10T16:53:45Z",
    "countries": [],
    "country_basis": "names a region in scope (south asia)",
    "cross_border_region": true,
@@ -226,6 +226,55 @@
    "inclusion_reason": "included: air-pollution term in title (air pollut); regional source",
    "content_flags": [],
    "feed_run_id": "run-20261123T114338Z"
+  },
+  {
+   "signal_id": "sig-077288a37e95",
+   "source_registry_id": "straits-times-asia",
+   "also_listed_by": [],
+   "canonical_url": "https://www.straitstimes.com/asia/se-asia/indonesia-wildfires-burned-over-3-5-million-hectares-monitor",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "Indonesia wildfires burned over 3.5 million ha: Monitor",
+   "language": "en",
+   "publisher": "The Straits Times",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2026-12-10T05:44:00Z",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2026-12-10T16:53:45Z",
+   "last_checked_at": "2026-12-10T16:53:45Z",
+   "countries": [
+    "indonesia"
+   ],
+   "country_basis": "title names Indonesia",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "cross-border-smoke",
+    "monitoring"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "community-led-monitoring",
+    "low-cost-sensors-action"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (wildfires?|forest fires?|land fires?|fire-free farming|fire crackdown|karhutla); title names Indonesia",
+   "content_flags": [],
+   "feed_run_id": "run-20261210T165345Z"
   },
   {
    "signal_id": "sig-079645882f10",
@@ -342,7 +391,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-08T05:02:43Z",
    "discovered_at": "2026-12-09T00:43:56Z",
-   "last_checked_at": "2026-12-09T14:55:35Z",
+   "last_checked_at": "2026-12-10T16:53:45Z",
    "countries": [
     "indonesia"
    ],
@@ -488,7 +537,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-02T10:09:05Z",
    "discovered_at": "2026-12-02T12:29:55Z",
-   "last_checked_at": "2026-12-09T14:55:35Z",
+   "last_checked_at": "2026-12-10T16:53:45Z",
    "countries": [
     "thailand"
    ],
@@ -1033,7 +1082,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-08",
    "discovered_at": "2026-12-09T00:43:56Z",
-   "last_checked_at": "2026-12-09T14:55:35Z",
+   "last_checked_at": "2026-12-10T16:53:45Z",
    "countries": [
     "bangladesh"
    ],
@@ -1142,7 +1191,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-04T11:06:26Z",
    "discovered_at": "2026-12-04T13:42:34Z",
-   "last_checked_at": "2026-12-09T14:55:35Z",
+   "last_checked_at": "2026-12-10T16:53:45Z",
    "countries": [
     "india"
    ],
@@ -1558,6 +1607,55 @@
    "feed_run_id": "run-20261124T123209Z"
   },
   {
+   "signal_id": "sig-2e4e476cc50f",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.46488/nept.2026.v25is1.bs103",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.46488/nept.2026.v25is1.bs103",
+   "title_original": "Comparative Evaluation of Different Machine Learning Approaches for Urban Air Quality Prediction: Evidence from Kolkata Municipal Corporation (KMC)",
+   "language": "en",
+   "publisher": "Technoscience Publications",
+   "journal": "Nature Environment and Pollution Technology",
+   "publication_type_in_source": "journal-article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2026-12-09",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-10T14:18:03Z",
+   "discovered_at": "2026-12-10T16:53:45Z",
+   "last_checked_at": "2026-12-10T16:53:45Z",
+   "countries": [
+    "india"
+   ],
+   "country_basis": "title names India",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "exposure",
+    "monitoring"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "community-led-monitoring",
+    "low-cost-sensors-action"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (air quality); title names India",
+   "content_flags": [],
+   "feed_run_id": "run-20261210T165345Z"
+  },
+  {
    "signal_id": "sig-3025a3f12e7c",
    "source_registry_id": "crossref",
    "also_listed_by": [],
@@ -1772,7 +1870,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-08T09:04:55Z",
    "discovered_at": "2026-12-09T00:43:56Z",
-   "last_checked_at": "2026-12-09T14:55:35Z",
+   "last_checked_at": "2026-12-10T16:53:45Z",
    "countries": [
     "india"
    ],
@@ -2038,6 +2136,62 @@
    "feed_run_id": "run-20261130T113908Z"
   },
   {
+   "signal_id": "sig-3c9676a0eafe",
+   "source_registry_id": "dawn",
+   "also_listed_by": [],
+   "canonical_url": "https://www.dawn.com/news/2050303/roof-collapse-amid-rain-kills-1-injures-2-in-swats-malam-jabba",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "Roof collapse amid rain kills 1, injures 2 in Swat's Malam Jabba",
+   "language": "en",
+   "publisher": "Dawn (Pakistan)",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2026-12-10T11:15:45Z",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2026-12-10T16:53:45Z",
+   "last_checked_at": "2026-12-10T16:53:45Z",
+   "countries": [
+    "pakistan"
+   ],
+   "country_basis": "summary names Pakistan",
+   "cross_border_region": false,
+   "ambiguous_places": [
+    "punjab"
+   ],
+   "subjects": [
+    "exposure",
+    "health",
+    "monitoring",
+    "transport"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "community-led-monitoring",
+    "e-bus-fleet-renewal",
+    "health-readiness",
+    "low-cost-sensors-action",
+    "vehicle-inspection-maintenance"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: two or more air-pollution terms in summary; summary names Pakistan",
+   "content_flags": [],
+   "feed_run_id": "run-20261210T165345Z"
+  },
+  {
    "signal_id": "sig-3cb3c4c5fd72",
    "source_registry_id": "mongabay-global",
    "also_listed_by": [],
@@ -2153,7 +2307,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-07T10:04:44Z",
    "discovered_at": "2026-12-07T11:36:11Z",
-   "last_checked_at": "2026-12-09T14:55:35Z",
+   "last_checked_at": "2026-12-10T16:53:45Z",
    "countries": [
     "pakistan"
    ],
@@ -2499,7 +2653,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-03T16:37:38Z",
-   "last_checked_at": "2026-12-09T14:55:35Z",
+   "last_checked_at": "2026-12-10T16:53:45Z",
    "countries": [
     "india"
    ],
@@ -2991,7 +3145,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-03T09:09:39Z",
    "discovered_at": "2026-12-03T16:37:38Z",
-   "last_checked_at": "2026-12-09T14:55:35Z",
+   "last_checked_at": "2026-12-10T16:53:45Z",
    "countries": [
     "nepal"
    ],
@@ -3127,6 +3281,55 @@
    "feed_run_id": "run-20261123T114338Z"
   },
   {
+   "signal_id": "sig-6419b31cfe20",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.46488/nept.2026.v25is1.bs107",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.46488/nept.2026.v25is1.bs107",
+   "title_original": "Comparative Analysis of Particulate Matter Categorization Schemes Using Statistical and Machine Learning Models: A Study from Bengaluru, India",
+   "language": "en",
+   "publisher": "Technoscience Publications",
+   "journal": "Nature Environment and Pollution Technology",
+   "publication_type_in_source": "journal-article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2026-12-09",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-10T14:18:06Z",
+   "discovered_at": "2026-12-10T16:53:45Z",
+   "last_checked_at": "2026-12-10T16:53:45Z",
+   "countries": [
+    "india"
+   ],
+   "country_basis": "title names India",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "exposure",
+    "governance"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "airshed-management-plans",
+    "independent-evaluation"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (particulate); title names India",
+   "content_flags": [],
+   "feed_run_id": "run-20261210T165345Z"
+  },
+  {
    "signal_id": "sig-7364fddfe22a",
    "source_registry_id": "europepmc",
    "also_listed_by": [],
@@ -3230,6 +3433,49 @@
    "feed_run_id": "run-20261127T105442Z"
   },
   {
+   "signal_id": "sig-7818ab35cee0",
+   "source_registry_id": "the-hindu-environment",
+   "also_listed_by": [],
+   "canonical_url": "https://www.thehindu.com/data/ground-level-ozone-pollution-reaches-toxic-levels-across-india/article71796533.ece",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "Ground-level ozone pollution reaches toxic levels across India",
+   "language": "en",
+   "publisher": "The Hindu",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2026-12-09T16:52:10Z",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2026-12-10T16:53:45Z",
+   "last_checked_at": "2026-12-10T16:53:45Z",
+   "countries": [
+    "india"
+   ],
+   "country_basis": "title names India",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [],
+   "organisation_ids": [],
+   "related_intervention_ids": [],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (ground-level ozone|ozone pollution); title names India",
+   "content_flags": [],
+   "feed_run_id": "run-20261210T165345Z"
+  },
+  {
    "signal_id": "sig-7b13a66de7a1",
    "source_registry_id": "eco-business",
    "also_listed_by": [],
@@ -3251,7 +3497,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-08T03:33:31Z",
-   "last_checked_at": "2026-12-09T14:55:35Z",
+   "last_checked_at": "2026-12-10T16:53:45Z",
    "countries": [
     "indonesia"
    ],
@@ -3568,6 +3814,53 @@
    "feed_run_id": "run-20261123T114338Z"
   },
   {
+   "signal_id": "sig-8f3d699d523f",
+   "source_registry_id": "europepmc",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.1021/acs.est.6c07416",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.1021/acs.est.6c07416",
+   "title_original": "Varied and Evolving Chemical Composition Underlying the Reversal in Global PM2.5 Exposure.",
+   "language": "en",
+   "publisher": "Environmental science & technology",
+   "journal": "Environmental science & technology",
+   "publication_type_in_source": "IM; Journal Article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2026-12-10",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-10",
+   "discovered_at": "2026-12-10T16:53:45Z",
+   "last_checked_at": "2026-12-10T16:53:45Z",
+   "countries": [],
+   "country_basis": "names a region in scope (south asia)",
+   "cross_border_region": true,
+   "ambiguous_places": [],
+   "subjects": [
+    "exposure",
+    "governance"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "airshed-management-plans",
+    "independent-evaluation"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (pm ?2\\.5); names a region in scope (south asia)",
+   "content_flags": [],
+   "feed_run_id": "run-20261210T165345Z"
+  },
+  {
    "signal_id": "sig-9268894050d5",
    "source_registry_id": "crossref",
    "also_listed_by": [],
@@ -3682,7 +3975,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-02T11:09:37Z",
    "discovered_at": "2026-12-02T12:29:55Z",
-   "last_checked_at": "2026-12-09T14:55:35Z",
+   "last_checked_at": "2026-12-10T16:53:45Z",
    "countries": [
     "india"
    ],
@@ -3868,7 +4161,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-09T14:55:35Z",
+   "last_checked_at": "2026-12-10T16:53:45Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -3922,7 +4215,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-03",
    "discovered_at": "2026-12-03T16:37:38Z",
-   "last_checked_at": "2026-12-09T14:55:35Z",
+   "last_checked_at": "2026-12-10T16:53:45Z",
    "countries": [
     "india"
    ],
@@ -4115,7 +4408,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-03T03:04:37Z",
    "discovered_at": "2026-12-03T16:37:38Z",
-   "last_checked_at": "2026-12-09T14:55:35Z",
+   "last_checked_at": "2026-12-10T16:53:45Z",
    "countries": [
     "indonesia"
    ],
@@ -4406,7 +4699,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-04T07:12:54Z",
    "discovered_at": "2026-12-04T13:42:34Z",
-   "last_checked_at": "2026-12-09T14:55:35Z",
+   "last_checked_at": "2026-12-10T16:53:45Z",
    "countries": [
     "india"
    ],
@@ -4576,6 +4869,55 @@
    "feed_run_id": "run-20261123T114338Z"
   },
   {
+   "signal_id": "sig-b9c97d63e074",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.46488/nept.2026.v25is1.bs117",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.46488/nept.2026.v25is1.bs117",
+   "title_original": "Meteorological Influence Functions (MIF–MIF²) for Explainable Air Quality Index Forecasting Over Kolkata, India: Horizon-Specific Evaluation and a Forecasting Prototype",
+   "language": "en",
+   "publisher": "Technoscience Publications",
+   "journal": "Nature Environment and Pollution Technology",
+   "publication_type_in_source": "journal-article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2026-12-09",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-10T14:18:09Z",
+   "discovered_at": "2026-12-10T16:53:45Z",
+   "last_checked_at": "2026-12-10T16:53:45Z",
+   "countries": [
+    "india"
+   ],
+   "country_basis": "title names India",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "exposure",
+    "monitoring"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "community-led-monitoring",
+    "low-cost-sensors-action"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (\\baqi\\b|air quality index); title names India",
+   "content_flags": [],
+   "feed_run_id": "run-20261210T165345Z"
+  },
+  {
    "signal_id": "sig-bc7545280bcb",
    "source_registry_id": "bangkok-post",
    "also_listed_by": [],
@@ -4646,7 +4988,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-09T14:55:35Z",
+   "last_checked_at": "2026-12-10T16:53:45Z",
    "countries": [
     "india"
    ],
@@ -4878,7 +5220,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-24T12:32:09Z",
-   "last_checked_at": "2026-12-09T14:55:35Z",
+   "last_checked_at": "2026-12-10T16:53:45Z",
    "countries": [
     "india"
    ],
@@ -5134,7 +5476,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-07T01:02:25Z",
    "discovered_at": "2026-12-07T11:36:11Z",
-   "last_checked_at": "2026-12-09T14:55:35Z",
+   "last_checked_at": "2026-12-10T16:53:45Z",
    "countries": [
     "india"
    ],
@@ -5418,7 +5760,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-02T13:11:00Z",
    "discovered_at": "2026-12-03T16:37:38Z",
-   "last_checked_at": "2026-12-09T14:55:35Z",
+   "last_checked_at": "2026-12-10T16:53:45Z",
    "countries": [
     "india"
    ],
@@ -5747,7 +6089,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-04T12:06:03Z",
    "discovered_at": "2026-12-04T13:42:34Z",
-   "last_checked_at": "2026-12-09T14:55:35Z",
+   "last_checked_at": "2026-12-10T16:53:45Z",
    "countries": [
     "pakistan"
    ],
