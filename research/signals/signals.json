@@ -116,7 +116,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-08T09:04:01Z",
    "discovered_at": "2026-12-09T00:43:56Z",
-   "last_checked_at": "2026-12-10T16:53:45Z",
+   "last_checked_at": "2026-12-11T18:13:50Z",
    "countries": [],
    "country_basis": "names a region in scope (south asia)",
    "cross_border_region": true,
@@ -391,7 +391,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-08T05:02:43Z",
    "discovered_at": "2026-12-09T00:43:56Z",
-   "last_checked_at": "2026-12-10T16:53:45Z",
+   "last_checked_at": "2026-12-11T18:13:50Z",
    "countries": [
     "indonesia"
    ],
@@ -693,7 +693,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-08T03:33:31Z",
+   "last_checked_at": "2026-12-11T18:13:50Z",
    "countries": [
     "myanmar"
    ],
@@ -966,6 +966,49 @@
    "feed_run_id": "run-20261123T114338Z"
   },
   {
+   "signal_id": "sig-20ba0cd81be4",
+   "source_registry_id": "bangkok-post",
+   "also_listed_by": [],
+   "canonical_url": "https://www.bangkokpost.com/thailand/general/3370541/unsafe-levels-of-smog-in-bangkok-and-40-provinces",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "Unsafe levels of smog in Bangkok and 40 provinces",
+   "language": "en",
+   "publisher": "Bangkok Post",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2026-12-11T03:47:00Z",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2026-12-11T18:13:50Z",
+   "last_checked_at": "2026-12-11T18:13:50Z",
+   "countries": [
+    "thailand"
+   ],
+   "country_basis": "title names Thailand",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [],
+   "organisation_ids": [],
+   "related_intervention_ids": [],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (\\bsmog); title names Thailand",
+   "content_flags": [],
+   "feed_run_id": "run-20261211T181350Z"
+  },
+  {
    "signal_id": "sig-21ac48a5c25f",
    "source_registry_id": "europepmc",
    "also_listed_by": [],
@@ -1082,7 +1125,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-08",
    "discovered_at": "2026-12-09T00:43:56Z",
-   "last_checked_at": "2026-12-10T16:53:45Z",
+   "last_checked_at": "2026-12-11T18:13:50Z",
    "countries": [
     "bangladesh"
    ],
@@ -1191,7 +1234,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-04T11:06:26Z",
    "discovered_at": "2026-12-04T13:42:34Z",
-   "last_checked_at": "2026-12-10T16:53:45Z",
+   "last_checked_at": "2026-12-11T18:13:50Z",
    "countries": [
     "india"
    ],
@@ -1628,7 +1671,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-10T14:18:03Z",
    "discovered_at": "2026-12-10T16:53:45Z",
-   "last_checked_at": "2026-12-10T16:53:45Z",
+   "last_checked_at": "2026-12-11T18:13:50Z",
    "countries": [
     "india"
    ],
@@ -1707,6 +1750,54 @@
    "inclusion_reason": "included: air-pollution term in title (air quality); title names India",
    "content_flags": [],
    "feed_run_id": "run-20261125T111957Z"
+  },
+  {
+   "signal_id": "sig-30269b971b84",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.59562/abdimas.v4i2.15693",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.59562/abdimas.v4i2.15693",
+   "title_original": "Peningkatan Pengetahuan Masyarakat tentang Pemanfaatan ISPU Net dan Taiwan Air Quality Monitoring Network dalam Pemantauan Kualitas Udara di Indonesia dan Taiwan",
+   "language": "en",
+   "publisher": "Fakultas Teknik, Universitas Negeri Makassar",
+   "journal": "Jurnal Pengabdian Masyarakat",
+   "publication_type_in_source": "journal-article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2026-12-09",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-11T01:00:57Z",
+   "discovered_at": "2026-12-11T18:13:50Z",
+   "last_checked_at": "2026-12-11T18:13:50Z",
+   "countries": [
+    "indonesia"
+   ],
+   "country_basis": "title names Indonesia",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "monitoring"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "community-led-monitoring",
+    "low-cost-sensors-action"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (air quality); title names Indonesia",
+   "content_flags": [],
+   "feed_run_id": "run-20261211T181350Z"
   },
   {
    "signal_id": "sig-320a5fcbda59",
@@ -1870,7 +1961,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-08T09:04:55Z",
    "discovered_at": "2026-12-09T00:43:56Z",
-   "last_checked_at": "2026-12-10T16:53:45Z",
+   "last_checked_at": "2026-12-11T18:13:50Z",
    "countries": [
     "india"
    ],
@@ -2055,7 +2146,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-08T03:33:31Z",
+   "last_checked_at": "2026-12-11T18:13:50Z",
    "countries": [
     "indonesia",
     "singapore",
@@ -2307,7 +2398,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-07T10:04:44Z",
    "discovered_at": "2026-12-07T11:36:11Z",
-   "last_checked_at": "2026-12-10T16:53:45Z",
+   "last_checked_at": "2026-12-11T18:13:50Z",
    "countries": [
     "pakistan"
    ],
@@ -2653,7 +2744,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-03T16:37:38Z",
-   "last_checked_at": "2026-12-10T16:53:45Z",
+   "last_checked_at": "2026-12-11T18:13:50Z",
    "countries": [
     "india"
    ],
@@ -2975,6 +3066,51 @@
    "feed_run_id": "run-20261204T134234Z"
   },
   {
+   "signal_id": "sig-5bb60ef2b900",
+   "source_registry_id": "mongabay-global",
+   "also_listed_by": [],
+   "canonical_url": "https://news.mongabay.com/2026/12/indonesias-burned-out-landscapes-now-face-flood-risks-as-wildfires-make-way-for-monsoon/",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "Indonesia’s burned-out landscapes now face flood risks as wildfires make way for monsoon",
+   "language": "en",
+   "publisher": "Mongabay",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2026-12-11T01:00:30Z",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2026-12-11T18:13:50Z",
+   "last_checked_at": "2026-12-11T18:13:50Z",
+   "countries": [
+    "indonesia"
+   ],
+   "country_basis": "title names Indonesia",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "cross-border-smoke"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (wildfires?|forest fires?|land fires?|fire-free farming|fire crackdown|karhutla); title names Indonesia",
+   "content_flags": [],
+   "feed_run_id": "run-20261211T181350Z"
+  },
+  {
    "signal_id": "sig-5e13620a92ea",
    "source_registry_id": "eco-business",
    "also_listed_by": [],
@@ -3196,7 +3332,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-08T03:33:31Z",
+   "last_checked_at": "2026-12-11T18:13:50Z",
    "countries": [
     "india",
     "myanmar"
@@ -3302,7 +3438,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-10T14:18:06Z",
    "discovered_at": "2026-12-10T16:53:45Z",
-   "last_checked_at": "2026-12-10T16:53:45Z",
+   "last_checked_at": "2026-12-11T18:13:50Z",
    "countries": [
     "india"
    ],
@@ -3454,7 +3590,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-10T16:53:45Z",
-   "last_checked_at": "2026-12-10T16:53:45Z",
+   "last_checked_at": "2026-12-11T18:13:50Z",
    "countries": [
     "india"
    ],
@@ -3497,7 +3633,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-08T03:33:31Z",
-   "last_checked_at": "2026-12-10T16:53:45Z",
+   "last_checked_at": "2026-12-11T18:13:50Z",
    "countries": [
     "indonesia"
    ],
@@ -3835,7 +3971,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-10",
    "discovered_at": "2026-12-10T16:53:45Z",
-   "last_checked_at": "2026-12-10T16:53:45Z",
+   "last_checked_at": "2026-12-11T18:13:50Z",
    "countries": [],
    "country_basis": "names a region in scope (south asia)",
    "cross_border_region": true,
@@ -4161,7 +4297,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-10T16:53:45Z",
+   "last_checked_at": "2026-12-11T18:13:50Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -4480,6 +4616,55 @@
    "feed_run_id": "run-20261123T114338Z"
   },
   {
+   "signal_id": "sig-a71affcebd15",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.58806/ijmir.2026.v3i12n03",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.58806/ijmir.2026.v3i12n03",
+   "title_original": "Evaluating Air Quality Monitoring Network Redundancy and Pollution Detection Reliability in Pokhara Valley, Nepal: A Quantitative Station-Removal Analysis",
+   "language": "en",
+   "publisher": "IJSSHMR Publication",
+   "journal": "International Journal of Multidisciplinary and Innovative Research",
+   "publication_type_in_source": "journal-article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2026-12-11",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-11T08:03:01Z",
+   "discovered_at": "2026-12-11T18:13:50Z",
+   "last_checked_at": "2026-12-11T18:13:50Z",
+   "countries": [
+    "nepal"
+   ],
+   "country_basis": "title names Nepal",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "exposure",
+    "monitoring"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "community-led-monitoring",
+    "low-cost-sensors-action"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (air quality); title names Nepal",
+   "content_flags": [],
+   "feed_run_id": "run-20261211T181350Z"
+  },
+  {
    "signal_id": "sig-a7926fb407b5",
    "source_registry_id": "state-of-global-air",
    "also_listed_by": [],
@@ -4501,7 +4686,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-08T03:33:31Z",
+   "last_checked_at": "2026-12-11T18:13:50Z",
    "countries": [],
    "country_basis": "names a region in scope (south asia)",
    "cross_border_region": true,
@@ -4890,7 +5075,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-10T14:18:09Z",
    "discovered_at": "2026-12-10T16:53:45Z",
-   "last_checked_at": "2026-12-10T16:53:45Z",
+   "last_checked_at": "2026-12-11T18:13:50Z",
    "countries": [
     "india"
    ],
@@ -4988,7 +5173,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-10T16:53:45Z",
+   "last_checked_at": "2026-12-11T18:13:50Z",
    "countries": [
     "india"
    ],
@@ -5220,7 +5405,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-24T12:32:09Z",
-   "last_checked_at": "2026-12-10T16:53:45Z",
+   "last_checked_at": "2026-12-11T18:13:50Z",
    "countries": [
     "india"
    ],
@@ -5296,6 +5481,54 @@
    "inclusion_reason": "included: air-pollution term in title (air quality); title names Bangladesh",
    "content_flags": [],
    "feed_run_id": "run-20261126T105609Z"
+  },
+  {
+   "signal_id": "sig-cef453e0c231",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.1080/23748834.2026.2770384",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.1080/23748834.2026.2770384",
+   "title_original": "Deciding where to plant first: prioritising urban greening with street-level and satellite air pollution evidence in Surat, India",
+   "language": "en",
+   "publisher": "Informa UK Limited",
+   "journal": "Cities & Health",
+   "publication_type_in_source": "journal-article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2026-12-11",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-11T13:12:22Z",
+   "discovered_at": "2026-12-11T18:13:50Z",
+   "last_checked_at": "2026-12-11T18:13:50Z",
+   "countries": [
+    "india"
+   ],
+   "country_basis": "title names India",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "monitoring"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "community-led-monitoring",
+    "low-cost-sensors-action"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (air pollut); title names India",
+   "content_flags": [],
+   "feed_run_id": "run-20261211T181350Z"
   },
   {
    "signal_id": "sig-d1102103e059",
@@ -5476,7 +5709,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-07T01:02:25Z",
    "discovered_at": "2026-12-07T11:36:11Z",
-   "last_checked_at": "2026-12-10T16:53:45Z",
+   "last_checked_at": "2026-12-11T18:13:50Z",
    "countries": [
     "india"
    ],
@@ -5545,6 +5778,55 @@
    "inclusion_reason": "included: air-pollution term in title (particulate); title names Thailand; names a region in scope (south[- ]east asia)",
    "content_flags": [],
    "feed_run_id": "run-20261123T114338Z"
+  },
+  {
+   "signal_id": "sig-dc027eef26ea",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.58806/ijmir.2026.v3i12n02",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.58806/ijmir.2026.v3i12n02",
+   "title_original": "Seasonal Aerosol Dynamics and Constraints on Interpreting Columnar Aerosol Loading as Surface Air Pollution: Evidence from Nepal and Selected Global Monitoring Sites",
+   "language": "en",
+   "publisher": "IJSSHMR Publication",
+   "journal": "International Journal of Multidisciplinary and Innovative Research",
+   "publication_type_in_source": "journal-article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2026-12-11",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-11T08:03:53Z",
+   "discovered_at": "2026-12-11T18:13:50Z",
+   "last_checked_at": "2026-12-11T18:13:50Z",
+   "countries": [
+    "nepal"
+   ],
+   "country_basis": "title names Nepal",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "exposure",
+    "monitoring"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "community-led-monitoring",
+    "low-cost-sensors-action"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (air pollut); title names Nepal",
+   "content_flags": [],
+   "feed_run_id": "run-20261211T181350Z"
   },
   {
    "signal_id": "sig-e051f3fdfe78",
@@ -6089,7 +6371,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-04T12:06:03Z",
    "discovered_at": "2026-12-04T13:42:34Z",
-   "last_checked_at": "2026-12-10T16:53:45Z",
+   "last_checked_at": "2026-12-11T18:13:50Z",
    "countries": [
     "pakistan"
    ],
