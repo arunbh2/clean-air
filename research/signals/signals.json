@@ -116,7 +116,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-08T09:04:01Z",
    "discovered_at": "2026-12-09T00:43:56Z",
-   "last_checked_at": "2026-12-11T18:13:50Z",
+   "last_checked_at": "2026-12-12T16:55:39Z",
    "countries": [],
    "country_basis": "names a region in scope (south asia)",
    "cross_border_region": true,
@@ -391,7 +391,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-08T05:02:43Z",
    "discovered_at": "2026-12-09T00:43:56Z",
-   "last_checked_at": "2026-12-11T18:13:50Z",
+   "last_checked_at": "2026-12-12T16:55:39Z",
    "countries": [
     "indonesia"
    ],
@@ -1125,7 +1125,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-08",
    "discovered_at": "2026-12-09T00:43:56Z",
-   "last_checked_at": "2026-12-11T18:13:50Z",
+   "last_checked_at": "2026-12-12T16:55:39Z",
    "countries": [
     "bangladesh"
    ],
@@ -1234,7 +1234,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-04T11:06:26Z",
    "discovered_at": "2026-12-04T13:42:34Z",
-   "last_checked_at": "2026-12-11T18:13:50Z",
+   "last_checked_at": "2026-12-12T16:55:39Z",
    "countries": [
     "india"
    ],
@@ -1671,7 +1671,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-10T14:18:03Z",
    "discovered_at": "2026-12-10T16:53:45Z",
-   "last_checked_at": "2026-12-11T18:13:50Z",
+   "last_checked_at": "2026-12-12T16:55:39Z",
    "countries": [
     "india"
    ],
@@ -1773,7 +1773,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-11T01:00:57Z",
    "discovered_at": "2026-12-11T18:13:50Z",
-   "last_checked_at": "2026-12-11T18:13:50Z",
+   "last_checked_at": "2026-12-12T16:55:39Z",
    "countries": [
     "indonesia"
    ],
@@ -1961,7 +1961,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-08T09:04:55Z",
    "discovered_at": "2026-12-09T00:43:56Z",
-   "last_checked_at": "2026-12-11T18:13:50Z",
+   "last_checked_at": "2026-12-12T16:55:39Z",
    "countries": [
     "india"
    ],
@@ -2398,7 +2398,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-07T10:04:44Z",
    "discovered_at": "2026-12-07T11:36:11Z",
-   "last_checked_at": "2026-12-11T18:13:50Z",
+   "last_checked_at": "2026-12-12T16:55:39Z",
    "countries": [
     "pakistan"
    ],
@@ -2744,7 +2744,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-03T16:37:38Z",
-   "last_checked_at": "2026-12-11T18:13:50Z",
+   "last_checked_at": "2026-12-12T16:55:39Z",
    "countries": [
     "india"
    ],
@@ -3087,7 +3087,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-11T18:13:50Z",
-   "last_checked_at": "2026-12-11T18:13:50Z",
+   "last_checked_at": "2026-12-12T16:55:39Z",
    "countries": [
     "indonesia"
    ],
@@ -3438,7 +3438,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-10T14:18:06Z",
    "discovered_at": "2026-12-10T16:53:45Z",
-   "last_checked_at": "2026-12-11T18:13:50Z",
+   "last_checked_at": "2026-12-12T16:55:39Z",
    "countries": [
     "india"
    ],
@@ -3590,7 +3590,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-10T16:53:45Z",
-   "last_checked_at": "2026-12-11T18:13:50Z",
+   "last_checked_at": "2026-12-12T16:55:39Z",
    "countries": [
     "india"
    ],
@@ -3633,7 +3633,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-08T03:33:31Z",
-   "last_checked_at": "2026-12-11T18:13:50Z",
+   "last_checked_at": "2026-12-12T16:55:39Z",
    "countries": [
     "indonesia"
    ],
@@ -3971,7 +3971,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-10",
    "discovered_at": "2026-12-10T16:53:45Z",
-   "last_checked_at": "2026-12-11T18:13:50Z",
+   "last_checked_at": "2026-12-12T16:55:39Z",
    "countries": [],
    "country_basis": "names a region in scope (south asia)",
    "cross_border_region": true,
@@ -4297,7 +4297,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-11T18:13:50Z",
+   "last_checked_at": "2026-12-12T16:55:39Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -4637,7 +4637,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-11T08:03:01Z",
    "discovered_at": "2026-12-11T18:13:50Z",
-   "last_checked_at": "2026-12-11T18:13:50Z",
+   "last_checked_at": "2026-12-12T16:55:39Z",
    "countries": [
     "nepal"
    ],
@@ -5075,7 +5075,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-10T14:18:09Z",
    "discovered_at": "2026-12-10T16:53:45Z",
-   "last_checked_at": "2026-12-11T18:13:50Z",
+   "last_checked_at": "2026-12-12T16:55:39Z",
    "countries": [
     "india"
    ],
@@ -5173,7 +5173,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-11T18:13:50Z",
+   "last_checked_at": "2026-12-12T16:55:39Z",
    "countries": [
     "india"
    ],
@@ -5291,6 +5291,49 @@
    "feed_run_id": "run-20261123T114338Z"
   },
   {
+   "signal_id": "sig-c6891ad695a1",
+   "source_registry_id": "straits-times-asia",
+   "also_listed_by": [],
+   "canonical_url": "https://www.straitstimes.com/asia/se-asia/air-pollution-in-bangkoks-major-shopping-districts-breach-safety-limits",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "Air pollution in Bangkok’s major shopping districts breach safety limits",
+   "language": "en",
+   "publisher": "The Straits Times",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2026-12-12T10:30:23Z",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2026-12-12T16:55:39Z",
+   "last_checked_at": "2026-12-12T16:55:39Z",
+   "countries": [
+    "thailand"
+   ],
+   "country_basis": "title names Thailand",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [],
+   "organisation_ids": [],
+   "related_intervention_ids": [],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (air pollut); title names Thailand",
+   "content_flags": [],
+   "feed_run_id": "run-20261212T165539Z"
+  },
+  {
    "signal_id": "sig-c9bc4085e5bb",
    "source_registry_id": "europepmc",
    "also_listed_by": [],
@@ -5405,7 +5448,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-24T12:32:09Z",
-   "last_checked_at": "2026-12-11T18:13:50Z",
+   "last_checked_at": "2026-12-12T16:55:39Z",
    "countries": [
     "india"
    ],
@@ -5504,7 +5547,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-11T13:12:22Z",
    "discovered_at": "2026-12-11T18:13:50Z",
-   "last_checked_at": "2026-12-11T18:13:50Z",
+   "last_checked_at": "2026-12-12T16:55:39Z",
    "countries": [
     "india"
    ],
@@ -5709,7 +5752,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-07T01:02:25Z",
    "discovered_at": "2026-12-07T11:36:11Z",
-   "last_checked_at": "2026-12-11T18:13:50Z",
+   "last_checked_at": "2026-12-12T16:55:39Z",
    "countries": [
     "india"
    ],
@@ -5801,7 +5844,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-11T08:03:53Z",
    "discovered_at": "2026-12-11T18:13:50Z",
-   "last_checked_at": "2026-12-11T18:13:50Z",
+   "last_checked_at": "2026-12-12T16:55:39Z",
    "countries": [
     "nepal"
    ],
@@ -6371,7 +6414,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-04T12:06:03Z",
    "discovered_at": "2026-12-04T13:42:34Z",
-   "last_checked_at": "2026-12-11T18:13:50Z",
+   "last_checked_at": "2026-12-12T16:55:39Z",
    "countries": [
     "pakistan"
    ],
