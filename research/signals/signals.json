@@ -116,7 +116,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-08T09:04:01Z",
    "discovered_at": "2026-12-09T00:43:56Z",
-   "last_checked_at": "2026-12-12T16:55:39Z",
+   "last_checked_at": "2026-12-13T16:00:38Z",
    "countries": [],
    "country_basis": "names a region in scope (south asia)",
    "cross_border_region": true,
@@ -391,7 +391,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-08T05:02:43Z",
    "discovered_at": "2026-12-09T00:43:56Z",
-   "last_checked_at": "2026-12-12T16:55:39Z",
+   "last_checked_at": "2026-12-13T16:00:38Z",
    "countries": [
     "indonesia"
    ],
@@ -1125,7 +1125,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-08",
    "discovered_at": "2026-12-09T00:43:56Z",
-   "last_checked_at": "2026-12-12T16:55:39Z",
+   "last_checked_at": "2026-12-13T16:00:38Z",
    "countries": [
     "bangladesh"
    ],
@@ -1671,7 +1671,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-10T14:18:03Z",
    "discovered_at": "2026-12-10T16:53:45Z",
-   "last_checked_at": "2026-12-12T16:55:39Z",
+   "last_checked_at": "2026-12-13T16:00:38Z",
    "countries": [
     "india"
    ],
@@ -1773,7 +1773,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-11T01:00:57Z",
    "discovered_at": "2026-12-11T18:13:50Z",
-   "last_checked_at": "2026-12-12T16:55:39Z",
+   "last_checked_at": "2026-12-13T16:00:38Z",
    "countries": [
     "indonesia"
    ],
@@ -1961,7 +1961,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-08T09:04:55Z",
    "discovered_at": "2026-12-09T00:43:56Z",
-   "last_checked_at": "2026-12-12T16:55:39Z",
+   "last_checked_at": "2026-12-13T16:00:38Z",
    "countries": [
     "india"
    ],
@@ -2398,7 +2398,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-07T10:04:44Z",
    "discovered_at": "2026-12-07T11:36:11Z",
-   "last_checked_at": "2026-12-12T16:55:39Z",
+   "last_checked_at": "2026-12-13T16:00:38Z",
    "countries": [
     "pakistan"
    ],
@@ -2744,7 +2744,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-03T16:37:38Z",
-   "last_checked_at": "2026-12-12T16:55:39Z",
+   "last_checked_at": "2026-12-13T16:00:38Z",
    "countries": [
     "india"
    ],
@@ -3087,7 +3087,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-11T18:13:50Z",
-   "last_checked_at": "2026-12-12T16:55:39Z",
+   "last_checked_at": "2026-12-13T16:00:38Z",
    "countries": [
     "indonesia"
    ],
@@ -3438,7 +3438,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-10T14:18:06Z",
    "discovered_at": "2026-12-10T16:53:45Z",
-   "last_checked_at": "2026-12-12T16:55:39Z",
+   "last_checked_at": "2026-12-13T16:00:38Z",
    "countries": [
     "india"
    ],
@@ -3590,7 +3590,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-10T16:53:45Z",
-   "last_checked_at": "2026-12-12T16:55:39Z",
+   "last_checked_at": "2026-12-13T16:00:38Z",
    "countries": [
     "india"
    ],
@@ -3610,6 +3610,51 @@
    "inclusion_reason": "included: air-pollution term in title (ground-level ozone|ozone pollution); title names India",
    "content_flags": [],
    "feed_run_id": "run-20261210T165345Z"
+  },
+  {
+   "signal_id": "sig-7a63201d2aef",
+   "source_registry_id": "bangkok-post",
+   "also_listed_by": [],
+   "canonical_url": "https://www.bangkokpost.com/thailand/general/3371654/pm25-exceeds-safe-limits-in-eight-bangkok-districts",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "PM2.5 exceeds safe limits in eight Bangkok districts",
+   "language": "en",
+   "publisher": "Bangkok Post",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2026-12-13T02:05:00Z",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2026-12-13T16:00:38Z",
+   "last_checked_at": "2026-12-13T16:00:38Z",
+   "countries": [
+    "thailand"
+   ],
+   "country_basis": "title names Thailand",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "exposure"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (pm ?2\\.5); title names Thailand",
+   "content_flags": [],
+   "feed_run_id": "run-20261213T160038Z"
   },
   {
    "signal_id": "sig-7b13a66de7a1",
@@ -3633,7 +3678,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-08T03:33:31Z",
-   "last_checked_at": "2026-12-12T16:55:39Z",
+   "last_checked_at": "2026-12-13T16:00:38Z",
    "countries": [
     "indonesia"
    ],
@@ -3971,7 +4016,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-10",
    "discovered_at": "2026-12-10T16:53:45Z",
-   "last_checked_at": "2026-12-12T16:55:39Z",
+   "last_checked_at": "2026-12-13T16:00:38Z",
    "countries": [],
    "country_basis": "names a region in scope (south asia)",
    "cross_border_region": true,
@@ -4297,7 +4342,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-12T16:55:39Z",
+   "last_checked_at": "2026-12-13T16:00:38Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -4379,6 +4424,51 @@
    "inclusion_reason": "included: air-pollution term in title (air quality); title names India",
    "content_flags": [],
    "feed_run_id": "run-20261203T163738Z"
+  },
+  {
+   "signal_id": "sig-a10b88f78768",
+   "source_registry_id": "bangkok-post",
+   "also_listed_by": [],
+   "canonical_url": "https://www.bangkokpost.com/thailand/general/3371619/bma-urges-workfromhome-on-dec-1415-to-curb-pm25-surge",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "BMA urges work-from-home on Dec 14–15 to curb PM2.5 surge",
+   "language": "en",
+   "publisher": "Bangkok Post",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2026-12-12T22:57:00Z",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2026-12-13T16:00:38Z",
+   "last_checked_at": "2026-12-13T16:00:38Z",
+   "countries": [
+    "thailand"
+   ],
+   "country_basis": "summary names Thailand",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "exposure"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (pm ?2\\.5); summary names Thailand",
+   "content_flags": [],
+   "feed_run_id": "run-20261213T160038Z"
   },
   {
    "signal_id": "sig-a1a494e5d67d",
@@ -4616,6 +4706,54 @@
    "feed_run_id": "run-20261123T114338Z"
   },
   {
+   "signal_id": "sig-a6644101952e",
+   "source_registry_id": "straits-times-asia",
+   "also_listed_by": [],
+   "canonical_url": "https://www.straitstimes.com/asia/se-asia/bangkok-calls-for-two-days-of-working-from-home-as-air-quality-remains-unhealthy",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "Bangkok calls for two days of working from home as air quality remains unhealthy",
+   "language": "en",
+   "publisher": "The Straits Times",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2026-12-13T03:58:00Z",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2026-12-13T16:00:38Z",
+   "last_checked_at": "2026-12-13T16:00:38Z",
+   "countries": [
+    "thailand"
+   ],
+   "country_basis": "title names Thailand",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "exposure",
+    "health"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "health-readiness"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (air quality); title names Thailand",
+   "content_flags": [],
+   "feed_run_id": "run-20261213T160038Z"
+  },
+  {
    "signal_id": "sig-a71affcebd15",
    "source_registry_id": "crossref",
    "also_listed_by": [],
@@ -4637,7 +4775,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-11T08:03:01Z",
    "discovered_at": "2026-12-11T18:13:50Z",
-   "last_checked_at": "2026-12-12T16:55:39Z",
+   "last_checked_at": "2026-12-13T16:00:38Z",
    "countries": [
     "nepal"
    ],
@@ -4761,6 +4899,51 @@
    "inclusion_reason": "included: air-pollution term in title (\\bpm ?10\\b); title names India",
    "content_flags": [],
    "feed_run_id": "run-20261124T123209Z"
+  },
+  {
+   "signal_id": "sig-a8eb060367d5",
+   "source_registry_id": "europepmc",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.3390/ijms272311062",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.3390/ijms272311062",
+   "title_original": "Development and Exploratory Evaluation of an Air-Liquid Interface Co-Culture Model for Assessing Acute Pulmonary Responses to Ambient PM2.5.",
+   "language": "en",
+   "publisher": "International journal of molecular sciences",
+   "journal": "International journal of molecular sciences",
+   "publication_type_in_source": "Journal Article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2026-12-05",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-13",
+   "discovered_at": "2026-12-13T16:00:38Z",
+   "last_checked_at": "2026-12-13T16:00:38Z",
+   "countries": [
+    "thailand"
+   ],
+   "country_basis": "summary names Thailand",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "exposure"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (pm ?2\\.5); summary names Thailand",
+   "content_flags": [],
+   "feed_run_id": "run-20261213T160038Z"
   },
   {
    "signal_id": "sig-ac0bb11645ca",
@@ -5075,7 +5258,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-10T14:18:09Z",
    "discovered_at": "2026-12-10T16:53:45Z",
-   "last_checked_at": "2026-12-12T16:55:39Z",
+   "last_checked_at": "2026-12-13T16:00:38Z",
    "countries": [
     "india"
    ],
@@ -5173,7 +5356,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-12T16:55:39Z",
+   "last_checked_at": "2026-12-13T16:00:38Z",
    "countries": [
     "india"
    ],
@@ -5312,7 +5495,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-12T16:55:39Z",
-   "last_checked_at": "2026-12-12T16:55:39Z",
+   "last_checked_at": "2026-12-13T16:00:38Z",
    "countries": [
     "thailand"
    ],
@@ -5377,6 +5560,53 @@
    "inclusion_reason": "included: air-pollution term in title (\\baqi\\b|air quality index); title names India",
    "content_flags": [],
    "feed_run_id": "run-20261202T122955Z"
+  },
+  {
+   "signal_id": "sig-ca87db734ad5",
+   "source_registry_id": "kathmandu-post",
+   "also_listed_by": [],
+   "canonical_url": "https://kathmandupost.com/health/2026/12/13/cold-weather-and-toxic-air-drive-up-respiratory-illnesses-across-nepal",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "Cold weather and toxic air drive up respiratory illnesses across Nepal",
+   "language": "en",
+   "publisher": "The Kathmandu Post",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2026-12-13",
+   "published_date_precision": "day",
+   "date_basis": "article address",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2026-12-13T16:00:38Z",
+   "last_checked_at": "2026-12-13T16:00:38Z",
+   "countries": [
+    "nepal"
+   ],
+   "country_basis": "title names Nepal",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "health"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "health-readiness"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (toxic air|dirty air|breathable air); title names Nepal",
+   "content_flags": [],
+   "feed_run_id": "run-20261213T160038Z"
   },
   {
    "signal_id": "sig-caf5ebc2f2c4",
@@ -5448,7 +5678,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-24T12:32:09Z",
-   "last_checked_at": "2026-12-12T16:55:39Z",
+   "last_checked_at": "2026-12-13T16:00:38Z",
    "countries": [
     "india"
    ],
@@ -5547,7 +5777,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-11T13:12:22Z",
    "discovered_at": "2026-12-11T18:13:50Z",
-   "last_checked_at": "2026-12-12T16:55:39Z",
+   "last_checked_at": "2026-12-13T16:00:38Z",
    "countries": [
     "india"
    ],
@@ -5752,7 +5982,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-07T01:02:25Z",
    "discovered_at": "2026-12-07T11:36:11Z",
-   "last_checked_at": "2026-12-12T16:55:39Z",
+   "last_checked_at": "2026-12-13T16:00:38Z",
    "countries": [
     "india"
    ],
@@ -5844,7 +6074,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-11T08:03:53Z",
    "discovered_at": "2026-12-11T18:13:50Z",
-   "last_checked_at": "2026-12-12T16:55:39Z",
+   "last_checked_at": "2026-12-13T16:00:38Z",
    "countries": [
     "nepal"
    ],

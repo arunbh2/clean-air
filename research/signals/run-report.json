@@ -1,26 +1,26 @@
 {
- "run_id": "run-20261212T165539Z",
- "started_at": "2026-12-12T16:55:39Z",
+ "run_id": "run-20261213T160038Z",
+ "started_at": "2026-12-13T16:00:38Z",
  "sources": [
   {
    "source": "europepmc",
    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
    "result": "ok",
    "http_status": 200,
-   "items": 40,
+   "items": 28,
    "included": 3,
-   "excluded": 37,
-   "request": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22air+pollution%22+OR+%22air+quality%22+OR+%22PM2.5%22+OR+%22particulate+matter%22+OR+%22black+carbon%22+OR+%22crop+residue+burning%22+OR+%22brick+kiln%22+OR+%22household+air+pollution%22%29+AND+%28India+OR+Delhi+OR+Bangladesh+OR+Dhaka+OR+Nepal+OR+Kathmandu+OR+Pakistan+OR+Lahore+OR+Bhutan+OR+%22Sri+Lanka%22+OR+Indonesia+OR+Thailand+OR+Vietnam+OR+%22Viet+Nam%22+OR+Philippines+OR+Cambodia+OR+Laos+OR+Malaysia+OR+Singapore+OR+Myanmar+OR+%22South+Asia%22+OR+%22Southeast+Asia%22+OR+%22Indo-Gangetic%22%29+AND+FIRST_PDATE%3A%5B2026-12-04+TO+2026-12-12%5D&format=json&resultType=core&pageSize=100&sort=FIRST_PDATE_D+desc"
+   "excluded": 25,
+   "request": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22air+pollution%22+OR+%22air+quality%22+OR+%22PM2.5%22+OR+%22particulate+matter%22+OR+%22black+carbon%22+OR+%22crop+residue+burning%22+OR+%22brick+kiln%22+OR+%22household+air+pollution%22%29+AND+%28India+OR+Delhi+OR+Bangladesh+OR+Dhaka+OR+Nepal+OR+Kathmandu+OR+Pakistan+OR+Lahore+OR+Bhutan+OR+%22Sri+Lanka%22+OR+Indonesia+OR+Thailand+OR+Vietnam+OR+%22Viet+Nam%22+OR+Philippines+OR+Cambodia+OR+Laos+OR+Malaysia+OR+Singapore+OR+Myanmar+OR+%22South+Asia%22+OR+%22Southeast+Asia%22+OR+%22Indo-Gangetic%22%29+AND+FIRST_PDATE%3A%5B2026-12-05+TO+2026-12-13%5D&format=json&resultType=core&pageSize=100&sort=FIRST_PDATE_D+desc"
   },
   {
    "source": "crossref",
    "endpoint": "https://api.crossref.org/works",
    "result": "ok",
    "http_status": 200,
-   "items": 98,
-   "included": 14,
+   "items": 96,
+   "included": 12,
    "excluded": 84,
-   "request": "https://api.crossref.org/works?query.bibliographic=air+pollution+PM2.5+India+Bangladesh+Nepal+Pakistan+Indonesia+Thailand+Vietnam+Philippines&filter=from-pub-date%3A2026-12-04%2Cuntil-pub-date%3A2026-12-12%2Ctype%3Ajournal-article%2Ctype%3Aposted-content&rows=100&sort=published&order=desc"
+   "request": "https://api.crossref.org/works?query.bibliographic=air+pollution+PM2.5+India+Bangladesh+Nepal+Pakistan+Indonesia+Thailand+Vietnam+Philippines&filter=from-pub-date%3A2026-12-05%2Cuntil-pub-date%3A2026-12-13%2Ctype%3Ajournal-article%2Ctype%3Aposted-content&rows=100&sort=published&order=desc"
   },
   {
    "source": "who-news",
@@ -115,11 +115,11 @@
   {
    "source": "dialogue-earth",
    "endpoint": "https://dialogue.earth/en/feed/",
-   "result": "ok",
-   "http_status": 200,
-   "items": 10,
+   "result": "unchanged (HTTP 304)",
+   "http_status": 304,
+   "items": 0,
    "included": 0,
-   "excluded": 10,
+   "excluded": 0,
    "request": "https://dialogue.earth/en/feed/"
   },
   {
@@ -158,8 +158,8 @@
    "result": "ok",
    "http_status": 200,
    "items": 40,
-   "included": 0,
-   "excluded": 40,
+   "included": 1,
+   "excluded": 39,
    "request": "https://kathmandupost.com/rss"
   },
   {
@@ -167,9 +167,9 @@
    "endpoint": "https://www.dawn.com/feeds/home",
    "result": "ok",
    "http_status": 200,
-   "items": 27,
+   "items": 29,
    "included": 0,
-   "excluded": 27,
+   "excluded": 29,
    "request": "https://www.dawn.com/feeds/home"
   },
   {
@@ -177,9 +177,9 @@
    "endpoint": "https://www.straitstimes.com/news/asia/rss.xml",
    "result": "ok",
    "http_status": 200,
-   "items": 50,
-   "included": 1,
-   "excluded": 49,
+   "items": 38,
+   "included": 2,
+   "excluded": 36,
    "request": "https://www.straitstimes.com/news/asia/rss.xml"
   },
   {
@@ -198,8 +198,8 @@
    "result": "ok",
    "http_status": 200,
    "items": 10,
-   "included": 0,
-   "excluded": 10,
+   "included": 2,
+   "excluded": 8,
    "request": "https://www.bangkokpost.com/rss/data/topstories.xml"
   }
  ],
@@ -217,21 +217,6 @@
   {
    "source": "europepmc",
    "title": "AI routing and sustainable platform ecosystems: endogenous complementor entry and resilience in agentic commerce",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "europepmc",
-   "title": "Mission-critical care: approaching a service member or veteran with a hematologic malignancy",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "europepmc",
-   "title": "From service to cells: toxic exposures, myeloid malignancies, and the search for pragmatic solutions for veterans",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "europepmc",
-   "title": "Beyond the uniform: understanding B-cell malignancy risks in military personnel",
    "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
   },
   {
@@ -345,53 +330,33 @@
    "reason": "excluded: no country, city or regional term in scope"
   },
   {
-   "source": "europepmc",
-   "title": "Artificial intelligence-enabled prediction of maternal near-miss and adverse neonatal outcomes: Insights from the PRISMA study",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "europepmc",
-   "title": "Zinc oxide nanoparticles in concrete: a comprehensive review of functional properties.",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "europepmc",
-   "title": "Two decades of aerosol optical depth variability and trends over the South Indian Peninsula: a multi-domain satellite-based perspective.",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "europepmc",
-   "title": "Serum 25-hydroxyvitamin D and type 2 diabetes in Bangladesh: An analytical cross-sectional study with demographic stratification.",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "europepmc",
-   "title": "Baseline tuberculosis bacterial burden as a predictor of patient cough frequency during the first two weeks of anti-tuberculosis therapy.",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "europepmc",
-   "title": "Outcomes of focused preconception education and counseling (FPEC) on preconception preparedness among premarital couples in Rwanda: A quasi-experimental pre-po…",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "europepmc",
-   "title": "Sources of household air pollutants and cooking environment and associated blood pressure indices among Northern Rural Ghanaian adults.",
-   "reason": "excluded: the title names a place outside South and Southeast Asia"
-  },
-  {
-   "source": "europepmc",
-   "title": "An integrated assessment of spatio-environmental quality of soil, water, and air in the Sundarbans mangrove forests, Bangladesh.",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "europepmc",
-   "title": "Onset versus recovery: a non-homogeneous Markov chain decomposition of long-term change in PM$_{2.5}$ air-quality states across an urban monitoring network in…",
+   "source": "crossref",
+   "title": "Protection of Children's Rights in Bangladesh and India: Comparative Discussion on the Common Vulnerabilities",
    "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
   },
   {
    "source": "crossref",
+   "title": "Literature Review on Marine Plastic Pollution in Indonesia: Leakage Pathways, Coastal Economic Implications, and Evidence Gaps",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "crossref",
+   "title": "Associations of prenatal air pollution exposure with cord blood STAT6/FOXP3 methylation and childhood asthma/wheezing",
+   "reason": "excluded: no country, city or regional term in scope"
+  },
+  {
+   "source": "crossref",
+   "title": "Air pollution joint prevention and control policies and domestic tourism growth: evidence from staggered policy adoption in China",
+   "reason": "excluded: the title names a place outside South and Southeast Asia"
+  },
+  {
+   "source": "crossref",
    "title": "Assessment of Low-Density Polyethylene (LDPE) Pollution, Soil Accumulation, and Bioremediation Potential in Solapur, Maharashtra, India",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "crossref",
+   "title": "Proving Synthetic Fraud: Electronic Evidence Standards for AI-Enabled Banking Crime in Indonesia, India, the United States, and the United Kingdom",
    "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
   },
   {
@@ -411,8 +376,8 @@
   },
   {
    "source": "crossref",
-   "title": "Temporal Anchoring and Diagnostic Delay in Short-Term Air Pollution Analyses of Influenza Surveillance Data: A Dual-Date Time-Series Study",
-   "reason": "excluded: no country, city or regional term in scope"
+   "title": "Assessment of Macroplastic Pollution in Tirupathur Lake, Tirupathur District, Tamil Nadu, India",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
   },
   {
    "source": "crossref",
@@ -421,18 +386,18 @@
   },
   {
    "source": "crossref",
-   "title": "Assessment of Macroplastic Pollution in Tirupathur Lake, Tirupathur District, Tamil Nadu, India",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "crossref",
-   "title": "Climate pollution and pathogen burden as coupled drivers of dengue and viral hemorrhagic fever incidence in urban and peri urban Bangladesh",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+   "title": "Temporal Anchoring and Diagnostic Delay in Short-Term Air Pollution Analyses of Influenza Surveillance Data: A Dual-Date Time-Series Study",
+   "reason": "excluded: no country, city or regional term in scope"
   },
   {
    "source": "crossref",
    "title": "Species-Specific Leaf Biomarker Responses along a Rural–Urban–Industrial Gradient in Arid Southern Algeria: Air Pollution Tolerance Index, Multivariate Structu…",
    "reason": "excluded: no country, city or regional term in scope"
+  },
+  {
+   "source": "crossref",
+   "title": "Climate pollution and pathogen burden as coupled drivers of dengue and viral hemorrhagic fever incidence in urban and peri urban Bangladesh",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
   },
   {
    "source": "crossref",
@@ -491,13 +456,13 @@
   },
   {
    "source": "crossref",
-   "title": "Continuity in Label, Change in Practice: Strategic Identity Reinterpretation in the Foreign Policies of Prabowo’s Indonesia and Duterte’s Philippines",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+   "title": "Does air pollution affect the consumption expenditure behavior of the migrant population? Evidence from China",
+   "reason": "excluded: the title names a place outside South and Southeast Asia"
   },
   {
    "source": "crossref",
-   "title": "Does air pollution affect the consumption expenditure behavior of the migrant population? Evidence from China",
-   "reason": "excluded: the title names a place outside South and Southeast Asia"
+   "title": "Continuity in Label, Change in Practice: Strategic Identity Reinterpretation in the Foreign Policies of Prabowo’s Indonesia and Duterte’s Philippines",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
   },
   {
    "source": "crossref",
@@ -511,13 +476,13 @@
   },
   {
    "source": "crossref",
-   "title": "Associations between ambient air pollution and AECOPD hospitalization: modification by meteorological factors",
-   "reason": "excluded: no country, city or regional term in scope"
+   "title": "Is Indonesia's PTKP System Still Relevant? A Comparison with Malaysia, Thailand, Philippines, and Vietnam",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
   },
   {
    "source": "crossref",
-   "title": "Is Indonesia's PTKP System Still Relevant? A Comparison with Malaysia, Thailand, Philippines, and Vietnam",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+   "title": "Associations between ambient air pollution and AECOPD hospitalization: modification by meteorological factors",
+   "reason": "excluded: no country, city or regional term in scope"
   },
   {
    "source": "crossref",
@@ -571,17 +536,22 @@
   },
   {
    "source": "crossref",
-   "title": "Institutional Coordination and Urban Water and Sanitation Service Delivery in Cumilla City Corporation, Bangladesh: Provider–User Perception Gaps",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "crossref",
    "title": "Institutional Trust, Governance Quality, and Political Participation in South Asia: A Comparative Structural Equation Modeling Analysis of Bangladesh, India, a…",
    "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
   },
   {
    "source": "crossref",
    "title": "Bangladesh-India transboundary hydropolitics and economic security challenges in the Feni district of Bangladesh",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "crossref",
+   "title": "Institutional Coordination and Urban Water and Sanitation Service Delivery in Cumilla City Corporation, Bangladesh: Provider–User Perception Gaps",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "crossref",
+   "title": "Data Privacy Implications of Government-Built Data Centers for AI Utilization: A Comparative Outlook on Indonesia, Malaysia, and Vietnam",
    "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
   },
   {
@@ -601,6 +571,11 @@
   },
   {
    "source": "crossref",
+   "title": "Diversion as a Child Right or a Discretionary Measure? A Comparative Analysis of Juvenile Justice Diversion in India and Vietnam",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "crossref",
    "title": "Institutional trust, media framing and cross-border healthcare seeking from Bangladesh to India: a qualitative study of patients and health system actors in Ba…",
    "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
   },
@@ -616,6 +591,11 @@
   },
   {
    "source": "crossref",
+   "title": "Where the Air is Unclear: Technofixes, Weak Environmentalism, and Authoritarianism in the History of Air Pollution in Mexico City, 1950-2020",
+   "reason": "excluded: the title names a place outside South and Southeast Asia"
+  },
+  {
+   "source": "crossref",
    "title": "Digital twin-based intelligent monitoring and AI-driven prediction of indoor airborne microplastics for real-time exposure assessment and indoor air quality ma…",
    "reason": "excluded: no country, city or regional term in scope"
   },
@@ -626,22 +606,17 @@
   },
   {
    "source": "crossref",
-   "title": "Where the Air is Unclear: Technofixes, Weak Environmentalism, and Authoritarianism in the History of Air Pollution in Mexico City, 1950-2020",
-   "reason": "excluded: the title names a place outside South and Southeast Asia"
-  },
-  {
-   "source": "crossref",
    "title": "A methodological approach to substantiating a monitoring system for local carbon monoxide air pollution from a portable generator near a hospitality building",
    "reason": "excluded: no country, city or regional term in scope"
   },
   {
    "source": "crossref",
-   "title": "Cross-Country Comparison of University Students’ Entrepreneurial Motivation and Intention in Malaysia, Indonesia and the Philippines",
+   "title": "Mapping the air we breathe: Open-Data model for urban air-pollution dispersal to support environmental-health research in ENACT project",
    "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
   },
   {
    "source": "crossref",
-   "title": "Mapping the air we breathe: Open-Data model for urban air-pollution dispersal to support environmental-health research in ENACT project",
+   "title": "Cross-Country Comparison of University Students’ Entrepreneurial Motivation and Intention in Malaysia, Indonesia and the Philippines",
    "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
   },
   {
@@ -651,13 +626,13 @@
   },
   {
    "source": "crossref",
-   "title": "Evaluation of heavy metal accumulation in Shisha smokers: A study on the impact of smoking duration and age in Diyala governorate",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+   "title": "Ambient air pollution exposure and risk of polycystic ovary syndrome: A systematic review and narrative synthesis",
+   "reason": "excluded: no country, city or regional term in scope"
   },
   {
    "source": "crossref",
-   "title": "Ambient air pollution exposure and risk of polycystic ovary syndrome: A systematic review and narrative synthesis",
-   "reason": "excluded: no country, city or regional term in scope"
+   "title": "Evaluation of heavy metal accumulation in Shisha smokers: A study on the impact of smoking duration and age in Diyala governorate",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
   },
   {
    "source": "crossref",
@@ -773,41 +748,6 @@
    "source": "crossref",
    "title": "From high-resolution air pollution to community health and mitigation prioritization: A source-to-health framework using mobile monitoring data",
    "reason": "excluded: no country, city or regional term in scope"
-  },
-  {
-   "source": "crossref",
-   "title": "5 Asia",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "crossref",
-   "title": "Onset versus recovery: a non-homogeneous Markov chain decomposition of long-term change in PM$_{2.5}$ air-quality states across an urban monitoring network in…",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "crossref",
-   "title": "An integrated assessment of spatio-environmental quality of soil, water, and air in the Sundarbans mangrove forests, Bangladesh",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "crossref",
-   "title": "Short-term air pollution exposure and clinical severity of acute pulmonary embolism in the emergency department: A retrospective observational study",
-   "reason": "excluded: no country, city or regional term in scope"
-  },
-  {
-   "source": "crossref",
-   "title": "Air pollution attributable health burden varies across economic development stages in 174 countries",
-   "reason": "excluded: no country, city or regional term in scope"
-  },
-  {
-   "source": "crossref",
-   "title": "Decoding the link between air pollution and osteoporosis through network toxicology, molecular docking, and molecular dynamics simulation",
-   "reason": "excluded: no country, city or regional term in scope"
-  },
-  {
-   "source": "crossref",
-   "title": "THE ROLE OF ARTIFICIAL INTELLIGENCE GOVERNANCE IN ENHANCING SUSTAINABILITY REPORTING TRANSPARENCY: COMPARATIVE EVIDENCE FROM INDONESIA, MALAYSIA, AND THAILAND",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
   },
   {
    "source": "who-news",
@@ -1420,56 +1360,6 @@
    "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
   },
   {
-   "source": "dialogue-earth",
-   "title": "Q&A: How a Pax Silica critical mineral deal could harm Philippine communities",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dialogue-earth",
-   "title": "China promotes its model of desertification control in Mongolia",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dialogue-earth",
-   "title": "Q&A: ‘Methane is our emergency brake’",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dialogue-earth",
-   "title": "Q&A: The role banks can play in cutting shipping emissions",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dialogue-earth",
-   "title": "A decade after ‘disaster’ status, lightning continues to kill hundreds in Bangladesh",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dialogue-earth",
-   "title": "Surging fuel prices are pushing shipowners to sails",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dialogue-earth",
-   "title": "Could the renminbi finance Global South energy transitions more cheaply than the US dollar?",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dialogue-earth",
-   "title": "Destination unknown: Road development in Bolivia’s Amazon",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dialogue-earth",
-   "title": "‘Africa will not import everything forever’",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dialogue-earth",
-   "title": "Roundtable: The next UN chief must put climate action at the heart of economic security",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
    "source": "eco-business",
    "title": "Can water diplomacy help Southeast Asia weather a record-breaking El Niño?",
    "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
@@ -1703,6 +1593,116 @@
    "source": "the-hindu-environment",
    "title": "'Horrifying' heat: November record so far above normal, it hit levels not expected until 2030s",
    "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "the-hindu-environment",
+   "title": "As rising seas redraw coasts, shoreline species are being squeezed off the map",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "the-hindu-environment",
+   "title": "Visakhapatnam students showcase innovative cooling solutions at BrainyBotz AROHA 2026",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "the-hindu-environment",
+   "title": "Deciphering the outcome of COP31",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "the-hindu-environment",
+   "title": "A highway endangers ornamental tarantula already on the verge of extinction in Rameswaram",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "the-hindu-environment",
+   "title": "Scientists urge end to impasse over IPCC climate reports",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "the-hindu-environment",
+   "title": "Why is it so hard to get rid of cockroaches?",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "the-hindu-environment",
+   "title": "New fish species found off Chennai coast named after Bay of Bengal",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "the-hindu-environment",
+   "title": "Ozone hole largest in a decade — yet world remains on track to shrinking it",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "the-hindu-environment",
+   "title": "Can 3D printing change the way we make shoes? This Delhi footwear brand seems to think so",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "the-hindu-environment",
+   "title": "COP31: India welcomes $50 million climate fund pledge, says adaptation needs far greater",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "the-hindu-environment",
+   "title": "Bombay High Court puts road project on hold till State files report on mangrove loss, compensatory measures",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "the-hindu-environment",
+   "title": "Madagascar lemurs and the invasive strawberry guava | Green Humour by Rohan Chakravarty",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "the-hindu-environment",
+   "title": "Why is COP31 perceived to be a failure? | Explained",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "the-hindu-environment",
+   "title": "Meet Plavu Jayan, the man creating jackfruit villages across Keralam",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "the-hindu-environment",
+   "title": "Pint of View Kochi lectures explore Keralam’s unique socio-cultural identity",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "the-hindu-environment",
+   "title": "Infectious diseases from free-ranging domestic animals threaten Nilgiris wildlife",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "the-hindu-environment",
+   "title": "Meet the little stint: The tiny Siberian traveller visiting India’s wetlands",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "the-hindu-environment",
+   "title": "A rare bird on stony rivers shows why Himalayan water needs its sediment",
+   "reason": "excluded: matches 'sediment|wastewater|groundwater|seawater|river water|aquatic'"
+  },
+  {
+   "source": "the-hindu-environment",
+   "title": "Hostile architecture: the design choices keeping wildlife out of urban India",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "the-hindu-environment",
+   "title": "Wildlife, forests, and culture in Gudalur: Sculptures, stories, and interactive workshops",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "the-hindu-environment",
+   "title": "Prey and water may be why tiger Explorer has stopped exploring in Andhra’s NTR district",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "the-hindu-environment",
+   "title": "What do lemurs and opera singers share?",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
   }
  ],
  "merge_log": [
@@ -1713,11 +1713,6 @@
   },
   {
    "title": "Abrupt Regime Shifts in Dhaka's Air Pollution: A Bayesian Change-Point Analysis, 2012-2024.",
-   "decision": "merged",
-   "reason": "same signal ID"
-  },
-  {
-   "title": "Seasonal air pollution regimes in Lahore, Pakistan, and their implications for mental health: a multi-satellite descript",
    "decision": "merged",
    "reason": "same signal ID"
   },
@@ -1737,12 +1732,12 @@
    "reason": "same signal ID"
   },
   {
-   "title": "Peningkatan Pengetahuan Masyarakat tentang Pemanfaatan ISPU Net dan Taiwan Air Quality Monitoring Network dalam Pemantau",
+   "title": "Comparative Analysis of Particulate Matter Categorization Schemes Using Statistical and Machine Learning Models: A Study",
    "decision": "merged",
    "reason": "same signal ID"
   },
   {
-   "title": "Comparative Analysis of Particulate Matter Categorization Schemes Using Statistical and Machine Learning Models: A Study",
+   "title": "Peningkatan Pengetahuan Masyarakat tentang Pemanfaatan ISPU Net dan Taiwan Air Quality Monitoring Network dalam Pemantau",
    "decision": "merged",
    "reason": "same signal ID"
   },
@@ -1782,16 +1777,6 @@
    "reason": "same signal ID"
   },
   {
-   "title": "Seasonal air pollution regimes in Lahore, Pakistan, and their implications for mental health: a multi-satellite descript",
-   "decision": "merged",
-   "reason": "same signal ID"
-  },
-  {
-   "title": "An Explainable Artificial Intelligence-Driven Framework for Air Pollution Monitoring, Prediction and Control in Pune Cit",
-   "decision": "merged",
-   "reason": "same signal ID"
-  },
-  {
    "title": "New policy brief explores methods for assessing long-term air quality trends in India",
    "decision": "merged",
    "reason": "same signal ID"
@@ -1825,24 +1810,29 @@
    "title": "Earthshot Prize finalists offer climate solutions for Mumbai, from wildfire detection to coastal protection and heat res",
    "decision": "merged",
    "reason": "same signal ID"
+  },
+  {
+   "title": "Air pollution in Bangkok’s major shopping districts breach safety limits",
+   "decision": "merged",
+   "reason": "same signal ID"
   }
  ],
- "finished_at": "2026-12-12T16:56:11Z",
+ "finished_at": "2026-12-13T16:01:15Z",
  "totals": {
-  "fetched": 550,
-  "included": 25,
-  "excluded": 525,
-  "new": 1,
+  "fetched": 516,
+  "included": 27,
+  "excluded": 489,
+  "new": 5,
   "updated": 0,
-  "duplicates": 24,
+  "duplicates": 22,
   "url_changed": 0,
   "skipped_old": 0,
   "held_for_review": 0
  },
- "records_in_store": 133,
+ "records_in_store": 138,
  "sources_ok": 18,
  "sources_attempted": 20,
  "schema_errors": [],
  "outcome": "partial",
- "review_queue": 133
+ "review_queue": 138
 }
