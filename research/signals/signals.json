@@ -116,7 +116,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-08T09:04:01Z",
    "discovered_at": "2026-12-09T00:43:56Z",
-   "last_checked_at": "2026-12-13T16:00:38Z",
+   "last_checked_at": "2026-12-14T17:28:54Z",
    "countries": [],
    "country_basis": "names a region in scope (south asia)",
    "cross_border_region": true,
@@ -391,7 +391,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-08T05:02:43Z",
    "discovered_at": "2026-12-09T00:43:56Z",
-   "last_checked_at": "2026-12-13T16:00:38Z",
+   "last_checked_at": "2026-12-14T17:28:54Z",
    "countries": [
     "indonesia"
    ],
@@ -1125,7 +1125,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-08",
    "discovered_at": "2026-12-09T00:43:56Z",
-   "last_checked_at": "2026-12-13T16:00:38Z",
+   "last_checked_at": "2026-12-14T17:28:54Z",
    "countries": [
     "bangladesh"
    ],
@@ -1671,7 +1671,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-10T14:18:03Z",
    "discovered_at": "2026-12-10T16:53:45Z",
-   "last_checked_at": "2026-12-13T16:00:38Z",
+   "last_checked_at": "2026-12-14T17:28:54Z",
    "countries": [
     "india"
    ],
@@ -1773,7 +1773,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-11T01:00:57Z",
    "discovered_at": "2026-12-11T18:13:50Z",
-   "last_checked_at": "2026-12-13T16:00:38Z",
+   "last_checked_at": "2026-12-14T17:28:54Z",
    "countries": [
     "indonesia"
    ],
@@ -1961,7 +1961,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-08T09:04:55Z",
    "discovered_at": "2026-12-09T00:43:56Z",
-   "last_checked_at": "2026-12-13T16:00:38Z",
+   "last_checked_at": "2026-12-14T17:28:54Z",
    "countries": [
     "india"
    ],
@@ -2074,6 +2074,51 @@
    "inclusion_reason": "included: air-pollution term in title (air quality); title names India",
    "content_flags": [],
    "feed_run_id": "run-20261201T044425Z"
+  },
+  {
+   "signal_id": "sig-3af6def276b4",
+   "source_registry_id": "vnexpress",
+   "also_listed_by": [],
+   "canonical_url": "https://e.vnexpress.net/news/news/environment/bangkok-urges-work-from-home-arrangement-as-pm2-5-pollution-threatens-to-rise-5155854.html",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "Bangkok urges work-from-home arrangement as PM2.5 pollution threatens to rise",
+   "language": "en",
+   "publisher": "VnExpress",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2026-12-14T03:40:03Z",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2026-12-14T17:28:54Z",
+   "last_checked_at": "2026-12-14T17:28:54Z",
+   "countries": [
+    "thailand"
+   ],
+   "country_basis": "title names Thailand",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "exposure"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (pm ?2\\.5); title names Thailand",
+   "content_flags": [],
+   "feed_run_id": "run-20261214T172854Z"
   },
   {
    "signal_id": "sig-3bcfa5d4f6f2",
@@ -2678,6 +2723,52 @@
    "feed_run_id": "run-20261203T163738Z"
   },
   {
+   "signal_id": "sig-48d435be35a0",
+   "source_registry_id": "bangkok-post",
+   "also_listed_by": [],
+   "canonical_url": "https://www.bangkokpost.com/opinion/opinion/3372005/clean-air-bill-can-address-haze",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "Clean air bill can address haze",
+   "language": "en",
+   "publisher": "Bangkok Post",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2026-12-13T22:47:00Z",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2026-12-14T17:28:54Z",
+   "last_checked_at": "2026-12-14T17:28:54Z",
+   "countries": [
+    "singapore",
+    "thailand"
+   ],
+   "country_basis": "summary names Singapore, Thailand; names a region in scope (south[- ]east asia)",
+   "cross_border_region": true,
+   "ambiguous_places": [],
+   "subjects": [
+    "cross-border-smoke"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (\\bclean air\\b); summary names Singapore, Thailand; names a region in scope (south[- ]east asia)",
+   "content_flags": [],
+   "feed_run_id": "run-20261214T172854Z"
+  },
+  {
    "signal_id": "sig-4a6f04f4d551",
    "source_registry_id": "europepmc",
    "also_listed_by": [],
@@ -3087,7 +3178,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-11T18:13:50Z",
-   "last_checked_at": "2026-12-13T16:00:38Z",
+   "last_checked_at": "2026-12-14T17:28:54Z",
    "countries": [
     "indonesia"
    ],
@@ -3438,7 +3529,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-10T14:18:06Z",
    "discovered_at": "2026-12-10T16:53:45Z",
-   "last_checked_at": "2026-12-13T16:00:38Z",
+   "last_checked_at": "2026-12-14T17:28:54Z",
    "countries": [
     "india"
    ],
@@ -3590,7 +3681,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-10T16:53:45Z",
-   "last_checked_at": "2026-12-13T16:00:38Z",
+   "last_checked_at": "2026-12-14T17:28:54Z",
    "countries": [
     "india"
    ],
@@ -3678,7 +3769,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-08T03:33:31Z",
-   "last_checked_at": "2026-12-13T16:00:38Z",
+   "last_checked_at": "2026-12-14T17:28:54Z",
    "countries": [
     "indonesia"
    ],
@@ -4016,7 +4107,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-10",
    "discovered_at": "2026-12-10T16:53:45Z",
-   "last_checked_at": "2026-12-13T16:00:38Z",
+   "last_checked_at": "2026-12-14T17:28:54Z",
    "countries": [],
    "country_basis": "names a region in scope (south asia)",
    "cross_border_region": true,
@@ -4342,7 +4433,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-13T16:00:38Z",
+   "last_checked_at": "2026-12-14T17:28:54Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -4371,6 +4462,51 @@
    "inclusion_reason": "included: air-pollution term in title (air pollut); names a region in scope (south[- ]east asia)",
    "content_flags": [],
    "feed_run_id": "run-20261123T114338Z"
+  },
+  {
+   "signal_id": "sig-9b08ae3f362e",
+   "source_registry_id": "eco-business",
+   "also_listed_by": [],
+   "canonical_url": "https://www.eco-business.com/news/indonesia-braces-for-monsoon-flooding-in-wildfire-scarred-regions/",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "Indonesia braces for monsoon flooding in wildfire-scarred regions",
+   "language": "en",
+   "publisher": "Eco-Business",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2026-12-14T02:49:00Z",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2026-12-14T17:28:54Z",
+   "last_checked_at": "2026-12-14T17:28:54Z",
+   "countries": [
+    "indonesia"
+   ],
+   "country_basis": "title names Indonesia",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "cross-border-smoke"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (wildfires?|forest fires?|land fires?|fire-free farming|fire crackdown|karhutla); title names Indonesia",
+   "content_flags": [],
+   "feed_run_id": "run-20261214T172854Z"
   },
   {
    "signal_id": "sig-9eb23ab6e49b",
@@ -4775,7 +4911,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-11T08:03:01Z",
    "discovered_at": "2026-12-11T18:13:50Z",
-   "last_checked_at": "2026-12-13T16:00:38Z",
+   "last_checked_at": "2026-12-14T17:28:54Z",
    "countries": [
     "nepal"
    ],
@@ -4899,6 +5035,53 @@
    "inclusion_reason": "included: air-pollution term in title (\\bpm ?10\\b); title names India",
    "content_flags": [],
    "feed_run_id": "run-20261124T123209Z"
+  },
+  {
+   "signal_id": "sig-a828403a4af5",
+   "source_registry_id": "daily-star-environment",
+   "also_listed_by": [],
+   "canonical_url": "https://www.thedailystar.net/news/environment/news/shut-all-illegal-brick-kilns-within-month-hc-doe-4360701",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "Shut all illegal brick kilns within a month: HC to DoE",
+   "language": "en",
+   "publisher": "The Daily Star (Bangladesh)",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2026-12-14T10:52:07Z",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2026-12-14T17:28:54Z",
+   "last_checked_at": "2026-12-14T17:28:54Z",
+   "countries": [],
+   "country_basis": "",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "kilns-industry"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "continuous-emissions-monitoring",
+    "industrial-boiler-transition",
+    "kiln-transition"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (brick kilns?); regional source",
+   "content_flags": [],
+   "feed_run_id": "run-20261214T172854Z"
   },
   {
    "signal_id": "sig-a8eb060367d5",
@@ -5258,7 +5441,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-10T14:18:09Z",
    "discovered_at": "2026-12-10T16:53:45Z",
-   "last_checked_at": "2026-12-13T16:00:38Z",
+   "last_checked_at": "2026-12-14T17:28:54Z",
    "countries": [
     "india"
    ],
@@ -5356,7 +5539,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-13T16:00:38Z",
+   "last_checked_at": "2026-12-14T17:28:54Z",
    "countries": [
     "india"
    ],
@@ -5472,6 +5655,60 @@
    "inclusion_reason": "included: air-pollution term in title (pm ?2\\.5); title names Thailand",
    "content_flags": [],
    "feed_run_id": "run-20261123T114338Z"
+  },
+  {
+   "signal_id": "sig-c0f942be5b33",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.17576/jkmjc-2026-4204-14",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.17576/jkmjc-2026-4204-14",
+   "title_original": "Development Communication, Media Environments, and Health Risks: Urbanisation, Air Pollution, and Infant Mortality in ASEAN",
+   "language": "en",
+   "publisher": "Penerbit Universiti Kebangsaan Malaysia (UKM Press)",
+   "journal": "Jurnal Komunikasi Malaysian Journal of Communication",
+   "publication_type_in_source": "journal-article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2026-12-08",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-14T05:00:26Z",
+   "discovered_at": "2026-12-14T17:28:54Z",
+   "last_checked_at": "2026-12-14T17:28:54Z",
+   "countries": [
+    "singapore"
+   ],
+   "country_basis": "summary names Singapore; names a region in scope (asean)",
+   "cross_border_region": true,
+   "ambiguous_places": [],
+   "subjects": [
+    "children-schools",
+    "exposure",
+    "governance",
+    "health"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "airshed-management-plans",
+    "classroom-purifiers",
+    "health-readiness",
+    "independent-evaluation",
+    "school-education"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (air pollut); summary names Singapore; names a region in scope (asean)",
+   "content_flags": [],
+   "feed_run_id": "run-20261214T172854Z"
   },
   {
    "signal_id": "sig-c6891ad695a1",
@@ -5678,7 +5915,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-24T12:32:09Z",
-   "last_checked_at": "2026-12-13T16:00:38Z",
+   "last_checked_at": "2026-12-14T17:28:54Z",
    "countries": [
     "india"
    ],
@@ -5777,7 +6014,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-11T13:12:22Z",
    "discovered_at": "2026-12-11T18:13:50Z",
-   "last_checked_at": "2026-12-13T16:00:38Z",
+   "last_checked_at": "2026-12-14T17:28:54Z",
    "countries": [
     "india"
    ],
@@ -5982,7 +6219,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-07T01:02:25Z",
    "discovered_at": "2026-12-07T11:36:11Z",
-   "last_checked_at": "2026-12-13T16:00:38Z",
+   "last_checked_at": "2026-12-14T17:28:54Z",
    "countries": [
     "india"
    ],
@@ -6074,7 +6311,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-11T08:03:53Z",
    "discovered_at": "2026-12-11T18:13:50Z",
-   "last_checked_at": "2026-12-13T16:00:38Z",
+   "last_checked_at": "2026-12-14T17:28:54Z",
    "countries": [
     "nepal"
    ],
