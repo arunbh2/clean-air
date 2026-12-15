@@ -116,7 +116,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-08T09:04:01Z",
    "discovered_at": "2026-12-09T00:43:56Z",
-   "last_checked_at": "2026-12-14T17:28:54Z",
+   "last_checked_at": "2026-12-15T21:43:11Z",
    "countries": [],
    "country_basis": "names a region in scope (south asia)",
    "cross_border_region": true,
@@ -391,7 +391,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-08T05:02:43Z",
    "discovered_at": "2026-12-09T00:43:56Z",
-   "last_checked_at": "2026-12-14T17:28:54Z",
+   "last_checked_at": "2026-12-15T21:43:11Z",
    "countries": [
     "indonesia"
    ],
@@ -693,7 +693,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-11T18:13:50Z",
+   "last_checked_at": "2026-12-15T21:43:11Z",
    "countries": [
     "myanmar"
    ],
@@ -1125,7 +1125,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-08",
    "discovered_at": "2026-12-09T00:43:56Z",
-   "last_checked_at": "2026-12-14T17:28:54Z",
+   "last_checked_at": "2026-12-15T21:43:11Z",
    "countries": [
     "bangladesh"
    ],
@@ -1671,7 +1671,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-10T14:18:03Z",
    "discovered_at": "2026-12-10T16:53:45Z",
-   "last_checked_at": "2026-12-14T17:28:54Z",
+   "last_checked_at": "2026-12-15T21:43:11Z",
    "countries": [
     "india"
    ],
@@ -1773,7 +1773,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-11T01:00:57Z",
    "discovered_at": "2026-12-11T18:13:50Z",
-   "last_checked_at": "2026-12-14T17:28:54Z",
+   "last_checked_at": "2026-12-15T21:43:11Z",
    "countries": [
     "indonesia"
    ],
@@ -1961,7 +1961,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-08T09:04:55Z",
    "discovered_at": "2026-12-09T00:43:56Z",
-   "last_checked_at": "2026-12-14T17:28:54Z",
+   "last_checked_at": "2026-12-15T21:43:11Z",
    "countries": [
     "india"
    ],
@@ -2097,7 +2097,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-14T17:28:54Z",
-   "last_checked_at": "2026-12-14T17:28:54Z",
+   "last_checked_at": "2026-12-15T21:43:11Z",
    "countries": [
     "thailand"
    ],
@@ -2191,7 +2191,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-11T18:13:50Z",
+   "last_checked_at": "2026-12-15T21:43:11Z",
    "countries": [
     "indonesia",
     "singapore",
@@ -2676,6 +2676,62 @@
    "feed_run_id": "run-20261128T102930Z"
   },
   {
+   "signal_id": "sig-47321cfa4a58",
+   "source_registry_id": "europepmc",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.1016/j.actpsy.2026.108301",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.1016/j.actpsy.2026.108301",
+   "title_original": "Mental health and occupational hazards among brick kiln workers in Bangladesh: A cross-sectional study using the Depression, Anxiety and Stress Scale (DASS-21).",
+   "language": "en",
+   "publisher": "Acta psychologica",
+   "journal": "Acta psychologica",
+   "publication_type_in_source": "IM; Journal Article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2026-12-14",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-15",
+   "discovered_at": "2026-12-15T21:43:11Z",
+   "last_checked_at": "2026-12-15T21:43:11Z",
+   "countries": [
+    "bangladesh"
+   ],
+   "country_basis": "title names Bangladesh",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "health",
+    "justice",
+    "kilns-industry",
+    "livelihoods-workers"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "continuous-emissions-monitoring",
+    "health-readiness",
+    "industrial-boiler-transition",
+    "kiln-transition",
+    "occupational-protection",
+    "restriction-income-design",
+    "worker-community-voice"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (brick kilns?); title names Bangladesh",
+   "content_flags": [],
+   "feed_run_id": "run-20261215T214311Z"
+  },
+  {
    "signal_id": "sig-48cc0e110fae",
    "source_registry_id": "europepmc",
    "also_listed_by": [],
@@ -3109,6 +3165,51 @@
    "feed_run_id": "run-20261123T114338Z"
   },
   {
+   "signal_id": "sig-54a7fb959819",
+   "source_registry_id": "straits-times-asia",
+   "also_listed_by": [],
+   "canonical_url": "https://www.straitstimes.com/asia/se-asia/ten-orang-utans-displaced-by-indonesian-wildfires-released-into-protected-forest",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "Ten orang utans displaced by Indonesian wildfires released into protected forest",
+   "language": "en",
+   "publisher": "The Straits Times",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2026-12-15T12:35:00Z",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2026-12-15T21:43:11Z",
+   "last_checked_at": "2026-12-15T21:43:11Z",
+   "countries": [
+    "indonesia"
+   ],
+   "country_basis": "title names Indonesia",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "cross-border-smoke"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (wildfires?|forest fires?|land fires?|fire-free farming|fire crackdown|karhutla); title names Indonesia",
+   "content_flags": [],
+   "feed_run_id": "run-20261215T214311Z"
+  },
+  {
    "signal_id": "sig-5b03a4dafa99",
    "source_registry_id": "europepmc",
    "also_listed_by": [],
@@ -3423,7 +3524,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-11T18:13:50Z",
+   "last_checked_at": "2026-12-15T21:43:11Z",
    "countries": [
     "india",
     "myanmar"
@@ -3529,7 +3630,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-10T14:18:06Z",
    "discovered_at": "2026-12-10T16:53:45Z",
-   "last_checked_at": "2026-12-14T17:28:54Z",
+   "last_checked_at": "2026-12-15T21:43:11Z",
    "countries": [
     "india"
    ],
@@ -3681,7 +3782,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-10T16:53:45Z",
-   "last_checked_at": "2026-12-14T17:28:54Z",
+   "last_checked_at": "2026-12-15T21:43:11Z",
    "countries": [
     "india"
    ],
@@ -3769,7 +3870,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-08T03:33:31Z",
-   "last_checked_at": "2026-12-14T17:28:54Z",
+   "last_checked_at": "2026-12-15T21:43:11Z",
    "countries": [
     "indonesia"
    ],
@@ -4107,7 +4208,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-10",
    "discovered_at": "2026-12-10T16:53:45Z",
-   "last_checked_at": "2026-12-14T17:28:54Z",
+   "last_checked_at": "2026-12-15T21:43:11Z",
    "countries": [],
    "country_basis": "names a region in scope (south asia)",
    "cross_border_region": true,
@@ -4433,7 +4534,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-14T17:28:54Z",
+   "last_checked_at": "2026-12-15T21:43:11Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -4485,7 +4586,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-14T17:28:54Z",
-   "last_checked_at": "2026-12-14T17:28:54Z",
+   "last_checked_at": "2026-12-15T21:43:11Z",
    "countries": [
     "indonesia"
    ],
@@ -4911,7 +5012,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-11T08:03:01Z",
    "discovered_at": "2026-12-11T18:13:50Z",
-   "last_checked_at": "2026-12-14T17:28:54Z",
+   "last_checked_at": "2026-12-15T21:43:11Z",
    "countries": [
     "nepal"
    ],
@@ -4960,7 +5061,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-11T18:13:50Z",
+   "last_checked_at": "2026-12-15T21:43:11Z",
    "countries": [],
    "country_basis": "names a region in scope (south asia)",
    "cross_border_region": true,
@@ -5058,7 +5159,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-14T17:28:54Z",
-   "last_checked_at": "2026-12-14T17:28:54Z",
+   "last_checked_at": "2026-12-15T21:43:11Z",
    "countries": [],
    "country_basis": "",
    "cross_border_region": false,
@@ -5441,7 +5542,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-10T14:18:09Z",
    "discovered_at": "2026-12-10T16:53:45Z",
-   "last_checked_at": "2026-12-14T17:28:54Z",
+   "last_checked_at": "2026-12-15T21:43:11Z",
    "countries": [
     "india"
    ],
@@ -5539,7 +5640,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-14T17:28:54Z",
+   "last_checked_at": "2026-12-15T21:43:11Z",
    "countries": [
     "india"
    ],
@@ -5678,7 +5779,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-14T05:00:26Z",
    "discovered_at": "2026-12-14T17:28:54Z",
-   "last_checked_at": "2026-12-14T17:28:54Z",
+   "last_checked_at": "2026-12-15T21:43:11Z",
    "countries": [
     "singapore"
    ],
@@ -6014,7 +6115,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-11T13:12:22Z",
    "discovered_at": "2026-12-11T18:13:50Z",
-   "last_checked_at": "2026-12-14T17:28:54Z",
+   "last_checked_at": "2026-12-15T21:43:11Z",
    "countries": [
     "india"
    ],
@@ -6311,7 +6412,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-11T08:03:53Z",
    "discovered_at": "2026-12-11T18:13:50Z",
-   "last_checked_at": "2026-12-14T17:28:54Z",
+   "last_checked_at": "2026-12-15T21:43:11Z",
    "countries": [
     "nepal"
    ],
@@ -6715,6 +6816,52 @@
    "inclusion_reason": "included: air-pollution term in title (\\bhaze\\b); title names Nepal",
    "content_flags": [],
    "feed_run_id": "run-20261209T145535Z"
+  },
+  {
+   "signal_id": "sig-f75631ae3c7f",
+   "source_registry_id": "europepmc",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.21203/rs.3.rs-11934925/v1",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.21203/rs.3.rs-11934925/v1",
+   "title_original": "Incorporating Meteorological and Geospatial Information in Bipartite Network for Haze Hotspot Model",
+   "language": "en",
+   "publisher": "Research Square",
+   "journal": "Research Square",
+   "publication_type_in_source": "Preprint",
+   "source_type": "preprint",
+   "provenance_kind": "preprint",
+   "is_preprint": true,
+   "published_at": "2026-12-14",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-15",
+   "discovered_at": "2026-12-15T21:43:11Z",
+   "last_checked_at": "2026-12-15T21:43:11Z",
+   "countries": [
+    "indonesia",
+    "malaysia"
+   ],
+   "country_basis": "summary names Indonesia, Malaysia; names a region in scope (south[- ]east asia)",
+   "cross_border_region": true,
+   "ambiguous_places": [],
+   "subjects": [
+    "cross-border-smoke"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (\\bhaze\\b); summary names Indonesia, Malaysia; names a region in scope (south[- ]east asia)",
+   "content_flags": [],
+   "feed_run_id": "run-20261215T214311Z"
   },
   {
    "signal_id": "sig-f86b874aeba4",
