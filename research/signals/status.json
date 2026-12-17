@@ -1,154 +1,154 @@
 {
- "last_run_at": "2026-12-16T22:13:10Z",
- "last_run_id": "run-20261216T221310Z",
+ "last_run_at": "2026-12-17T08:29:06Z",
+ "last_run_id": "run-20261217T082906Z",
  "last_run_outcome": "partial",
- "last_successful_refresh": "2026-12-16T22:13:10Z",
+ "last_successful_refresh": "2026-12-17T08:29:06Z",
  "sources": {
   "adb": {
-   "last_attempt_at": "2026-12-16T22:13:10Z",
-   "last_error_at": "2026-12-16T22:13:10Z",
+   "last_attempt_at": "2026-12-17T08:29:06Z",
+   "last_error_at": "2026-12-17T08:29:06Z",
    "last_included": 0,
    "last_items": 10,
    "last_result": "failed: http_error: HTTP 403",
    "last_success_at": "2026-11-23T11:43:38Z"
   },
   "bangkok-post": {
-   "last_attempt_at": "2026-12-16T22:13:10Z",
+   "last_attempt_at": "2026-12-17T08:29:06Z",
    "last_error_at": "2026-12-05T21:54:42Z",
    "last_included": 0,
    "last_items": 10,
    "last_result": "ok",
-   "last_success_at": "2026-12-16T22:13:10Z"
+   "last_success_at": "2026-12-17T08:29:06Z"
   },
   "clean-air-fund": {
-   "last_attempt_at": "2026-12-16T22:13:10Z",
+   "last_attempt_at": "2026-12-17T08:29:06Z",
    "last_included": 0,
    "last_items": 0,
    "last_result": "unchanged (HTTP 304)",
-   "last_success_at": "2026-12-16T22:13:10Z"
+   "last_success_at": "2026-12-17T08:29:06Z"
   },
   "crossref": {
-   "last_attempt_at": "2026-12-16T22:13:10Z",
-   "last_included": 10,
-   "last_items": 98,
+   "last_attempt_at": "2026-12-17T08:29:06Z",
+   "last_included": 11,
+   "last_items": 100,
    "last_result": "ok",
-   "last_success_at": "2026-12-16T22:13:10Z"
+   "last_success_at": "2026-12-17T08:29:06Z"
   },
   "daily-star-environment": {
-   "last_attempt_at": "2026-12-16T22:13:10Z",
+   "last_attempt_at": "2026-12-17T08:29:06Z",
    "last_included": 1,
    "last_items": 10,
    "last_result": "ok",
-   "last_success_at": "2026-12-16T22:13:10Z"
+   "last_success_at": "2026-12-17T08:29:06Z"
   },
   "dawn": {
-   "last_attempt_at": "2026-12-16T22:13:10Z",
+   "last_attempt_at": "2026-12-17T08:29:06Z",
    "last_error_at": "2026-12-05T21:54:42Z",
-   "last_included": 0,
-   "last_items": 29,
+   "last_included": 1,
+   "last_items": 28,
    "last_result": "ok",
-   "last_success_at": "2026-12-16T22:13:10Z"
+   "last_success_at": "2026-12-17T08:29:06Z"
   },
   "dialogue-earth": {
-   "last_attempt_at": "2026-12-16T22:13:10Z",
+   "last_attempt_at": "2026-12-17T08:29:06Z",
    "last_included": 0,
    "last_items": 10,
    "last_result": "ok",
-   "last_success_at": "2026-12-16T22:13:10Z"
+   "last_success_at": "2026-12-17T08:29:06Z"
   },
   "eco-business": {
-   "last_attempt_at": "2026-12-16T22:13:10Z",
+   "last_attempt_at": "2026-12-17T08:29:06Z",
    "last_included": 1,
    "last_items": 20,
    "last_result": "ok",
-   "last_success_at": "2026-12-16T22:13:10Z"
+   "last_success_at": "2026-12-17T08:29:06Z"
   },
   "europepmc": {
-   "last_attempt_at": "2026-12-16T22:13:10Z",
-   "last_error_at": "2026-12-16T22:13:10Z",
+   "last_attempt_at": "2026-12-17T08:29:06Z",
+   "last_error_at": "2026-12-17T08:29:06Z",
    "last_included": 4,
    "last_items": 31,
-   "last_result": "failed: server_error: HTTP 503",
+   "last_result": "failed: timeout: The read operation timed out",
    "last_success_at": "2026-12-16T13:29:29Z"
   },
   "hei": {
-   "last_attempt_at": "2026-12-16T22:13:10Z",
+   "last_attempt_at": "2026-12-17T08:29:06Z",
    "last_included": 3,
    "last_items": 10,
    "last_result": "ok",
-   "last_success_at": "2026-12-16T22:13:10Z"
+   "last_success_at": "2026-12-17T08:29:06Z"
   },
   "icimod": {
-   "last_attempt_at": "2026-12-16T22:13:10Z",
+   "last_attempt_at": "2026-12-17T08:29:06Z",
    "last_error_at": "2026-12-15T21:43:11Z",
    "last_included": 0,
    "last_items": 9,
    "last_result": "unchanged (HTTP 304)",
-   "last_success_at": "2026-12-16T22:13:10Z"
+   "last_success_at": "2026-12-17T08:29:06Z"
   },
   "kathmandu-post": {
-   "last_attempt_at": "2026-12-16T22:13:10Z",
+   "last_attempt_at": "2026-12-17T08:29:06Z",
    "last_included": 0,
    "last_items": 40,
    "last_result": "ok",
-   "last_success_at": "2026-12-16T22:13:10Z"
+   "last_success_at": "2026-12-17T08:29:06Z"
   },
   "mongabay-global": {
-   "last_attempt_at": "2026-12-16T22:13:10Z",
+   "last_attempt_at": "2026-12-17T08:29:06Z",
    "last_included": 0,
    "last_items": 32,
    "last_result": "ok",
-   "last_success_at": "2026-12-16T22:13:10Z"
+   "last_success_at": "2026-12-17T08:29:06Z"
   },
   "mongabay-india": {
-   "last_attempt_at": "2026-12-16T22:13:10Z",
+   "last_attempt_at": "2026-12-17T08:29:06Z",
    "last_included": 0,
    "last_items": 20,
-   "last_result": "unchanged (HTTP 304)",
-   "last_success_at": "2026-12-16T22:13:10Z"
+   "last_result": "ok",
+   "last_success_at": "2026-12-17T08:29:06Z"
   },
   "state-of-global-air": {
-   "last_attempt_at": "2026-12-16T22:13:10Z",
+   "last_attempt_at": "2026-12-17T08:29:06Z",
    "last_included": 4,
    "last_items": 10,
-   "last_result": "ok",
-   "last_success_at": "2026-12-16T22:13:10Z"
+   "last_result": "unchanged (HTTP 304)",
+   "last_success_at": "2026-12-17T08:29:06Z"
   },
   "straits-times-asia": {
-   "last_attempt_at": "2026-12-16T22:13:10Z",
-   "last_included": 1,
+   "last_attempt_at": "2026-12-17T08:29:06Z",
+   "last_included": 0,
    "last_items": 50,
    "last_result": "ok",
-   "last_success_at": "2026-12-16T22:13:10Z"
+   "last_success_at": "2026-12-17T08:29:06Z"
   },
   "the-hindu-environment": {
-   "last_attempt_at": "2026-12-16T22:13:10Z",
+   "last_attempt_at": "2026-12-17T08:29:06Z",
    "last_included": 1,
    "last_items": 60,
    "last_result": "ok",
-   "last_success_at": "2026-12-16T22:13:10Z"
+   "last_success_at": "2026-12-17T08:29:06Z"
   },
   "urbanemissions": {
-   "last_attempt_at": "2026-12-16T22:13:10Z",
+   "last_attempt_at": "2026-12-17T08:29:06Z",
    "last_error_at": "2026-12-16T13:29:29Z",
    "last_included": 0,
    "last_items": 1,
-   "last_result": "unchanged (HTTP 304)",
-   "last_success_at": "2026-12-16T22:13:10Z"
+   "last_result": "ok",
+   "last_success_at": "2026-12-17T08:29:06Z"
   },
   "vnexpress": {
-   "last_attempt_at": "2026-12-16T22:13:10Z",
+   "last_attempt_at": "2026-12-17T08:29:06Z",
    "last_included": 1,
    "last_items": 60,
    "last_result": "ok",
-   "last_success_at": "2026-12-16T22:13:10Z"
+   "last_success_at": "2026-12-17T08:29:06Z"
   },
   "who-news": {
-   "last_attempt_at": "2026-12-16T22:13:10Z",
+   "last_attempt_at": "2026-12-17T08:29:06Z",
    "last_included": 0,
    "last_items": 83,
    "last_result": "ok",
-   "last_success_at": "2026-12-16T22:13:10Z"
+   "last_success_at": "2026-12-17T08:29:06Z"
   }
  }
 }

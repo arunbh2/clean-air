@@ -208,7 +208,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-16T06:00:54Z",
    "discovered_at": "2026-12-16T13:29:29Z",
-   "last_checked_at": "2026-12-16T22:13:10Z",
+   "last_checked_at": "2026-12-17T08:29:06Z",
    "countries": [
     "bangladesh"
    ],
@@ -1714,7 +1714,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-10T14:18:03Z",
    "discovered_at": "2026-12-10T16:53:45Z",
-   "last_checked_at": "2026-12-16T22:13:10Z",
+   "last_checked_at": "2026-12-17T08:29:06Z",
    "countries": [
     "india"
    ],
@@ -1816,7 +1816,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-11T01:00:57Z",
    "discovered_at": "2026-12-11T18:13:50Z",
-   "last_checked_at": "2026-12-16T22:13:10Z",
+   "last_checked_at": "2026-12-17T08:29:06Z",
    "countries": [
     "indonesia"
    ],
@@ -2140,7 +2140,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-14T17:28:54Z",
-   "last_checked_at": "2026-12-16T22:13:10Z",
+   "last_checked_at": "2026-12-17T08:29:06Z",
    "countries": [
     "thailand"
    ],
@@ -2934,7 +2934,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-16T12:01:35Z",
    "discovered_at": "2026-12-16T13:29:29Z",
-   "last_checked_at": "2026-12-16T22:13:10Z",
+   "last_checked_at": "2026-12-17T08:29:06Z",
    "countries": [
     "thailand"
    ],
@@ -3326,7 +3326,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-16T12:03:10Z",
    "discovered_at": "2026-12-16T13:29:29Z",
-   "last_checked_at": "2026-12-16T22:13:10Z",
+   "last_checked_at": "2026-12-17T08:29:06Z",
    "countries": [
     "india"
    ],
@@ -3774,7 +3774,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-10T14:18:06Z",
    "discovered_at": "2026-12-10T16:53:45Z",
-   "last_checked_at": "2026-12-16T22:13:10Z",
+   "last_checked_at": "2026-12-17T08:29:06Z",
    "countries": [
     "india"
    ],
@@ -3823,7 +3823,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-16T22:13:10Z",
-   "last_checked_at": "2026-12-16T22:13:10Z",
+   "last_checked_at": "2026-12-17T08:29:06Z",
    "countries": [
     "india"
    ],
@@ -3986,7 +3986,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-10T16:53:45Z",
-   "last_checked_at": "2026-12-16T22:13:10Z",
+   "last_checked_at": "2026-12-17T08:29:06Z",
    "countries": [
     "india"
    ],
@@ -4738,7 +4738,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-16T22:13:10Z",
+   "last_checked_at": "2026-12-17T08:29:06Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -4790,7 +4790,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-14T17:28:54Z",
-   "last_checked_at": "2026-12-16T22:13:10Z",
+   "last_checked_at": "2026-12-17T08:29:06Z",
    "countries": [
     "indonesia"
    ],
@@ -5216,7 +5216,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-11T08:03:01Z",
    "discovered_at": "2026-12-11T18:13:50Z",
-   "last_checked_at": "2026-12-16T22:13:10Z",
+   "last_checked_at": "2026-12-17T08:29:06Z",
    "countries": [
     "nepal"
    ],
@@ -5363,7 +5363,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-14T17:28:54Z",
-   "last_checked_at": "2026-12-16T22:13:10Z",
+   "last_checked_at": "2026-12-17T08:29:06Z",
    "countries": [],
    "country_basis": "",
    "cross_border_region": false,
@@ -5746,7 +5746,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-10T14:18:09Z",
    "discovered_at": "2026-12-10T16:53:45Z",
-   "last_checked_at": "2026-12-16T22:13:10Z",
+   "last_checked_at": "2026-12-17T08:29:06Z",
    "countries": [
     "india"
    ],
@@ -5844,7 +5844,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-16T22:13:10Z",
+   "last_checked_at": "2026-12-17T08:29:06Z",
    "countries": [
     "india"
    ],
@@ -6057,6 +6057,59 @@
    "inclusion_reason": "included: air-pollution term in title (air pollut); title names Thailand",
    "content_flags": [],
    "feed_run_id": "run-20261212T165539Z"
+  },
+  {
+   "signal_id": "sig-c818cf1a8c2f",
+   "source_registry_id": "dawn",
+   "also_listed_by": [],
+   "canonical_url": "https://www.dawn.com/news/2051766/water-treaties-under-siege",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "Water treaties under siege",
+   "language": "en",
+   "publisher": "Dawn (Pakistan)",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2026-12-17T04:08:39Z",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2026-12-17T08:29:06Z",
+   "last_checked_at": "2026-12-17T08:29:06Z",
+   "countries": [
+    "bangladesh",
+    "india",
+    "nepal",
+    "pakistan"
+   ],
+   "country_basis": "summary names Bangladesh, India, Nepal, Pakistan; names a region in scope (himalaya)",
+   "cross_border_region": true,
+   "ambiguous_places": [],
+   "subjects": [
+    "governance",
+    "health"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "airshed-management-plans",
+    "health-readiness",
+    "independent-evaluation"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: two or more air-pollution terms in summary; summary names Bangladesh, India, Nepal, Pakistan; names a region in scope (himalaya)",
+   "content_flags": [],
+   "feed_run_id": "run-20261217T082906Z"
   },
   {
    "signal_id": "sig-c9bc4085e5bb",
@@ -6319,7 +6372,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-11T13:12:22Z",
    "discovered_at": "2026-12-11T18:13:50Z",
-   "last_checked_at": "2026-12-16T22:13:10Z",
+   "last_checked_at": "2026-12-17T08:29:06Z",
    "countries": [
     "india"
    ],
@@ -6616,7 +6669,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-11T08:03:53Z",
    "discovered_at": "2026-12-11T18:13:50Z",
-   "last_checked_at": "2026-12-16T22:13:10Z",
+   "last_checked_at": "2026-12-17T08:29:06Z",
    "countries": [
     "nepal"
    ],
@@ -6879,6 +6932,57 @@
    "inclusion_reason": "included: air-pollution term in title (air pollut); title names India",
    "content_flags": [],
    "feed_run_id": "run-20261203T163738Z"
+  },
+  {
+   "signal_id": "sig-e6658324eb66",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.64898/2026.12.15.26370545",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.64898/2026.12.15.26370545",
+   "title_original": "Lung cancer attributable to tobacco and air pollution by sex in Pakistan's provinces and South Asia, 1990–2023: a secondary analysis of the Global Burden of Disease Study 2023",
+   "language": "en",
+   "publisher": "openRxiv",
+   "journal": null,
+   "publication_type_in_source": "posted-content",
+   "source_type": "preprint",
+   "provenance_kind": "preprint",
+   "is_preprint": true,
+   "published_at": "2026-12-16",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-17T01:59:45Z",
+   "discovered_at": "2026-12-17T08:29:06Z",
+   "last_checked_at": "2026-12-17T08:29:06Z",
+   "countries": [
+    "india",
+    "pakistan"
+   ],
+   "country_basis": "title names Pakistan; summary names India; names a region in scope (south asia)",
+   "cross_border_region": true,
+   "ambiguous_places": [],
+   "subjects": [
+    "clean-cooking",
+    "exposure",
+    "health"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "clean-cooking-sustained",
+    "health-readiness"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (air pollut); title names Pakistan; summary names India; names a region in scope (south asia)",
+   "content_flags": [],
+   "feed_run_id": "run-20261217T082906Z"
   },
   {
    "signal_id": "sig-e7219b17fa3c",
