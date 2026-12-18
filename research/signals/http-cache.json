@@ -36,21 +36,22 @@
  "https://api.crossref.org/works?query.bibliographic=air+pollution+PM2.5+India+Bangladesh+Nepal+Pakistan+Indonesia+Thailand+Vietnam+Philippines&filter=from-pub-date%3A2026-12-09%2Cuntil-pub-date%3A2026-12-16%2Ctype%3Ajournal-article%2Ctype%3Aposted-content&rows=100&sort=published&order=desc": {},
  "https://api.crossref.org/works?query.bibliographic=air+pollution+PM2.5+India+Bangladesh+Nepal+Pakistan+Indonesia+Thailand+Vietnam+Philippines&filter=from-pub-date%3A2026-12-09%2Cuntil-pub-date%3A2026-12-17%2Ctype%3Ajournal-article%2Ctype%3Aposted-content&rows=100&sort=published&order=desc": {},
  "https://api.crossref.org/works?query.bibliographic=air+pollution+PM2.5+India+Bangladesh+Nepal+Pakistan+Indonesia+Thailand+Vietnam+Philippines&filter=from-pub-date%3A2026-12-10%2Cuntil-pub-date%3A2026-12-17%2Ctype%3Ajournal-article%2Ctype%3Aposted-content&rows=100&sort=published&order=desc": {},
+ "https://api.crossref.org/works?query.bibliographic=air+pollution+PM2.5+India+Bangladesh+Nepal+Pakistan+Indonesia+Thailand+Vietnam+Philippines&filter=from-pub-date%3A2026-12-10%2Cuntil-pub-date%3A2026-12-18%2Ctype%3Ajournal-article%2Ctype%3Aposted-content&rows=100&sort=published&order=desc": {},
  "https://dialogue.earth/en/feed/": {
   "etag": "\"33e14906fbcc2bca47430e3b1b00b619\"",
   "last_modified": "Thu, 17 Dec 2026 16:14:45 GMT"
  },
  "https://e.vnexpress.net/rss/news.rss": {},
  "https://india.mongabay.com/feed/": {
-  "etag": "W/\"3fa27209bbed678d402f474ce677bbc5\"",
-  "last_modified": "Thu, 17 Dec 2026 11:08:35 GMT"
+  "etag": "W/\"6301f556d894f50a81249cbd8a74ee36\"",
+  "last_modified": "Fri, 18 Dec 2026 07:31:40 GMT"
  },
  "https://kathmandupost.com/rss": {
-  "last_modified": "Fri, 18 Dec 2026 00:00:00 +0545 GMT"
+  "last_modified": "Fri, 18 Dec 2026 14:03:39 +0545 GMT"
  },
  "https://news.mongabay.com/feed/": {
-  "etag": "W/\"65c6a2f836e753ae6d2dbbbdf5c5427e\"",
-  "last_modified": "Thu, 17 Dec 2026 18:31:10 GMT"
+  "etag": "W/\"5df147a947b22019c7c1312bb9cdc758\"",
+  "last_modified": "Fri, 18 Dec 2026 06:26:34 GMT"
  },
  "https://urbanemissions.info/feed/": {
   "etag": "\"7dab499c60786e87ed7d578a4a553951\"",
@@ -61,15 +62,15 @@
   "last_modified": "Mon, 23 Nov 2026 11:03:14 GMT"
  },
  "https://www.bangkokpost.com/rss/data/topstories.xml": {
-  "etag": "\"1609-662d88a1c1b2f\"",
-  "last_modified": "Thu, 17 Dec 2026 18:27:09 GMT"
+  "etag": "\"15ee-662e3daeeb4af\"",
+  "last_modified": "Fri, 18 Dec 2026 07:57:10 GMT"
  },
  "https://www.cleanairfund.org/feed/": {
   "etag": "\"aa6ff0dee3c9ce914140e44dc88cf4dd\"",
   "last_modified": "Thu, 17 Dec 2026 18:03:55 GMT"
  },
  "https://www.dawn.com/feeds/home": {
-  "last_modified": "Thu, 17 Dec 2026 19:02:04 GMT"
+  "last_modified": "Fri, 18 Dec 2026 08:19:47 GMT"
  },
  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22air+pollution%22+OR+%22air+quality%22+OR+%22PM2.5%22+OR+%22particulate+matter%22+OR+%22black+carbon%22+OR+%22crop+residue+burning%22+OR+%22brick+kiln%22+OR+%22household+air+pollution%22%29+AND+%28India+OR+Delhi+OR+Bangladesh+OR+Dhaka+OR+Nepal+OR+Kathmandu+OR+Pakistan+OR+Lahore+OR+Bhutan+OR+%22Sri+Lanka%22+OR+Indonesia+OR+Thailand+OR+Vietnam+OR+%22Viet+Nam%22+OR+Philippines+OR+Cambodia+OR+Laos+OR+Malaysia+OR+Singapore+OR+Myanmar+OR+%22South+Asia%22+OR+%22Southeast+Asia%22+OR+%22Indo-Gangetic%22%29+AND+FIRST_PDATE%3A%5B2026-10-09+TO+2026-11-23%5D&format=json&resultType=core&pageSize=100&sort=FIRST_PDATE_D+desc": {},
  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22air+pollution%22+OR+%22air+quality%22+OR+%22PM2.5%22+OR+%22particulate+matter%22+OR+%22black+carbon%22+OR+%22crop+residue+burning%22+OR+%22brick+kiln%22+OR+%22household+air+pollution%22%29+AND+%28India+OR+Delhi+OR+Bangladesh+OR+Dhaka+OR+Nepal+OR+Kathmandu+OR+Pakistan+OR+Lahore+OR+Bhutan+OR+%22Sri+Lanka%22+OR+Indonesia+OR+Thailand+OR+Vietnam+OR+%22Viet+Nam%22+OR+Philippines+OR+Cambodia+OR+Laos+OR+Malaysia+OR+Singapore+OR+Myanmar+OR+%22South+Asia%22+OR+%22Southeast+Asia%22+OR+%22Indo-Gangetic%22%29+AND+FIRST_PDATE%3A%5B2026-10-09+TO+2026-11-23%5D&format=json&resultType=core&pageSize=100&sort=FIRST_PDATE_D+desc&cursorMark=AoJwgKvA1KEDKDU2OTYxMTk5": {},
@@ -107,32 +108,33 @@
  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22air+pollution%22+OR+%22air+quality%22+OR+%22PM2.5%22+OR+%22particulate+matter%22+OR+%22black+carbon%22+OR+%22crop+residue+burning%22+OR+%22brick+kiln%22+OR+%22household+air+pollution%22%29+AND+%28India+OR+Delhi+OR+Bangladesh+OR+Dhaka+OR+Nepal+OR+Kathmandu+OR+Pakistan+OR+Lahore+OR+Bhutan+OR+%22Sri+Lanka%22+OR+Indonesia+OR+Thailand+OR+Vietnam+OR+%22Viet+Nam%22+OR+Philippines+OR+Cambodia+OR+Laos+OR+Malaysia+OR+Singapore+OR+Myanmar+OR+%22South+Asia%22+OR+%22Southeast+Asia%22+OR+%22Indo-Gangetic%22%29+AND+FIRST_PDATE%3A%5B2026-12-07+TO+2026-12-15%5D&format=json&resultType=core&pageSize=100&sort=FIRST_PDATE_D+desc": {},
  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22air+pollution%22+OR+%22air+quality%22+OR+%22PM2.5%22+OR+%22particulate+matter%22+OR+%22black+carbon%22+OR+%22crop+residue+burning%22+OR+%22brick+kiln%22+OR+%22household+air+pollution%22%29+AND+%28India+OR+Delhi+OR+Bangladesh+OR+Dhaka+OR+Nepal+OR+Kathmandu+OR+Pakistan+OR+Lahore+OR+Bhutan+OR+%22Sri+Lanka%22+OR+Indonesia+OR+Thailand+OR+Vietnam+OR+%22Viet+Nam%22+OR+Philippines+OR+Cambodia+OR+Laos+OR+Malaysia+OR+Singapore+OR+Myanmar+OR+%22South+Asia%22+OR+%22Southeast+Asia%22+OR+%22Indo-Gangetic%22%29+AND+FIRST_PDATE%3A%5B2026-12-08+TO+2026-12-16%5D&format=json&resultType=core&pageSize=100&sort=FIRST_PDATE_D+desc": {},
  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22air+pollution%22+OR+%22air+quality%22+OR+%22PM2.5%22+OR+%22particulate+matter%22+OR+%22black+carbon%22+OR+%22crop+residue+burning%22+OR+%22brick+kiln%22+OR+%22household+air+pollution%22%29+AND+%28India+OR+Delhi+OR+Bangladesh+OR+Dhaka+OR+Nepal+OR+Kathmandu+OR+Pakistan+OR+Lahore+OR+Bhutan+OR+%22Sri+Lanka%22+OR+Indonesia+OR+Thailand+OR+Vietnam+OR+%22Viet+Nam%22+OR+Philippines+OR+Cambodia+OR+Laos+OR+Malaysia+OR+Singapore+OR+Myanmar+OR+%22South+Asia%22+OR+%22Southeast+Asia%22+OR+%22Indo-Gangetic%22%29+AND+FIRST_PDATE%3A%5B2026-12-09+TO+2026-12-17%5D&format=json&resultType=core&pageSize=100&sort=FIRST_PDATE_D+desc": {},
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22air+pollution%22+OR+%22air+quality%22+OR+%22PM2.5%22+OR+%22particulate+matter%22+OR+%22black+carbon%22+OR+%22crop+residue+burning%22+OR+%22brick+kiln%22+OR+%22household+air+pollution%22%29+AND+%28India+OR+Delhi+OR+Bangladesh+OR+Dhaka+OR+Nepal+OR+Kathmandu+OR+Pakistan+OR+Lahore+OR+Bhutan+OR+%22Sri+Lanka%22+OR+Indonesia+OR+Thailand+OR+Vietnam+OR+%22Viet+Nam%22+OR+Philippines+OR+Cambodia+OR+Laos+OR+Malaysia+OR+Singapore+OR+Myanmar+OR+%22South+Asia%22+OR+%22Southeast+Asia%22+OR+%22Indo-Gangetic%22%29+AND+FIRST_PDATE%3A%5B2026-12-10+TO+2026-12-18%5D&format=json&resultType=core&pageSize=100&sort=FIRST_PDATE_D+desc": {},
  "https://www.eco-business.com/feeds/news/": {
-  "last_modified": "Thu, 17 Dec 2026 02:55:00 GMT"
+  "last_modified": "Fri, 18 Dec 2026 03:19:00 GMT"
  },
  "https://www.healtheffects.org/rss.xml": {
-  "etag": "\"1797534093-1\"",
-  "last_modified": "Thu, 17 Dec 2026 19:01:33 GMT"
+  "etag": "\"1797581987-1\"",
+  "last_modified": "Fri, 18 Dec 2026 08:19:47 GMT"
  },
  "https://www.icimod.org/feed/": {
-  "etag": "W/\"d08486b23a172877bd026579b2f33c11\"",
-  "last_modified": "Wed, 16 Dec 2026 10:15:52 GMT"
+  "etag": "W/\"0d6e48e301d7afdd3167ae00683772b1\"",
+  "last_modified": "Fri, 18 Dec 2026 05:23:26 GMT"
  },
  "https://www.stateofglobalair.org/rss.xml": {
-  "etag": "\"1797458714\"",
-  "last_modified": "Wed, 16 Dec 2026 22:05:14 GMT"
+  "etag": "\"1797562592\"",
+  "last_modified": "Fri, 18 Dec 2026 02:56:32 GMT"
  },
  "https://www.straitstimes.com/news/asia/rss.xml": {
-  "etag": "W/\"936c-82g9Lz0Uw2ByVE3HeToZSCRe+qM\""
+  "etag": "W/\"8f06-YAj93otdL5mrygRu+4S0u4kgMyo\""
  },
  "https://www.thedailystar.net/environment/rss.xml": {
-  "etag": "\"1797533674\"",
-  "last_modified": "Thu, 17 Dec 2026 18:54:34 GMT"
+  "etag": "\"1797581354\"",
+  "last_modified": "Fri, 18 Dec 2026 08:09:14 GMT"
  },
  "https://www.thehindu.com/sci-tech/energy-and-environment/feeder/default.rss": {
   "last_modified": "Thu, 17 Dec 2026 15:32:20 GMT"
  },
  "https://www.who.int/rss-feeds/news-english.xml": {
-  "last_modified": "Thu, 17 Dec 2026 03:31:56 GMT"
+  "last_modified": "Fri, 18 Dec 2026 03:31:57 GMT"
  }
 }
