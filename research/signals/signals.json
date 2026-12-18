@@ -208,7 +208,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-16T06:00:54Z",
    "discovered_at": "2026-12-16T13:29:29Z",
-   "last_checked_at": "2026-12-18T08:19:36Z",
+   "last_checked_at": "2026-12-18T18:56:57Z",
    "countries": [
     "bangladesh"
    ],
@@ -884,7 +884,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-18T08:19:36Z",
-   "last_checked_at": "2026-12-18T08:19:36Z",
+   "last_checked_at": "2026-12-18T18:56:57Z",
    "countries": [
     "indonesia"
    ],
@@ -2242,7 +2242,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-14T17:28:54Z",
-   "last_checked_at": "2026-12-18T08:19:36Z",
+   "last_checked_at": "2026-12-18T18:56:57Z",
    "countries": [
     "thailand"
    ],
@@ -2842,7 +2842,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-15",
    "discovered_at": "2026-12-15T21:43:11Z",
-   "last_checked_at": "2026-12-18T08:19:36Z",
+   "last_checked_at": "2026-12-18T18:56:57Z",
    "countries": [
     "bangladesh"
    ],
@@ -3036,7 +3036,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-16T12:01:35Z",
    "discovered_at": "2026-12-16T13:29:29Z",
-   "last_checked_at": "2026-12-18T08:19:36Z",
+   "last_checked_at": "2026-12-18T18:56:57Z",
    "countries": [
     "thailand"
    ],
@@ -3428,7 +3428,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-16T12:03:10Z",
    "discovered_at": "2026-12-16T13:29:29Z",
-   "last_checked_at": "2026-12-18T08:19:36Z",
+   "last_checked_at": "2026-12-18T18:56:57Z",
    "countries": [
     "india"
    ],
@@ -3925,7 +3925,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-16T22:13:10Z",
-   "last_checked_at": "2026-12-18T08:19:36Z",
+   "last_checked_at": "2026-12-18T18:56:57Z",
    "countries": [
     "india"
    ],
@@ -4039,7 +4039,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-18T08:19:36Z",
-   "last_checked_at": "2026-12-18T08:19:36Z",
+   "last_checked_at": "2026-12-18T18:56:57Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -4131,7 +4131,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-10T16:53:45Z",
-   "last_checked_at": "2026-12-18T08:19:36Z",
+   "last_checked_at": "2026-12-18T18:56:57Z",
    "countries": [
     "india"
    ],
@@ -4883,7 +4883,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-18T08:19:36Z",
+   "last_checked_at": "2026-12-18T18:56:57Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -4935,7 +4935,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-14T17:28:54Z",
-   "last_checked_at": "2026-12-18T08:19:36Z",
+   "last_checked_at": "2026-12-18T18:56:57Z",
    "countries": [
     "indonesia"
    ],
@@ -5361,7 +5361,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-11T08:03:01Z",
    "discovered_at": "2026-12-11T18:13:50Z",
-   "last_checked_at": "2026-12-18T08:19:36Z",
+   "last_checked_at": "2026-12-18T18:56:57Z",
    "countries": [
     "nepal"
    ],
@@ -5508,7 +5508,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-14T17:28:54Z",
-   "last_checked_at": "2026-12-18T08:19:36Z",
+   "last_checked_at": "2026-12-18T18:56:57Z",
    "countries": [],
    "country_basis": "",
    "cross_border_region": false,
@@ -5989,7 +5989,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-18T08:19:36Z",
+   "last_checked_at": "2026-12-18T18:56:57Z",
    "countries": [
     "india"
    ],
@@ -6517,7 +6517,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-11T13:12:22Z",
    "discovered_at": "2026-12-11T18:13:50Z",
-   "last_checked_at": "2026-12-18T08:19:36Z",
+   "last_checked_at": "2026-12-18T18:56:57Z",
    "countries": [
     "india"
    ],
@@ -6814,7 +6814,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-18",
    "discovered_at": "2026-12-18T08:19:36Z",
-   "last_checked_at": "2026-12-18T08:19:36Z",
+   "last_checked_at": "2026-12-18T18:56:57Z",
    "countries": [
     "bangladesh"
    ],
@@ -6873,7 +6873,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-11T08:03:53Z",
    "discovered_at": "2026-12-11T18:13:50Z",
-   "last_checked_at": "2026-12-18T08:19:36Z",
+   "last_checked_at": "2026-12-18T18:56:57Z",
    "countries": [
     "nepal"
    ],
@@ -7161,7 +7161,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-17T01:59:45Z",
    "discovered_at": "2026-12-17T08:29:06Z",
-   "last_checked_at": "2026-12-18T08:19:36Z",
+   "last_checked_at": "2026-12-18T18:56:57Z",
    "countries": [
     "india",
     "pakistan"
@@ -7353,7 +7353,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-15",
    "discovered_at": "2026-12-15T21:43:11Z",
-   "last_checked_at": "2026-12-18T08:19:36Z",
+   "last_checked_at": "2026-12-18T18:56:57Z",
    "countries": [
     "indonesia",
     "malaysia"
