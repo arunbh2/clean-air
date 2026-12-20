@@ -208,7 +208,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-16T06:00:54Z",
    "discovered_at": "2026-12-16T13:29:29Z",
-   "last_checked_at": "2026-12-19T18:28:16Z",
+   "last_checked_at": "2026-12-20T08:13:52Z",
    "countries": [
     "bangladesh"
    ],
@@ -269,6 +269,51 @@
    "inclusion_reason": "included: air-pollution term in title (air pollut); regional source",
    "content_flags": [],
    "feed_run_id": "run-20261123T114338Z"
+  },
+  {
+   "signal_id": "sig-048227fd3287",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.1177/1088467x261514157",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.1177/1088467x261514157",
+   "title_original": "ODPM2.5: An optimized deep analysis of Particulate Matter 2.5 towards air pollution prediction",
+   "language": "en",
+   "publisher": "SAGE Publications",
+   "journal": "Intelligent Data Analysis: An International Journal",
+   "publication_type_in_source": "journal-article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2026-12-19",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-19T21:00:44Z",
+   "discovered_at": "2026-12-20T08:13:52Z",
+   "last_checked_at": "2026-12-20T08:13:52Z",
+   "countries": [
+    "india"
+   ],
+   "country_basis": "summary names India",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "exposure"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (air pollut); summary names India",
+   "content_flags": [],
+   "feed_run_id": "run-20261220T081352Z"
   },
   {
    "signal_id": "sig-077288a37e95",
@@ -3036,7 +3081,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-16T12:01:35Z",
    "discovered_at": "2026-12-16T13:29:29Z",
-   "last_checked_at": "2026-12-19T18:28:16Z",
+   "last_checked_at": "2026-12-20T08:13:52Z",
    "countries": [
     "thailand"
    ],
@@ -3428,7 +3473,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-16T12:03:10Z",
    "discovered_at": "2026-12-16T13:29:29Z",
-   "last_checked_at": "2026-12-19T18:28:16Z",
+   "last_checked_at": "2026-12-20T08:13:52Z",
    "countries": [
     "india"
    ],
@@ -3980,7 +4025,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-16T22:13:10Z",
-   "last_checked_at": "2026-12-19T18:28:16Z",
+   "last_checked_at": "2026-12-20T08:13:52Z",
    "countries": [
     "india"
    ],
@@ -4094,7 +4139,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-18T08:19:36Z",
-   "last_checked_at": "2026-12-19T18:28:16Z",
+   "last_checked_at": "2026-12-20T08:13:52Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -4186,7 +4231,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-10T16:53:45Z",
-   "last_checked_at": "2026-12-19T18:28:16Z",
+   "last_checked_at": "2026-12-20T08:13:52Z",
    "countries": [
     "india"
    ],
@@ -4938,7 +4983,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-19T18:28:16Z",
+   "last_checked_at": "2026-12-20T08:13:52Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -4990,7 +5035,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-14T17:28:54Z",
-   "last_checked_at": "2026-12-19T18:28:16Z",
+   "last_checked_at": "2026-12-20T08:13:52Z",
    "countries": [
     "indonesia"
    ],
@@ -5563,7 +5608,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-14T17:28:54Z",
-   "last_checked_at": "2026-12-19T18:28:16Z",
+   "last_checked_at": "2026-12-20T08:13:52Z",
    "countries": [],
    "country_basis": "",
    "cross_border_region": false,
@@ -6044,7 +6089,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-19T18:28:16Z",
+   "last_checked_at": "2026-12-20T08:13:52Z",
    "countries": [
     "india"
    ],
@@ -7276,7 +7321,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-17T01:59:45Z",
    "discovered_at": "2026-12-17T08:29:06Z",
-   "last_checked_at": "2026-12-19T18:28:16Z",
+   "last_checked_at": "2026-12-20T08:13:52Z",
    "countries": [
     "india",
     "pakistan"
