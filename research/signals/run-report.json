@@ -1,15 +1,15 @@
 {
- "run_id": "run-20261220T081352Z",
- "started_at": "2026-12-20T08:13:52Z",
+ "run_id": "run-20261220T182534Z",
+ "started_at": "2026-12-20T18:25:34Z",
  "sources": [
   {
    "source": "europepmc",
    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-   "result": "failed: server_error: HTTP 503",
-   "http_status": 503,
-   "items": 0,
-   "included": 0,
-   "excluded": 0,
+   "result": "ok",
+   "http_status": 200,
+   "items": 28,
+   "included": 4,
+   "excluded": 24,
    "request": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22air+pollution%22+OR+%22air+quality%22+OR+%22PM2.5%22+OR+%22particulate+matter%22+OR+%22black+carbon%22+OR+%22crop+residue+burning%22+OR+%22brick+kiln%22+OR+%22household+air+pollution%22%29+AND+%28India+OR+Delhi+OR+Bangladesh+OR+Dhaka+OR+Nepal+OR+Kathmandu+OR+Pakistan+OR+Lahore+OR+Bhutan+OR+%22Sri+Lanka%22+OR+Indonesia+OR+Thailand+OR+Vietnam+OR+%22Viet+Nam%22+OR+Philippines+OR+Cambodia+OR+Laos+OR+Malaysia+OR+Singapore+OR+Myanmar+OR+%22South+Asia%22+OR+%22Southeast+Asia%22+OR+%22Indo-Gangetic%22%29+AND+FIRST_PDATE%3A%5B2026-12-12+TO+2026-12-20%5D&format=json&resultType=core&pageSize=100&sort=FIRST_PDATE_D+desc"
   },
   {
@@ -17,10 +17,10 @@
    "endpoint": "https://api.crossref.org/works",
    "result": "ok",
    "http_status": 200,
-   "items": 79,
+   "items": 75,
    "included": 5,
-   "excluded": 74,
-   "request": "https://api.crossref.org/works?query.bibliographic=air+pollution+PM2.5+India+Bangladesh+Nepal+Pakistan+Indonesia+Thailand+Vietnam+Philippines&filter=from-pub-date%3A2026-12-12%2Cuntil-pub-date%3A2026-12-20%2Ctype%3Ajournal-article%2Ctype%3Aposted-content&rows=100&sort=published&order=desc"
+   "excluded": 70,
+   "request": "https://api.crossref.org/works?query.bibliographic=air+pollution+PM2.5+India+Bangladesh+Nepal+Pakistan+Indonesia+Thailand+Vietnam+Philippines&filter=from-pub-date%3A2026-12-13%2Cuntil-pub-date%3A2026-12-20%2Ctype%3Ajournal-article%2Ctype%3Aposted-content&rows=100&sort=published&order=desc"
   },
   {
    "source": "who-news",
@@ -85,11 +85,11 @@
   {
    "source": "urbanemissions",
    "endpoint": "https://urbanemissions.info/feed/",
-   "result": "failed: timeout: <urlopen error timed out>",
-   "http_status": null,
-   "items": 0,
+   "result": "ok",
+   "http_status": 200,
+   "items": 1,
    "included": 0,
-   "excluded": 0,
+   "excluded": 1,
    "request": "https://urbanemissions.info/feed/"
   },
   {
@@ -177,9 +177,9 @@
    "endpoint": "https://www.straitstimes.com/news/asia/rss.xml",
    "result": "ok",
    "http_status": 200,
-   "items": 50,
+   "items": 45,
    "included": 0,
-   "excluded": 50,
+   "excluded": 45,
    "request": "https://www.straitstimes.com/news/asia/rss.xml"
   },
   {
@@ -204,6 +204,126 @@
   }
  ],
  "excluded_sample": [
+  {
+   "source": "europepmc",
+   "title": "Greater focus needed on life cycle air pollution from road transportation in highly congested and understudied cities",
+   "reason": "excluded: no country, city or regional term in scope"
+  },
+  {
+   "source": "europepmc",
+   "title": "The journey of pollen from plant to air: bridging physiology and aerobiology",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "europepmc",
+   "title": "Perceived climate change–health knowledge among health professions students in Saudi Arabia: a multicenter cross-sectional study of educational and demographic…",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "europepmc",
+   "title": "Two-dimensional hexagonal boron nitride and its synthesis, properties, functionalization, and environmental and energy applications: a comprehensive review",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "europepmc",
+   "title": "Prenatal and early-life environmental exposures and autism spectrum disorder: a systematic review and meta-analysis with harmonized exposure increments",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "europepmc",
+   "title": "Cellular and molecular toxicological mechanisms linking fine particulate matter (PM2.5) to allergic airway disease.",
+   "reason": "excluded: no country, city or regional term in scope"
+  },
+  {
+   "source": "europepmc",
+   "title": "Fractal fragmentation kinetics and information-theoretic relative weathering assessment of microplastics in a river-coast continuum (Sebou Estuary, Morocco).",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "europepmc",
+   "title": "Effects of short-term single loose-box housing with rubber mats on stress responses in horses of varying sizes.",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "europepmc",
+   "title": "Integrated dietary exposure, biomonitoring, and risk characterization of toxic metals and metalloids in Iranian adults using duplicate portion sampling.",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "europepmc",
+   "title": "Maternal and neonatal postpartum care knowledge in mother-caregiver dyads: A cross-sectional study in Southern Vietnam.",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "europepmc",
+   "title": "Gaps in asthma care for school-aged children in Northeast Thailand: A qualitative study of clinic, home, school, and community perspectives.",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "europepmc",
+   "title": "Systematic screening for tuberculosis disease and infection and preventive treatment with weekly isoniazid and rifapentine (3HP) in an Indonesian prison.",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "europepmc",
+   "title": "Atmospheric nanochar: A distinct form of brown and black carbon.",
+   "reason": "excluded: no country, city or regional term in scope"
+  },
+  {
+   "source": "europepmc",
+   "title": "Sick house syndrome among housewives in Eyüpsultan, Istanbul: A cross-sectional study of indoor environmental correlates.",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "europepmc",
+   "title": "Prevalence and economic burden of dementia in South Asia: An analysis of Global Burden of Disease 2023 estimates.",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "europepmc",
+   "title": "Potential Gains in Life Expectancy From the Hypothetical Elimination of Cardiovascular Diseases, Cancers, and Road Traffic Injuries: A Global Demographic Analy…",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "europepmc",
+   "title": "Guideline adherence for paediatric pneumonia management in Rwanda: a multicentre retrospective study.",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "europepmc",
+   "title": "Factors associated with clinical pneumonia and antimicrobial resistance of nasopharyngeal Staphylococcus aureus among children under five attending health faci…",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "europepmc",
+   "title": "Association between outdoor air pollution and Alzheimer's disease: a systematic review.",
+   "reason": "excluded: no country, city or regional term in scope"
+  },
+  {
+   "source": "europepmc",
+   "title": "Mapping open waste burning hotspots and estimating potentially exposed population in Da Nang, Vietnam using integrated remote sensing and field survey data",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "europepmc",
+   "title": "Factors affecting wastewater pathogen surveillance: a scoping review with implications for hot-arid settings",
+   "reason": "excluded: matches 'sediment|wastewater|groundwater|seawater|river water|aquatic'"
+  },
+  {
+   "source": "europepmc",
+   "title": "Occupational health at the crossroads: intersecting risks of biological and chemical co-exposures in the era of emerging and re-emerging infectious diseases",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "europepmc",
+   "title": "AI routing and sustainable platform ecosystems: endogenous complementor entry and resilience in agentic commerce",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "europepmc",
+   "title": "Polyetheramine grafted zirconium metal organic frameworks for superior clay swelling inhibition.",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
   {
    "source": "crossref",
    "title": "Sistem Monitoring Ketinggian Air dan Volume Air untuk Tangki Air Ballast pada MV Pusri Indonesia Berbasis BLYNK",
@@ -351,12 +471,12 @@
   },
   {
    "source": "crossref",
-   "title": "Work, Household Wellbeing, and Intergenerational Labour Market Outcomes: Evidence from India, Peru and Vietnam",
+   "title": "Flickering Agency in the Platform Economy: A Capability-Approach-based Analysis of Female Gig Work in Indonesia and India",
    "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
   },
   {
    "source": "crossref",
-   "title": "Flickering Agency in the Platform Economy: A Capability-Approach-based Analysis of Female Gig Work in Indonesia and India",
+   "title": "Work, Household Wellbeing, and Intergenerational Labour Market Outcomes: Evidence from India, Peru and Vietnam",
    "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
   },
   {
@@ -553,26 +673,6 @@
    "source": "crossref",
    "title": "Air pollution joint prevention and control policies and domestic tourism growth: evidence from staggered policy adoption in China",
    "reason": "excluded: the title names a place outside South and Southeast Asia"
-  },
-  {
-   "source": "crossref",
-   "title": "Assessment of Low-Density Polyethylene (LDPE) Pollution, Soil Accumulation, and Bioremediation Potential in Solapur, Maharashtra, India",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "crossref",
-   "title": "Proving Synthetic Fraud: Electronic Evidence Standards for AI-Enabled Banking Crime in Indonesia, India, the United States, and the United Kingdom",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "crossref",
-   "title": "Street‐ to Space‐Based Observations for Quantifying Air Pollution in New York City: Insights From Portable Instruments, Satellites, and Numerical Models",
-   "reason": "excluded: no country, city or regional term in scope"
-  },
-  {
-   "source": "crossref",
-   "title": "Where is the potential cropland? A spatially explicit assessment for Bangladesh, India, and Myanmar",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
   },
   {
    "source": "who-news",
@@ -1025,6 +1125,11 @@
    "reason": "excluded: the title names a place outside South and Southeast Asia"
   },
   {
+   "source": "urbanemissions",
+   "title": "Protected: Summary: Comparisons from UPAQ",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
    "source": "eco-business",
    "title": "Traditional shrimp ponds become smart wetlands to curb Hong Kong flooding",
    "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
@@ -1112,6 +1217,11 @@
   {
    "source": "eco-business",
    "title": "November becomes first month to exceed 2°C above pre-industrial levels: Copernicus",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "the-hindu-environment",
+   "title": "Forest officials suspect leopard fatalities were caused by poisoning",
    "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
   },
   {
@@ -1405,11 +1515,6 @@
    "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
   },
   {
-   "source": "the-hindu-environment",
-   "title": "Meet Plavu Jayan, the man creating jackfruit villages across Keralam",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
    "source": "daily-star-environment",
    "title": "Two-day bird fair to create awareness wraps up in Naogaon",
    "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
@@ -1452,6 +1557,61 @@
   {
    "source": "daily-star-environment",
    "title": "Dense fog covers Dhaka, rain reported in several districts",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "kathmandu-post",
+   "title": "Hezbollah stages largest anti-government rally yet in Beirut",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "kathmandu-post",
+   "title": "Q&A: RSP general secretary says opposition ‘played well’ by forcing a House session",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "kathmandu-post",
+   "title": "Air India files police complaint against staff over theft of safety-critical plane parts",
+   "reason": "excluded: matches '\\bair force\\b|\\bair ?strike|\\bairline|\\bair india\\b|air traffic'"
+  },
+  {
+   "source": "kathmandu-post",
+   "title": "Madhesh chief minister loses confidence vote, automatically ousted",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "kathmandu-post",
+   "title": "Hundreds arrested as anti-government protests spread across France",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "kathmandu-post",
+   "title": "Three canopy bridges built for monkeys along East-West Highway",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "kathmandu-post",
+   "title": "Two women found dead in river, girl missing",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "kathmandu-post",
+   "title": "Saudi-led coalition says Houthi drone struck gas company in Jeddah",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "kathmandu-post",
+   "title": "India and Pakistan summon diplomats over border gunfire incident",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "kathmandu-post",
+   "title": "Deuba faction vows legal and political fight against Election Commission",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "kathmandu-post",
+   "title": "Madhesh government faces uncertainty as Congress, UML stay neutral in confidence vote",
    "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
   },
   {
@@ -1543,169 +1703,34 @@
    "source": "kathmandu-post",
    "title": "Sunil Karki wins Carlsberg Golf Classic at Gokarna",
    "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "Madhesh chief minister Yadav to seek confidence vote amid uncertain support",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "Nepal requests India for arms, ammunition and combat vehicles",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "Inam Sapkota probe nears end, with police preparing two charges",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "How reactionary policies fall short of protecting victims",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "UN Security Council backs phased UNIFIL exit from Lebanon",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "How Nepal is vulnerable to cognitive warfare",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "Treat cyber attacks the way we learned to treat Covid-19",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "The 11 greatest Nepali women footballers of all time",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "Syria, Nepal seek UN-led probe into Israeli strike that killed four Nepali peacekeepers",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they’re right",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "Transport management department weighs free reprinting of driving licences burnt during Gen Z protests",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "Security Council members urge probe into deaths of four Nepali peacekeepers",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "Nepse struggles for direction as investors pull back",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "UN to pick caretaker chief after no deal on secretary-general, diplomat says",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "Turbulence inside Nepal’s biggest airline",
-   "reason": "excluded: matches '\\bair force\\b|\\bair ?strike|\\bairline|\\bair india\\b|air traffic'"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "Meet Shibu Pandey, Nepal’s own Orry",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "Sisterly rendezvous: The annual Guheshwari Jatra",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "Seven different things to explore next week",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "Exploring different perspectives on Bangladesh’s 1971 Liberation War through fiction",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "Khanal heads to Syria, Israel to seek international probe into killing of four soldiers",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "Out to maintain peace, 4 Nepali soldiers fell victim to war",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dawn",
-   "title": "FO summons New Delhi diplomat to lodge protest over Pakistani farmer's killing by Indian force",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dawn",
-   "title": "Pakistan eyes stronger trade ties with Russia, Tatarstan",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dawn",
-   "title": "Israel's Eisenkot holds first call with UAE president, discusses deepening cooperation",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dawn",
-   "title": "First markhor trophy hunt in Lower Kohistan’s Ganga Conservancy generates Rs3.3m",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dawn",
-   "title": "Vance calls out hecklers at conservative event, lambastes illegal immigrants, corporate America",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dawn",
-   "title": "29 Israeli cops wounded as protests against new govt turn violent",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dawn",
-   "title": "Four Paws expert’s visit brings Madhubala’s health back into focus",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dawn",
-   "title": "Iran bans GTA VI over violence, nudity: gaming regulator",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dawn",
-   "title": "UN deadlock opens door to historic interim appointment",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dawn",
-   "title": "Fuel subsidy ends today; funds held for future shocks",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
   }
  ],
  "merge_log": [
+  {
+   "title": "IoT-based indoor air quality management in a garment factory: health-risk classification and AI-guided purification (sim",
+   "decision": "merged",
+   "reason": "same signal ID"
+  },
+  {
+   "title": "Lung cancer attributable to tobacco and air pollution by sex in Pakistan's provinces and South Asia, 1990–2023: a second",
+   "decision": "merged",
+   "reason": "same signal ID"
+  },
+  {
+   "title": "Mental health and occupational hazards among brick kiln workers in Bangladesh: A cross-sectional study using the Depress",
+   "decision": "merged",
+   "reason": "same signal ID"
+  },
+  {
+   "title": "Incorporating Meteorological and Geospatial Information in Bipartite Network for Haze Hotspot Model",
+   "decision": "merged",
+   "reason": "same signal ID"
+  },
+  {
+   "title": "ODPM2.5: An optimized deep analysis of Particulate Matter 2.5 towards air pollution prediction",
+   "decision": "merged",
+   "reason": "same signal ID"
+  },
   {
    "title": "Long-term trends, seasonal variability, and meteorological influences on major air pollutants in Dhaka, Bangladesh",
    "decision": "merged",
@@ -1762,20 +1787,20 @@
    "reason": "same signal ID"
   }
  ],
- "finished_at": "2026-12-20T08:17:11Z",
+ "finished_at": "2026-12-20T18:25:50Z",
  "totals": {
-  "fetched": 451,
-  "included": 12,
-  "excluded": 439,
-  "new": 1,
+  "fetched": 471,
+  "included": 16,
+  "excluded": 455,
+  "new": 0,
   "updated": 0,
-  "duplicates": 11,
+  "duplicates": 16,
   "url_changed": 0,
   "skipped_old": 0,
   "held_for_review": 0
  },
  "records_in_store": 159,
- "sources_ok": 17,
+ "sources_ok": 19,
  "sources_attempted": 20,
  "schema_errors": [],
  "outcome": "partial",
