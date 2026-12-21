@@ -208,7 +208,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-16T06:00:54Z",
    "discovered_at": "2026-12-16T13:29:29Z",
-   "last_checked_at": "2026-12-20T18:25:34Z",
+   "last_checked_at": "2026-12-21T08:57:41Z",
    "countries": [
     "bangladesh"
    ],
@@ -292,7 +292,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-19T21:00:44Z",
    "discovered_at": "2026-12-20T08:13:52Z",
-   "last_checked_at": "2026-12-20T18:25:34Z",
+   "last_checked_at": "2026-12-21T08:57:41Z",
    "countries": [
     "india"
    ],
@@ -929,7 +929,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-18T08:19:36Z",
-   "last_checked_at": "2026-12-19T18:28:16Z",
+   "last_checked_at": "2026-12-21T08:57:41Z",
    "countries": [
     "indonesia"
    ],
@@ -1066,6 +1066,55 @@
    "inclusion_reason": "included: air-pollution term in title (air pollut); title names India",
    "content_flags": [],
    "feed_run_id": "run-20261124T014206Z"
+  },
+  {
+   "signal_id": "sig-1f10054e0b5c",
+   "source_registry_id": "eco-business",
+   "also_listed_by": [],
+   "canonical_url": "https://www.eco-business.com/news/indonesia-supreme-court-issues-landmark-decision-on-haze-causing-fires/",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "Indonesia Supreme Court issues landmark decision on haze-causing fires",
+   "language": "en",
+   "publisher": "Eco-Business",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2026-12-21T01:42:00Z",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2026-12-21T08:57:41Z",
+   "last_checked_at": "2026-12-21T08:57:41Z",
+   "countries": [
+    "indonesia"
+   ],
+   "country_basis": "title names Indonesia",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "cross-border-smoke",
+    "governance"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "airshed-management-plans",
+    "independent-evaluation"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (\\bhaze\\b); title names Indonesia",
+   "content_flags": [],
+   "feed_run_id": "run-20261221T085741Z"
   },
   {
    "signal_id": "sig-1f7fd3b63acf",
@@ -2887,7 +2936,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-15",
    "discovered_at": "2026-12-15T21:43:11Z",
-   "last_checked_at": "2026-12-20T18:25:34Z",
+   "last_checked_at": "2026-12-21T08:57:41Z",
    "countries": [
     "bangladesh"
    ],
@@ -3081,7 +3130,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-16T12:01:35Z",
    "discovered_at": "2026-12-16T13:29:29Z",
-   "last_checked_at": "2026-12-20T18:25:34Z",
+   "last_checked_at": "2026-12-21T08:57:41Z",
    "countries": [
     "thailand"
    ],
@@ -3473,7 +3522,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-16T12:03:10Z",
    "discovered_at": "2026-12-16T13:29:29Z",
-   "last_checked_at": "2026-12-20T18:25:34Z",
+   "last_checked_at": "2026-12-21T08:57:41Z",
    "countries": [
     "india"
    ],
@@ -4025,7 +4074,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-16T22:13:10Z",
-   "last_checked_at": "2026-12-20T18:25:34Z",
+   "last_checked_at": "2026-12-21T08:57:41Z",
    "countries": [
     "india"
    ],
@@ -4118,6 +4167,49 @@
    "feed_run_id": "run-20261123T114338Z"
   },
   {
+   "signal_id": "sig-748534c185e6",
+   "source_registry_id": "bangkok-post",
+   "also_listed_by": [],
+   "canonical_url": "https://www.bangkokpost.com/business/general/3376090/clean-air-pushback",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "Clean air pushback",
+   "language": "en",
+   "publisher": "Bangkok Post",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2026-12-20T23:09:00Z",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2026-12-21T08:57:41Z",
+   "last_checked_at": "2026-12-21T08:57:41Z",
+   "countries": [
+    "thailand"
+   ],
+   "country_basis": "summary names Thailand",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [],
+   "organisation_ids": [],
+   "related_intervention_ids": [],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (\\bclean air\\b); summary names Thailand",
+   "content_flags": [],
+   "feed_run_id": "run-20261221T085741Z"
+  },
+  {
    "signal_id": "sig-7538bd843de3",
    "source_registry_id": "eco-business",
    "also_listed_by": [],
@@ -4139,7 +4231,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-18T08:19:36Z",
-   "last_checked_at": "2026-12-20T18:25:34Z",
+   "last_checked_at": "2026-12-21T08:57:41Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -4231,7 +4323,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-10T16:53:45Z",
-   "last_checked_at": "2026-12-20T18:25:34Z",
+   "last_checked_at": "2026-12-21T08:57:41Z",
    "countries": [
     "india"
    ],
@@ -4983,7 +5075,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-20T18:25:34Z",
+   "last_checked_at": "2026-12-21T08:57:41Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -5035,7 +5127,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-14T17:28:54Z",
-   "last_checked_at": "2026-12-20T18:25:34Z",
+   "last_checked_at": "2026-12-21T08:57:41Z",
    "countries": [
     "indonesia"
    ],
@@ -5608,7 +5700,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-14T17:28:54Z",
-   "last_checked_at": "2026-12-20T18:25:34Z",
+   "last_checked_at": "2026-12-21T08:57:41Z",
    "countries": [],
    "country_basis": "",
    "cross_border_region": false,
@@ -6089,7 +6181,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-20T18:25:34Z",
+   "last_checked_at": "2026-12-21T08:57:41Z",
    "countries": [
     "india"
    ],
@@ -6974,7 +7066,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-18",
    "discovered_at": "2026-12-18T08:19:36Z",
-   "last_checked_at": "2026-12-20T18:25:34Z",
+   "last_checked_at": "2026-12-21T08:57:41Z",
    "countries": [
     "bangladesh"
    ],
@@ -7321,7 +7413,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-17T01:59:45Z",
    "discovered_at": "2026-12-17T08:29:06Z",
-   "last_checked_at": "2026-12-20T18:25:34Z",
+   "last_checked_at": "2026-12-21T08:57:41Z",
    "countries": [
     "india",
     "pakistan"
@@ -7513,7 +7605,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-15",
    "discovered_at": "2026-12-15T21:43:11Z",
-   "last_checked_at": "2026-12-20T18:25:34Z",
+   "last_checked_at": "2026-12-21T08:57:41Z",
    "countries": [
     "indonesia",
     "malaysia"
