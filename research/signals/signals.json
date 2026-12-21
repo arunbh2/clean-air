@@ -208,7 +208,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-16T06:00:54Z",
    "discovered_at": "2026-12-16T13:29:29Z",
-   "last_checked_at": "2026-12-21T08:57:41Z",
+   "last_checked_at": "2026-12-21T22:05:37Z",
    "countries": [
     "bangladesh"
    ],
@@ -292,7 +292,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-19T21:00:44Z",
    "discovered_at": "2026-12-20T08:13:52Z",
-   "last_checked_at": "2026-12-21T08:57:41Z",
+   "last_checked_at": "2026-12-21T22:05:37Z",
    "countries": [
     "india"
    ],
@@ -929,7 +929,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-18T08:19:36Z",
-   "last_checked_at": "2026-12-21T08:57:41Z",
+   "last_checked_at": "2026-12-21T22:05:37Z",
    "countries": [
     "indonesia"
    ],
@@ -1089,7 +1089,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-21T08:57:41Z",
-   "last_checked_at": "2026-12-21T08:57:41Z",
+   "last_checked_at": "2026-12-21T22:05:37Z",
    "countries": [
     "indonesia"
    ],
@@ -2936,7 +2936,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-15",
    "discovered_at": "2026-12-15T21:43:11Z",
-   "last_checked_at": "2026-12-21T08:57:41Z",
+   "last_checked_at": "2026-12-21T22:05:37Z",
    "countries": [
     "bangladesh"
    ],
@@ -3130,7 +3130,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-16T12:01:35Z",
    "discovered_at": "2026-12-16T13:29:29Z",
-   "last_checked_at": "2026-12-21T08:57:41Z",
+   "last_checked_at": "2026-12-21T22:05:37Z",
    "countries": [
     "thailand"
    ],
@@ -3522,7 +3522,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-16T12:03:10Z",
    "discovered_at": "2026-12-16T13:29:29Z",
-   "last_checked_at": "2026-12-21T08:57:41Z",
+   "last_checked_at": "2026-12-21T22:05:37Z",
    "countries": [
     "india"
    ],
@@ -3998,6 +3998,60 @@
    "feed_run_id": "run-20261210T165345Z"
   },
   {
+   "signal_id": "sig-6775da988481",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.11648/j.ijec.20261002.13",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.11648/j.ijec.20261002.13",
+   "title_original": "Impact of Particulate Matter Pollution and Meteorological Factors on Urban Air Quality in Five Major Cities of Punjab, India: A Continuous Monitoring Study for 2024",
+   "language": "en",
+   "publisher": "Science Publishing Group",
+   "journal": "International Journal of Environmental Chemistry",
+   "publication_type_in_source": "journal-article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2026-12-18",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-21T10:03:08Z",
+   "discovered_at": "2026-12-21T22:05:37Z",
+   "last_checked_at": "2026-12-21T22:05:37Z",
+   "countries": [
+    "india"
+   ],
+   "country_basis": "title names India",
+   "cross_border_region": false,
+   "ambiguous_places": [
+    "punjab"
+   ],
+   "subjects": [
+    "exposure",
+    "governance",
+    "monitoring"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "airshed-management-plans",
+    "community-led-monitoring",
+    "independent-evaluation",
+    "low-cost-sensors-action"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (air quality); title names India",
+   "content_flags": [],
+   "feed_run_id": "run-20261221T220537Z"
+  },
+  {
    "signal_id": "sig-6914a26f6f68",
    "source_registry_id": "dawn",
    "also_listed_by": [],
@@ -4231,7 +4285,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-18T08:19:36Z",
-   "last_checked_at": "2026-12-21T08:57:41Z",
+   "last_checked_at": "2026-12-21T22:05:37Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -4323,7 +4377,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-10T16:53:45Z",
-   "last_checked_at": "2026-12-21T08:57:41Z",
+   "last_checked_at": "2026-12-21T22:05:37Z",
    "countries": [
     "india"
    ],
@@ -5075,7 +5129,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-21T08:57:41Z",
+   "last_checked_at": "2026-12-21T22:05:37Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -5127,7 +5181,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-14T17:28:54Z",
-   "last_checked_at": "2026-12-21T08:57:41Z",
+   "last_checked_at": "2026-12-21T22:05:37Z",
    "countries": [
     "indonesia"
    ],
@@ -5700,7 +5754,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-14T17:28:54Z",
-   "last_checked_at": "2026-12-21T08:57:41Z",
+   "last_checked_at": "2026-12-21T22:05:37Z",
    "countries": [],
    "country_basis": "",
    "cross_border_region": false,
@@ -6181,7 +6235,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-21T08:57:41Z",
+   "last_checked_at": "2026-12-21T22:05:37Z",
    "countries": [
     "india"
    ],
@@ -7066,7 +7120,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-18",
    "discovered_at": "2026-12-18T08:19:36Z",
-   "last_checked_at": "2026-12-21T08:57:41Z",
+   "last_checked_at": "2026-12-21T22:05:37Z",
    "countries": [
     "bangladesh"
    ],
@@ -7413,7 +7467,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-17T01:59:45Z",
    "discovered_at": "2026-12-17T08:29:06Z",
-   "last_checked_at": "2026-12-21T08:57:41Z",
+   "last_checked_at": "2026-12-21T22:05:37Z",
    "countries": [
     "india",
     "pakistan"
@@ -7605,7 +7659,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-15",
    "discovered_at": "2026-12-15T21:43:11Z",
-   "last_checked_at": "2026-12-21T08:57:41Z",
+   "last_checked_at": "2026-12-21T22:05:37Z",
    "countries": [
     "indonesia",
     "malaysia"
