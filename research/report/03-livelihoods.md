@@ -37,7 +37,7 @@ Under Delhi-NCR's Graded Response Action Plan (GRAP), construction is restricted
 Delhi announced ₹8,000 per registered worker after the November 2024 closure, and ₹10,000 after 16 days of Stage 3 in December 2025 [C040]. Payment depends on registration with the Delhi Building and Other Construction Workers Welfare Board, and that is where most workers fall out:
 
 - In December 2024, the board's dashboard was cited as showing 1.38 million workers ever registered but only 89,518 active members. 1.29 million memberships had lapsed [C041].
-- At four central-Delhi sites surveyed for a court affidavit, 5 of 75 workers were registered, and none had been paid [C042].
+- At four central-Delhi sites surveyed for a court affidavit, five of 75 workers were described as registered, and none of those five had received the ₹8,000 payment; the report does not say whether the other 70 received it [C042].
 - In November 2026, the board said about one lakh workers had been paid. Its website listed about 2.15 lakh registered, and a union told the Supreme Court that about 1,700 workers were still awaiting payment [C043].
 
 These figures come from different dates and definitions and do not reconcile. The pattern is consistent, though: **compensation reaches registered workers, and registration is where migrants and casual workers are lost** [C044]. Nationally, 44% of the construction-welfare cess collected up to November 2022 (₹38,209 crore of ₹87,478 crore) was unspent [C101]. Worker federations blame weak enrolment by welfare boards [C102].
