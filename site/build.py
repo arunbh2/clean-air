@@ -257,6 +257,11 @@ ex_dir = os.path.join(RES, "exports")
 for f in sorted(os.listdir(ex_dir)):
     if f.endswith(".pdf") or f.endswith(".md"):
         shutil.copy(os.path.join(ex_dir, f), os.path.join(dl, f)); exports.append(f)
+# errata for dated exports (research/exports/errata.yml): shown beside each link; the dated files stay unchanged
+_err_path = os.path.join(ex_dir, "errata.yml")
+_err = yaml.safe_load(open(_err_path, encoding="utf-8")) if os.path.exists(_err_path) else {}
+ERRATA = {e["file"]: dict(e, note=_err.get("note", "")) for e in (_err or {}).get("errata") or [] if e.get("file") in exports}
+env.globals.update(ERRATA=ERRATA)
 
 # home
 hfm, hbody = front(os.path.join(RES, "site-content", "home.md"))

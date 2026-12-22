@@ -34,6 +34,8 @@ STEPS = [
     ("Theme checks fail on injected faults", T("tools", "check_themes.py") + ["--self-test"]),
     ("Decision connections: records, receipt, scope, anchors, mirrors, packs", T("tools", "check_decisions.py")),
     ("Decision checks fail on injected faults (incl. a withdrawal built end to end)", T("tools", "check_decisions.py") + ["--self-test"]),
+    ("Dated exports unchanged; errata beside every link, mirror, corpus and catalogue", T("tools", "check_export_errata.py")),
+    ("Export errata checks fail on injected faults", T("tools", "check_export_errata.py") + ["--self-test"]),
     ("Latest signals: pipeline fixtures (RSS, APIs, dedup, dates, outages, safety, reviews)", T("tools", "signals", "test_signals.py")),
     ("Latest signals: store, registry and review decisions validate", T("tools", "signals", "validate.py")),
     ("Latest signals: feeds, parity, links, evidence separation, refresh honesty", T("tools", "check_signals.py")),

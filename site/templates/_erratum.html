@@ -1,0 +1,2 @@
+{# Erratum beside a link to a dated export (research/exports/errata.yml). The dated file is unchanged. #}
+{% macro erratum(f, rel) %}{% set e = ERRATA.get(f) %}{% if e %} <span class="label-note erratum">Erratum: {{ e.note }} Affected: {{ e.where }}. See {% for c in e.correction_ids %}<a href="{{ rel }}about/corrections.html#{{ c }}">correction {{ c }}</a>{% endfor %} and {% for c in e.claim_ids %}<a href="{{ rel }}evidence/claims.html#{{ c }}">the current claim {{ c }}</a>{% endfor %}.</span>{% endif %}{% endmacro %}

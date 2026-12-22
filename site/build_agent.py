@@ -357,7 +357,10 @@ catalogue = {"format_version": "1.0", "title": "Clean Air data catalogue", "rese
                              "or which starts with a tab, carriage return or other control character, so spreadsheets show it as text. "
                              "Numbers such as -3.5 are left unchanged. The canonical files in the repository are not modified.",
              "provenance": "Every row cites claim IDs (Cnnn) and/or source IDs (Snnn); see claims.csv and sources.csv.",
-             "api": "None. These are static files.", "datasets": datasets}
+             "api": "None. These are static files.", "datasets": datasets,
+             "export_errata": [{"file": e["file"], "url": f"{BASE_URL}downloads/{e['file']}", "sha256": e["sha256"], "status": "dated copy, unchanged; see erratum",
+                                "erratum": e["note"], "affected": e["where"], "correction_ids": e["correction_ids"], "current_claim_ids": e["claim_ids"],
+                                "corrections_url": f"{BASE_URL}about/corrections.html"} for e in ERRATA.values()]}
 open(os.path.join(DIST, "downloads", "data", "catalogue.json"), "w", encoding="utf-8").write(json.dumps(catalogue, ensure_ascii=False, indent=1))
 
 # ---------- sitemaps, robots, feed ----------
