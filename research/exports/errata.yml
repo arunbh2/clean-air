@@ -1,0 +1,27 @@
+# Errata for dated exports. The exports in this folder are dated copies and are never overwritten: each file's
+# sha256 is recorded here and checked (tools/check_export_errata.py), so a changed byte fails the build checks.
+# An erratum is shown beside every public link to the affected file (downloads page, decision brief page, their
+# Markdown mirrors and llms-full.txt) and listed in downloads/data/catalogue.json. It points to the correction and
+# the current claim; it never says the dated copy itself was corrected.
+errata:
+  - file: clean-air-decision-brief_cutoff-2026-11-22.md
+    sha256: befcf39fe279eacd53e2b9e2836ed1ed628d9ab102d7ec830a0de4ac17684d06
+    correction_ids: [CR014]
+    claim_ids: [C042]
+    where: "Claim table, row C042; summary table row on pollution-control restrictions"
+  - file: clean-air-decision-brief_cutoff-2026-11-22.pdf
+    sha256: f6a4c622bc509081ab6e35a219d16910605ae57a9061379f4532bbe6e98cf25b
+    correction_ids: [CR014]
+    claim_ids: [C042]
+    where: "Claim table, row C042"
+  - file: clean-air-research-report_cutoff-2026-11-22.md
+    sha256: 779a310f2f8ddb6c72ea9836843e389ad877e9bd0c5fe94db2ab27ab284580d8
+    correction_ids: [CR014]
+    claim_ids: [C042]
+    where: "Livelihoods chapter, the bullet on the four central-Delhi sites; claim table, row C042"
+  - file: clean-air-research-report_cutoff-2026-11-22.pdf
+    sha256: 2ca2f96a9a5940b828725a5aede89f9665bb5694382c382c58442f1c2be34cbc
+    correction_ids: [CR014]
+    claim_ids: [C042]
+    where: "Livelihoods chapter, the bullet on the four central-Delhi sites; claim table, row C042"
+note: "This dated copy describes the Delhi site survey as if none of the workers surveyed had received the payment. The source reports that none of the five workers described as registered had received it, and does not say whether the others did. The file is kept unchanged as published."

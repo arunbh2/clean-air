@@ -107,16 +107,28 @@ def plain(text):
 
 
 def dec_entry(d):
-    """Machine view of a decision connection: same records as the intervention page; editorial next steps kept apart from evidence."""
-    return {"decision_id": d["decision_id"], "question": d["question"], "scope_note": d["scope_note"], "intervention_id": d["intervention_id"],
-            "records": [{"claim_id": c["claim_id"], "text": c["claim"], "source_ids": split(c["source_ids"]), "locator": d["_pointers"].get(c["claim_id"]) or c["locator"],
-                         "provenance": PROVENANCE.get(c["evidence_type"], c["evidence_type"]), "limitation": c["notes"],
-                         "claim_url": f"{BASE_URL}evidence/claims.html#{c['claim_id']}"} for c in d["_claims"]["receipt_claim_ids"]],
-            "records_note": d["records_note"], "context_claim_ids": [c["claim_id"] for r in ("problem_claim_ids", "rule_claim_ids", "reported_payment_claim_ids") for c in d["_claims"][r]],
-            "evaluated_effect_claim_ids": [c["claim_id"] for c in d["_claims"]["evaluated_effect_claim_ids"]],
-            "open_question": d["open_question"], "gap_ids": d.get("gap_ids") or [], "evidence_map_ids": d.get("evidence_map_ids") or [],
-            "lever_id": d["lever_id"], "edge_ids": d.get("edge_ids") or [], "funding_note": d["funding_note"],
+    """Machine view of a decision connection: same records as the intervention page; every evidence use typed with its
+    vocabulary concept, relation, place, period, setting, locator and limitation; editorial next steps kept apart."""
+    def use(x):
+        c = x["c"]
+        return {"claim_id": c["claim_id"], "relation": x["relation"], "endpoint": x["concept"]["id"], "endpoint_label": x["concept"]["label"],
+                "place": x["place"].get("id"), "place_label": x["place"].get("label"), "context_from_elsewhere": x["elsewhere"],
+                "period": c["period"], "setting": x["b"].get("setting", ""), "qualifiers": list(x["b"].get("qualifiers") or []),
+                "locator": x["pointer"] or c["locator"], "limitation": x["limitation"], "fingerprint": x["fingerprint"],
+                "claim_url": f"{BASE_URL}evidence/claims.html#{c['claim_id']}"}
+    return {"decision_id": d["decision_id"], "kind": d["kind"], "question": d["question"], "scope_note": d["scope_note"],
+            "intervention_id": d["intervention_id"], "target_place": d["target_place"], "target_period": d["target_period"],
+            "records": [dict(use(x), text=x["c"]["claim"], source_ids=split(x["c"]["source_ids"]),
+                             provenance=PROVENANCE.get(x["c"]["evidence_type"], x["c"]["evidence_type"])) for x in d["_records"]],
+            "records_note": d["records_note"], "context_claim_ids": [x["claim_id"] for x in d["_context"] if x["relation"] == "cites_as_context"],
+            "evidence_uses": [use(x) for x in d["_bindings"]],
+            "evaluated_effect_claim_ids": [x["claim_id"] for x in d["_effects"]],
+            "stages": [{"endpoint": s["endpoint"], "label": s["label"], "state": s["state"], "claim_ids": s["claim_ids"]} for s in d["_stages"]],
+            "open_question": d["open_question"], "missing_note": d.get("missing_note", ""), "gap_ids": d.get("gap_ids") or [],
+            "evidence_map_ids": d.get("evidence_map_ids") or [], "lever_id": d["lever_id"], "edge_ids": d.get("edge_ids") or [],
+            "funding_note": d["funding_note"], "funding_judgement": (d["_int"] or {}).get("philanthropy_role", "") if d["_kind"].get("show_philanthropy_role") else "",
             "editorial_next_steps": {"status": "proposed, not a finding", "proposed_check": d["proposed_check"], "cohort_note": d["cohort_note"], "design_note": d["design_note"]},
+            "vocabulary_version": d["_vocab_version"],
             "html_url": f"{BASE_URL}what-works/{d['intervention_id']}.html#{d['anchor']}"}
 
 
@@ -357,7 +369,10 @@ catalogue = {"format_version": "1.0", "title": "Clean Air data catalogue", "rese
                              "or which starts with a tab, carriage return or other control character, so spreadsheets show it as text. "
                              "Numbers such as -3.5 are left unchanged. The canonical files in the repository are not modified.",
              "provenance": "Every row cites claim IDs (Cnnn) and/or source IDs (Snnn); see claims.csv and sources.csv.",
-             "api": "None. These are static files.", "datasets": datasets}
+             "api": "None. These are static files.", "datasets": datasets,
+             "export_errata": [{"file": e["file"], "url": f"{BASE_URL}downloads/{e['file']}", "sha256": e["sha256"], "status": "dated copy, unchanged; see erratum",
+                                "erratum": e["note"], "affected": e["where"], "correction_ids": e["correction_ids"], "current_claim_ids": e["claim_ids"],
+                                "corrections_url": f"{BASE_URL}about/corrections.html"} for e in ERRATA.values()]}
 open(os.path.join(DIST, "downloads", "data", "catalogue.json"), "w", encoding="utf-8").write(json.dumps(catalogue, ensure_ascii=False, indent=1))
 
 # ---------- sitemaps, robots, feed ----------

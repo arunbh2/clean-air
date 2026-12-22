@@ -2,37 +2,92 @@
 
 A decision connection answers one funder question on an existing intervention page by pointing at records that already exist. It adds no claim, rating, amount or relationship of its own.
 
-- **Canonical file:** `research/decisions/decisions.yml`. It holds stable IDs by role and new authored wording: the question, scope note, open question, funding note, proposed check, cohort note, design note and return-link prompt.
-- **Loader:** `research/analysis/decisions.py`. It resolves claim text, sources, provenance and locators from the registers at build time. Source IDs come from the claims and are listed once each.
+- **Canonical files:**
+  - `research/decisions/decisions.yml`: stable IDs, typed evidence bindings and new authored wording.
+  - `research/decisions/vocabulary.yml`: the concepts a binding can name (its "endpoint"), the qualifiers and an exact place crosswalk.
+  - `research/decisions/relations.yml`: the typed relations, the decision kinds and the reviewed gap bindings.
+- **Loader:** `research/analysis/decisions.py`. It resolves claim text, sources, provenance, places and locators from the registers at build time. Source IDs come from the claims and are listed once each. Nothing is inferred: only declared bindings render, and no relation is derived by chaining others.
 - **Rendering:**
-  - `site/templates/_decision.html`, inside **Evidence** on the bound intervention page and before the collapsed claims;
-  - a return link on the bound gap row (`evidence/gaps.html#Gn`) and on the lever page;
-  - a `decisions` entry in each evidence pack that includes the intervention, with editorial next steps kept under `editorial_next_steps`.
+  - `site/templates/_decision.html`, inside **Evidence** on the bound intervention page and before the collapsed claims. Headings, stage labels and the funding section come from the decision kind;
+  - a return link on a reviewed gap row (`evidence/gaps.html#Gn`) and on the lever page (navigation only; it asserts nothing);
+  - a `decisions` entry in each evidence pack that includes the intervention. Every evidence use is typed (`evidence_uses`), and editorial next steps stay under `editorial_next_steps`.
 - **Checks:** `tools/check_decisions.py` (in `tools/check_all.py`), with `--self-test` for injected faults.
 
-## Roles
+## Decision kinds
 
-| Role | What it may hold | What it may not hold |
+| Kind | Needs | Never carries |
 |---|---|---|
-| `problem_claim_ids` | read claims with a located passage that describe the problem in the decision's place | derived syntheses; claims with a partial or not-located review |
-| `rule_claim_ids` | the rule or scheme (who is eligible, what is payable) | anything shown as receipt |
-| `reported_payment_claim_ids` | totals reported by an authority | anything shown as receipt |
-| `receipt_claim_ids` | a dated direct observation of who in a defined group was or was not paid (community research, primary study or evaluation), with a fingerprint | official totals, approvals, budgets, inventories, models, derived claims |
-| `evaluated_effect_claim_ids` | evaluation studies of the response itself | a funding judgement; anything else (left empty when none exists) |
+| `income_protection` (D001) | a dated observation of receipt or non-receipt (`shows_observation`, endpoint `survey-reported-receipt` or `confirmed-receipt`); a cohort that includes people without active registration | an agency total, a rule or an approval shown as receipt; a secondary report shown as independent confirmation |
+| `fleet_exposure` (D002) | a dated measurement (`cites_as_context`, endpoint `in-vehicle-measurement`, `roadside-concentration` or `personal-exposure`); stage labels for observed, unknown and proposed steps; the missing note | payment records or payment words; an inventory, apportionment share, model or approval shown as exposure or delivery |
+
+An unknown kind holds the decision.
+
+## Bindings
+
+Each evidence use names:
+- the claim;
+- a relation: `shows_observation`, `cites_as_context` or `cites_evaluation`;
+- an endpoint from the vocabulary;
+- a place ID;
+- the claim's own period;
+- a setting;
+- the register's locator (the review's passage pointer, else the claim's locator);
+- a limitation (`register` uses the claim's notes);
+- qualifiers where the endpoint needs them;
+- a dependency fingerprint.
+
+Every `[Cnnn]` inside authored text needs a binding too.
+
+| Relation | Endpoint | Place | Period |
+|---|---|---|---|
+| `shows_observation` | an observation concept | inside the target place | overlaps the target period |
+| `cites_as_context` | any non-effect concept | another place is allowed, with a visible "Context from ..." label | the record's own period, shown with it |
+| `cites_evaluation` | `evaluated-effect` only, with `evaluates` equal to this intervention and a `comparator` | inside the target place | overlaps the target period |
+
+The claim's evidence type has to be one the endpoint allows. That is how a board total is stopped from becoming receipt, an inventory from becoming exposure, an approval from becoming delivery and a model from becoming an observation.
+
+Places come only from the exact crosswalk in `vocabulary.yml` (claim geography value to place ID). Substring matching is not used. A geography value with no crosswalk entry cannot be bound.
+
+Gaps link only through `gap_bindings` in `relations.yml`. A shared claim ID never creates a link. G13 is deliberately not bound to fleet renewal: it asks about programme results across countries, not about a route evaluation.
 
 ## Held, not deleted
 
-A decision that fails any rule is **held** and is not rendered on any page, mirror, pack or corpus. This happens when a cited claim is withdrawn, is no longer `read`, loses its passage, gains a partial review, changes text (fingerprint) or falls outside the decision's place.
+A decision that fails any rule is **held**. It is not rendered on any page, mirror, pack or corpus, and other decisions stay published.
 
-To release it again, re-read the changed record. Then update the fingerprint (`python3 -c "import sys; sys.path.insert(0,'research/analysis'); import decisions, csv; print(decisions.fingerprint(next(r for r in csv.DictReader(open('research/data/claims.csv')) if r['claim_id']=='C042')['claim']))"`) and rebuild.
+The fingerprint covers:
+- the claim's text, status, evidence type, geography, period, sources, locator and notes;
+- its passage state and review;
+- each source's date, URL and access state.
+
+So a decision is also held when a bound claim is withdrawn, stops being `read`, loses its passage, gains a partial review, or changes any of those fields.
+
+To release a held decision, a person re-reads the changed record and the decision's wording. Then print the current values:
+
+```
+python3 research/analysis/decisions.py --fingerprints
+```
+
+Copy the reviewed value into the binding and rebuild. Builds never renew fingerprints.
+
+## Errata for dated exports
+
+The dated report and brief in `research/exports/` are never overwritten. `research/exports/errata.yml` records:
+- each file's sha256;
+- the corrections that changed meaning after the file was made (CR014 for C042).
+
+An erratum sits beside every link to the file, in the Markdown mirrors, in `llms-full.txt` and in `downloads/data/catalogue.json`. `tools/check_export_errata.py` checks all of this.
 
 ## What the checks cannot do
 
 They are structural. A person still judges:
 - whether the authored question and notes are a fair reading of the records;
-- whether a receipt observation's population and period are described correctly;
-- whether a proposed check is ethical and feasible.
+- whether a record's population, place and period are described correctly;
+- whether a proposed check is ethical and feasible;
+- whether readers understand the stage labels.
+
+No reader testing has been done.
 
 ## Rollback
 
-To remove a section, set `status: held` on the decision, or delete its entry from `decisions.yml`, and rebuild. The claims, corrections, gaps, edges and ratings are untouched.
+- **One decision:** set `status: held` on it (or delete its entry) and rebuild. The other decision, the claims, corrections, gaps, edges and ratings are untouched. Checks stay green with a decision held.
+- **The typed schema (vocabulary, relations, kinds):** revert the commit that introduced it. That restores the role-list loader with D001 only. CR014, CR015 and later corrections are separate commits and stay.

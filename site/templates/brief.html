@@ -1,5 +1,7 @@
 {% extends "base.html" %}
+{% from "_erratum.html" import erratum %}
 {% block content %}
 <div class="btn-row">{% for f in exports if 'decision-brief' in f and f.endswith('.pdf') %}<a class="btn" href="../downloads/{{ f }}" download>Download PDF</a>{% endfor %}<button class="btn secondary" type="button" data-print>Print or save as PDF</button></div>
+{% for f in exports if 'decision-brief' in f and f.endswith('.pdf') and ERRATA.get(f) %}<p class="measure">{{ erratum(f, "../") }}</p>{% endfor %}
 <div class="prose">{{ body_html|safe }}</div>
 {% endblock %}

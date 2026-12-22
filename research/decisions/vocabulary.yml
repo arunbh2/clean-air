@@ -1,0 +1,258 @@
+# Decision vocabulary: the smallest set of concepts needed to say what a record measures in a decision connection.
+# Used by research/analysis/decisions.py to type each evidence binding in decisions.yml (the "endpoint").
+# Concepts that match an existing glossary entry reuse it (glossary_slug); the glossary stays the reader-facing
+# definition. Claim prose, figures and verdicts are never stored here.
+#
+# Fields: id (stable), label (preferred English), aliases, definition, includes, excludes, near_miss (the
+# closest thing it is NOT), basis (why the term is needed; which records ground it), status (active | candidate),
+# version, observation (true if a record of this kind can be a direct observation), allowed_evidence_types
+# (claims.csv evidence_type values a binding may carry), requires (qualifiers a binding must declare).
+version: "1.0"
+reviewed: "2026-12-22"
+concepts:
+  # ---- income protection (payment ladder) ----
+  - id: scheme-rule
+    label: Scheme rule or legal duty
+    aliases: [eligibility rule, court direction, payment rule]
+    definition: What a scheme, order or law says is owed, to whom and on what conditions.
+    includes: [court orders, eligibility conditions, announced entitlements]
+    excludes: [money paid, who received it]
+    near_miss: agency-reported-payment
+    basis: "D001: C038, C039 (court directions) and C040 (eligibility limited to registered workers)."
+    status: active
+    version: "1.0"
+    observation: false
+    allowed_evidence_types: [journalism, official-document, legal-instrument]
+  - id: agency-reported-registration
+    label: Agency-reported registration count
+    aliases: [membership figures, dashboard registration counts]
+    definition: Counts of registered or active members published or stated by the administering agency.
+    includes: [dashboard figures, board statements on registration]
+    excludes: [whether any registered person was paid]
+    near_miss: scheme-rule
+    basis: "D001: C041 (Welfare Board dashboard figures, second hand)."
+    status: active
+    version: "1.0"
+    observation: false
+    allowed_evidence_types: [journalism, official-document, official-dataset, organisational-report]
+  - id: agency-reported-payment
+    label: Agency-reported payment total
+    aliases: [reported disbursement, official payment total]
+    definition: A total that the paying agency says it paid, for a group and period it defines.
+    includes: [board statements of workers paid and amounts]
+    excludes: [whether a particular person or surveyed group received money]
+    near_miss: survey-reported-receipt
+    basis: "D001: C043 (the board's statement on workers paid)."
+    status: active
+    version: "1.0"
+    observation: false
+    allowed_evidence_types: [journalism, official-document, official-dataset, organisational-report]
+  - id: survey-reported-receipt
+    label: Survey-reported receipt or non-receipt
+    aliases: [reported receipt, reported non-receipt]
+    definition: What people in a defined, dated group told a survey about whether they received a payment.
+    includes: [receipt and non-receipt as reported by the people asked, including when reported second hand]
+    excludes: [transaction records, agency totals, outcomes for people the survey did not cover]
+    near_miss: confirmed-receipt
+    basis: "D001: C042 (non-receipt reported for the five workers described as registered; outcome for the other seventy unknown)."
+    status: active
+    version: "1.0"
+    observation: true
+    allowed_evidence_types: [community-research, primary-study, evaluation]
+    requires: [place, period, setting, locator, fingerprint]
+  - id: confirmed-receipt
+    label: Independently confirmed receipt
+    aliases: [verified payment receipt]
+    definition: Receipt checked against transaction or payment records by someone other than the paying agency.
+    includes: [audits or studies that match people to payment records]
+    excludes: [survey answers alone, agency statements, secondary reports]
+    near_miss: survey-reported-receipt
+    basis: "Needed to keep C042 from being read as confirmation; no record of this kind is in the register."
+    status: active
+    version: "1.0"
+    observation: true
+    allowed_evidence_types: [evaluation, primary-study]
+    requires: [place, period, setting, locator, fingerprint, independent_confirmation]
+    forbids: [secondary_report]
+  # ---- fleet and exposure ladder ----
+  - id: fleet-approval
+    label: Fleet programme approved
+    aliases: [approved bus programme, board approval]
+    glossary_slug: board-approval
+    definition: A financing or government decision to buy or deploy vehicles, with stated targets.
+    includes: [loan approvals, announced procurement]
+    excludes: [buses running, diesel buses withdrawn, any change in air]
+    near_miss: vehicle-in-service
+    basis: "C120 and C122 (approvals with targets; both carry partial reviews, so neither is bound)."
+    status: active
+    version: "1.0"
+    observation: false
+    allowed_evidence_types: [official-document, journalism, programme-description]
+  - id: vehicle-in-service
+    label: New vehicles put into service
+    aliases: [buses deployed]
+    definition: Vehicles actually running scheduled service, with dates and routes.
+    includes: [operator or authority service records]
+    excludes: [orders, approvals, diesel service withdrawn]
+    near_miss: diesel-service-displaced
+    basis: "Fleet question: a bus order is not a bus on the road. No record of this kind is bound."
+    status: active
+    version: "1.0"
+    observation: true
+    allowed_evidence_types: [official-dataset, official-document, primary-study]
+    requires: [place, period, setting, locator, fingerprint]
+  - id: diesel-service-displaced
+    label: Diesel service displaced
+    aliases: [diesel kilometres retired, diesel trips ended]
+    definition: Diesel bus service that stopped on a route because new vehicles replaced it, rather than moving elsewhere.
+    includes: [service kilometres before and after, retirements, redeployments]
+    excludes: [new buses added alongside old ones]
+    near_miss: vehicle-in-service
+    basis: "Fleet question: the exposure change depends on diesel trips ending. No record of this kind is bound."
+    status: active
+    version: "1.0"
+    observation: true
+    allowed_evidence_types: [official-dataset, primary-study]
+    requires: [place, period, setting, locator, fingerprint]
+  - id: emissions-inventory
+    label: Emissions inventory share
+    glossary_slug: emission-inventory
+    definition: An estimate of how much each source releases, built from activity data, not from air measurements.
+    includes: [sector shares of emissions]
+    excludes: [concentrations, exposure]
+    near_miss: ambient-source-contribution
+    basis: "C028 (three Delhi inventories; kept as page context, not bound to D002)."
+    status: active
+    version: "1.0"
+    observation: false
+    allowed_evidence_types: [organisational-report, primary-study, modelled-estimate, official-document]
+  - id: ambient-source-contribution
+    label: Ambient source contribution
+    aliases: [source apportionment share]
+    glossary_slug: source-apportionment
+    definition: The share of measured outdoor pollution at given sites attributed to a source.
+    includes: [receptor-model shares at monitoring sites]
+    excludes: [emissions released, what a person breathed]
+    near_miss: emissions-inventory
+    basis: "C133 (Jakarta urban background sites; another city and method, not bound to D002)."
+    status: active
+    version: "1.0"
+    observation: true
+    allowed_evidence_types: [primary-study, organisational-report]
+    requires: [place, period, setting, locator, fingerprint]
+  - id: roadside-concentration
+    label: Roadside concentration
+    definition: Pollution measured at a fixed point beside a road.
+    includes: [kerbside monitors, corridor campaigns]
+    excludes: [what a person breathed over a shift]
+    near_miss: personal-exposure
+    basis: "Fleet question: a street monitor alone cannot tell what a worker breathed. No record of this kind is bound."
+    status: active
+    version: "1.0"
+    observation: true
+    allowed_evidence_types: [primary-study, official-dataset]
+    requires: [place, period, setting, locator, fingerprint]
+  - id: in-vehicle-measurement
+    label: In-vehicle measurement
+    definition: Pollution measured inside a vehicle during trips.
+    includes: [instruments carried in buses, auto-rickshaws or cars]
+    excludes: [roadside workers outside the vehicle, change after a fleet replacement]
+    near_miss: personal-exposure
+    basis: "D002: C031 (Delhi auto-rickshaws)."
+    status: active
+    version: "1.0"
+    observation: true
+    allowed_evidence_types: [primary-study]
+    requires: [place, period, setting, locator, fingerprint]
+  - id: personal-exposure
+    label: Personal exposure
+    aliases: [breathing-zone exposure, shift exposure]
+    glossary_slug: exposure
+    definition: How much polluted air a person actually breathes, measured on or near the person over time.
+    includes: [wearable monitors over a shift]
+    excludes: [fixed monitors, model estimates]
+    near_miss: roadside-concentration
+    basis: "C099 (delivery riders; partial review, so not bound). Needed to name what D002 does not have."
+    status: active
+    version: "1.0"
+    observation: true
+    allowed_evidence_types: [primary-study]
+    requires: [place, period, setting, locator, fingerprint]
+  # ---- shared ----
+  - id: evaluated-effect
+    label: Evaluated effect
+    aliases: [evaluated change, measured effect of the intervention]
+    glossary_slug: independent-evaluation
+    definition: A study that compares outcomes with and without a specific intervention, against a stated comparator.
+    includes: [trials, before-after studies with comparison sites]
+    excludes: [approvals, outputs, funding judgements, associations without a comparator]
+    near_miss: problem-context
+    basis: "Both decisions: none is bound; the absence is shown, not filled."
+    status: active
+    version: "1.0"
+    observation: true
+    allowed_evidence_types: [evaluation]
+    requires: [place, period, setting, locator, fingerprint, evaluates, comparator]
+  - id: problem-context
+    label: Context on the problem
+    definition: A record that describes the problem or setting without measuring the decision's outcome.
+    includes: [court and policy background, burden and source context]
+    excludes: [anything offered as the outcome or the effect]
+    near_miss: evaluated-effect
+    basis: "Both decisions: background shown beside the records."
+    status: active
+    version: "1.0"
+    observation: false
+    allowed_evidence_types: [journalism, official-document, organisational-report, primary-study, legal-instrument, modelled-estimate]
+qualifiers:
+  - id: secondary_report
+    label: Secondary report
+    definition: The record reports another document that Clean Air has not seen.
+  - id: independent_confirmation
+    label: Independent confirmation
+    definition: Receipt matched to transaction records by someone other than the paying agency.
+  - id: comparator
+    label: Comparator
+    definition: The routes, sites or people an evaluated effect is compared against.
+  - id: evaluates
+    label: Intervention evaluated
+    definition: The intervention ID the study evaluates.
+# Places: an exact crosswalk from claims.csv geography values to place IDs (never substring matching).
+# "within" lists the larger places that contain a place. A geography value not listed here cannot be bound.
+places:
+  - id: south-asia
+    label: South Asia
+    within: []
+    geography_values: [South Asia]
+  - id: india
+    label: India
+    within: [south-asia]
+    geography_values: [India]
+  - id: delhi-ncr
+    label: Delhi-NCR
+    within: [india, south-asia]
+    geography_values: [Delhi-NCR]
+  - id: delhi
+    label: Delhi
+    within: [delhi-ncr, india, south-asia]
+    geography_values: [Delhi]
+  - id: ghaziabad
+    label: Ghaziabad (NCR)
+    within: [delhi-ncr, india, south-asia]
+    geography_values: [Ghaziabad (NCR)]
+  - id: southeast-asia
+    label: Southeast Asia
+    within: []
+    geography_values: []
+  - id: indonesia
+    label: Indonesia
+    within: [southeast-asia]
+    geography_values: [Indonesia]
+  - id: jakarta
+    label: Jakarta
+    within: [indonesia, southeast-asia]
+    geography_values: [Jakarta]
+  - id: indonesia-malaysia-singapore
+    label: Indonesia, Malaysia and Singapore
+    within: [southeast-asia]
+    geography_values: ["Indonesia; Malaysia; Singapore"]
