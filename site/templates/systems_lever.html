@@ -25,7 +25,8 @@
 <section aria-labelledby="s6" class="section-rule"><h2 id="s6">6. What to measure</h2><p>{{ l.measure }}</p>
 <p class="sans small">Costs recorded in the intervention assessment. Capital: {{ l._capital }}. Recurring: {{ l._recurring }}.</p></section>
 <section aria-labelledby="s7" class="section-rule"><h2 id="s7">7. What could go wrong</h2><p>{{ l.risks }}</p></section>
-<section aria-labelledby="s8" class="section-rule"><h2 id="s8">8. What remains unproven</h2><p>{{ l.unproven }}</p></section>
+<section aria-labelledby="s8" class="section-rule"><h2 id="s8">8. What remains unproven</h2><p>{{ l.unproven }}</p>{% set d = DEC_BY_LEVER.get(l.lever_id) %}{% if d %}
+<p class="sans"><a href="../../what-works/{{ d.intervention_id }}.html#{{ d.anchor }}">{{ d.inverse_prompt }}</a> <span class="label-note">What the records show, what remains open and a proposed check (decision {{ d.decision_id }}). The map's connections and ratings are unchanged.</span></p>{% endif %}</section>
 {{ sig_list(SIG_BY_INT.get(l.lever_id, []), rel, "Related recent sources", "Matched by topic words. They add no connection to the map and do not rate this lever.", "signals/index.html") }}
 <p class="sans"><a href="../index.html?lever={{ l.lever_id }}#map">Switch this lever on in the map</a> · <a href="index.html">All levers</a></p>
 {% endblock %}

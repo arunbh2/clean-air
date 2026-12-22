@@ -295,6 +295,17 @@ for s in settings:
     render(f"places/{s['setting_id']}.html", "setting.html", s["name"], s["why_chosen"][:160], "places",
            [("Clean Air", "index.html"), ("Places", "places/index.html")], s=s, rgroups=rg)
 
+# decision connections (research/decisions/decisions.yml): explicit editorial selections resolved from the registers.
+# A decision renders only on the pages it names; a held decision (any rule failure) renders nowhere.
+sys.path.insert(0, os.path.join(RES, "analysis"))
+import decisions as _decisions
+DECISIONS, DECISION_ERRORS = _decisions.load(RES, CUTOFF_ISO)
+DEC_PUB = [d for d in DECISIONS if d["_published"]]
+DEC_BY_INT = {d["intervention_id"]: d for d in DEC_PUB}
+DEC_BY_GAP = {g: d for d in DEC_PUB for g in d.get("gap_ids") or []}
+DEC_BY_LEVER = {d["lever_id"]: d for d in DEC_PUB}
+env.globals.update(DEC_BY_INT=DEC_BY_INT, DEC_BY_GAP=DEC_BY_GAP, DEC_BY_LEVER=DEC_BY_LEVER, SOURCES_BY=sources, PROVENANCE=PROVENANCE)
+
 # intervention pages
 for i in ints:
     rg = [g for g in groups if i["int_id"] in g["related_interventions"].split(";")]

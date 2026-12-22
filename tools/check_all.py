@@ -32,6 +32,8 @@ STEPS = [
     ("Report checks fail on injected faults (WHO target, funding, orphan claim, unit)", T("tools", "check_boc.py") + ["--self-test"]),
     ("Country x theme sections: cutoff, claims, ratings, pages, independent voice", T("tools", "check_themes.py")),
     ("Theme checks fail on injected faults", T("tools", "check_themes.py") + ["--self-test"]),
+    ("Decision connections: records, receipt, scope, anchors, mirrors, packs", T("tools", "check_decisions.py")),
+    ("Decision checks fail on injected faults (incl. a withdrawal built end to end)", T("tools", "check_decisions.py") + ["--self-test"]),
     ("Latest signals: pipeline fixtures (RSS, APIs, dedup, dates, outages, safety, reviews)", T("tools", "signals", "test_signals.py")),
     ("Latest signals: store, registry and review decisions validate", T("tools", "signals", "validate.py")),
     ("Latest signals: feeds, parity, links, evidence separation, refresh honesty", T("tools", "check_signals.py")),

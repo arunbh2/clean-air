@@ -106,6 +106,20 @@ def plain(text):
     return re.sub(r"\n{2,}", "\n\n", t).strip()
 
 
+def dec_entry(d):
+    """Machine view of a decision connection: same records as the intervention page; editorial next steps kept apart from evidence."""
+    return {"decision_id": d["decision_id"], "question": d["question"], "scope_note": d["scope_note"], "intervention_id": d["intervention_id"],
+            "records": [{"claim_id": c["claim_id"], "text": c["claim"], "source_ids": split(c["source_ids"]), "locator": d["_pointers"].get(c["claim_id"]) or c["locator"],
+                         "provenance": PROVENANCE.get(c["evidence_type"], c["evidence_type"]), "limitation": c["notes"],
+                         "claim_url": f"{BASE_URL}evidence/claims.html#{c['claim_id']}"} for c in d["_claims"]["receipt_claim_ids"]],
+            "records_note": d["records_note"], "context_claim_ids": [c["claim_id"] for r in ("problem_claim_ids", "rule_claim_ids", "reported_payment_claim_ids") for c in d["_claims"][r]],
+            "evaluated_effect_claim_ids": [c["claim_id"] for c in d["_claims"]["evaluated_effect_claim_ids"]],
+            "open_question": d["open_question"], "gap_ids": d.get("gap_ids") or [], "evidence_map_ids": d.get("evidence_map_ids") or [],
+            "lever_id": d["lever_id"], "edge_ids": d.get("edge_ids") or [], "funding_note": d["funding_note"],
+            "editorial_next_steps": {"status": "proposed, not a finding", "proposed_check": d["proposed_check"], "cohort_note": d["cohort_note"], "design_note": d["design_note"]},
+            "html_url": f"{BASE_URL}what-works/{d['intervention_id']}.html#{d['anchor']}"}
+
+
 def make_pack(kind, pid, title, question, answer_md, claim_ids=(), int_ids=(), org_ids=(), prog_ids=(), flows=(), gap_ids=(), uncertainties=(), note=""):
     claim_ids = [c for c in dict.fromkeys(claim_ids) if c in claims]
     answer_md = expand_tokens(answer_md)
@@ -124,6 +138,7 @@ def make_pack(kind, pid, title, question, answer_md, claim_ids=(), int_ids=(), o
           "funding_records": [prog_entry(p) for p in dict.fromkeys(prog_ids) if p in P_BY],
           "funding_links": [flow_entry(f) for f in flows],
           "next_questions": [gap_entry(g) for g in dict.fromkeys(gap_ids) if g in GAP_BY],
+          "decisions": [dec_entry(DEC_BY_INT[i]) for i in dict.fromkeys(int_ids) if i in DEC_BY_INT],
           "research_cutoff": CUTOFF_ISO, "generated": BUILT,
           "html_url": f"{BASE_URL}packs/{kind}/{pid}.html", "markdown_url": f"{BASE_URL}packs/{kind}/{pid}.md",
           "json_url": f"{BASE_URL}packs/{kind}/{pid}.json",

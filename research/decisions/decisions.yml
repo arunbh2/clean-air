@@ -1,0 +1,38 @@
+# Decision connections: a small editorial selection that links existing records to one funding question.
+# This file holds stable IDs and new authored wording only. Claim text, figures, sources, ratings and funding
+# records stay in their own registers and are resolved at build time by research/analysis/decisions.py.
+# Rules (enforced by tools/check_decisions.py):
+#   - every ID exists; the lever targets each listed edge; the decision binds explicitly to its intervention and gaps
+#     (a shared claim ID never attaches a decision to another page)
+#   - receipt claims are direct observations (not derived, modelled, official totals or a partial review), dated,
+#     read, not withdrawn, sourced on or before the research cutoff, and match the fingerprint recorded here
+#   - evaluated_effect_claim_ids stays empty unless an evaluation exists; a funding judgement is never an effect
+#   - authored text carries no figures (numbers come only from claims), no em dashes, no imperatives and no
+#     "current" legal statements; the proposed check is labelled as proposed
+# A decision that fails a rule is held: its section is not rendered anywhere until the record is fixed.
+decisions:
+  - decision_id: D001
+    status: published            # published | held (held: never rendered)
+    reviewed: "2026-12-22"
+    intervention_id: registration-compensation
+    lever_id: registration-compensation
+    edge_ids: [E28, E29]
+    gap_ids: [G2]
+    evidence_map_ids: [em-compensation]
+    anchor: registration-to-payment
+    problem_claim_ids: [C039, C041]
+    rule_claim_ids: [C040]
+    reported_payment_claim_ids: [C043]
+    receipt_claim_ids: [C042]
+    evaluated_effect_claim_ids: []
+    fingerprints:                 # sha256 (first 12 hex) of each receipt claim's text when this selection was reviewed
+      C042: 9014c7cc6693
+    question: "Does help with registration lead to payment?"
+    records_note: "The payment rule and the board's reported totals describe the scheme, not who in this group was paid [C040] [C043]."
+    scope_note: "Delhi construction closures under GRAP. One small survey, reported second hand; not a citywide rate and not current legal advice."
+    open_question: "The available records do not establish whether registration support increased the share of migrant workers who received compensation."
+    funding_note: "The funding judgement on this page concerns paying for outreach, monitoring and legal support. It is not evidence that registration help increases payment, and the payments themselves come from statutory welfare funds [C038]."
+    proposed_check: "For the same closure period, how many eligible workers applied, how many received a payment and how long did it take?"
+    cohort_note: "Define the group of affected migrant workers before help is offered, including people without active registration, and record eligibility separately. Counting only the workers who registered after help would hide the people it did not reach, so unresolved cases are counted separately."
+    design_note: "Proposed design, not a finding: offer registration help at some sites first and at similar sites later during the same closure, and follow everyone up over the same period. A phased start does not delay anyone's existing access to payment. The question can be answered from aggregate counts, without collecting names, phone numbers or benefit identifiers."
+    inverse_prompt: "What could registration support change?"
