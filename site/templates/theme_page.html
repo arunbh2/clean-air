@@ -7,6 +7,7 @@
 {% if fm.limit %}<p class="layer-meta"><strong>Evidence limit:</strong> {{ fm.limit }}</p>{% endif %}
 <p class="layer-meta sans small"><a href="{{ base }}method.html">How this section was researched</a>.</p></section>
 <nav class="sans small" aria-label="{{ ed._theme.short }} section"><ul class="inline-list">{% for s, l in ed._nav %}<li>{% if s == kind %}<strong aria-current="page">{{ l }}</strong>{% else %}<a href="{{ base }}{{ s }}.html">{{ l }}</a>{% endif %}</li>{% endfor %}</ul></nav>
+{% if ed._mt and ed.market_test_links and kind == 'index' %}<p class="notice mt-entry"><a href="{{ base }}markets.html#{{ ed._mt.anchor }}"><strong>{{ ed._mt.index_link }}</strong></a></p>{% endif %}
 <div class="prose">{{ body_html|safe }}</div>
 {% set dl = rel ~ "downloads/data/themes-" ~ ed.country ~ "-" ~ ed.theme ~ "-" %}
 {% if kind == 'value-chain' %}
@@ -21,6 +22,7 @@
 <p class="meta">Evidence that this operates in {{ TH_REG.countries[ed.country] }}: {{ badge(b.evidence_rating)|safe }} {{ b.evidence_reason }} {{ b.claim_ids|claims(rel)|safe }}</p>
 <p><strong>What would change it:</strong> {{ b.what_would_change_it }}{% if b.intervention_ids %} See {% for i in b.intervention_ids.split(';') %}<a href="{{ rel }}what-works/{{ i }}.html">{{ I_BY[i].intervention|lower }}</a>{% if not loop.last %}; {% endif %}{% endfor %}.{% endif %}</p></section>{% endfor %}
 <p class="sans small"><a href="{{ dl }}barriers.csv">Download these barriers (CSV)</a></p>
+{% if ed._mt %}{% include "_market_test.html" %}{% endif %}
 {% elif kind == 'cases' %}
 <div class="table-wrap"><table class="data"><caption>{{ ed.cases_caption or "Cases, what happened and what may not transfer." }}</caption>
 <thead><tr><th scope="col">Place and period</th><th scope="col">What</th><th scope="col">What happened</th><th scope="col">Lesson</th><th scope="col">What may not transfer</th><th scope="col">Evidence</th></tr></thead><tbody>
@@ -44,4 +46,5 @@
 {% if ed._gaps %}<section class="section-rule" aria-labelledby="gaps-h"><h2 id="gaps-h">Open questions</h2>
 <ul>{% for g in ed._gaps %}<li><strong>{{ g.gap_id }}:</strong> {{ g.question }} <span class="muted small">Next study: {{ g.proportionate_next_study }}</span></li>{% endfor %}</ul></section>{% endif %}
 {% endif %}
+{% if ed._mt and ed.market_test_links and kind in ed._mt.return_links %}<p class="sans mt-return"><a href="{{ base }}markets.html#{{ ed._mt.anchor }}">{{ ed._mt.return_links[kind] }}</a></p>{% endif %}
 {% endblock %}

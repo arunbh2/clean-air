@@ -227,7 +227,8 @@
     "js_files": {
       "js/site.js": 15000,
       "js/systems-map.js": 25000,
-      "_about": "site.js loads on every page; systems-map.js loads only on systems-map pages."
+      "js/market-test.js": 8000,
+      "_about": "site.js loads on every page; systems-map.js loads only on systems-map pages. market-test.js loads only on the India organic waste markets page (OW-01 market test)."
     }
   },
   "inline_components": {
@@ -244,6 +245,8 @@
       ".btn-more",
       ".filters select",
       ".ex-search input",
+      ".mt-fields input",
+      ".mt-fields input[aria-invalid=\"true\"]",
       ".mc-row select",
       ".map-zoom button"
     ],

@@ -4,6 +4,9 @@
 # research/site-content/themes/<country>/<theme>/*.md. Every fact cites a claim; ratings use the four labels and come from the CSVs;
 # interventions keep their ratings from interventions.csv. Pages: /places/<country>/<theme>/ plus a country index and a
 # country-by-theme overview at /places/sources-by-country.html.
+sys.path.insert(0, os.path.join(RES, "analysis"))
+import market_test as MT
+env.globals.update(fmt_r=MT.rupees, fmt_q=MT.qty)
 def th_load(ed, n): return list(csv.DictReader(open(os.path.join(ed["_dir"], n), encoding="utf-8")))
 TH_PAGES_C = home_c + [("Places", "places/index.html")]
 for ed in THEMES:
@@ -11,6 +14,11 @@ for ed in THEMES:
     ed["_barriers"], ed["_measures"], ed["_cases"] = th_load(ed, "barriers.csv"), th_load(ed, "measurement.csv"), th_load(ed, "cases.csv")
     ed["_ints"] = [I_BY[i] for i in dict.fromkeys(x for b in ed["_barriers"] for x in b["intervention_ids"].split(";") if x in I_BY)]
     ed["_gaps"] = [GAP_BY[g] for g in ed.get("gaps", []) if g in GAP_BY]
+    ed["_mt"] = None
+    if ed.get("market_test"):   # optional market test record (OW-01); see research/analysis/market_test.py and site/templates/_market_test.html
+        ed["_mt"] = MT.load(ed["_dir"], ed["market_test"])
+        open(os.path.join(DIST, "downloads", "data", f"themes-{ed['country']}-{ed['theme']}-market-test.json"), "w", encoding="utf-8").write(
+            json.dumps({k: v for k, v in ed["_mt"].items() if not k.startswith("_") and k != "return_links"} | {"note": "Static record. Calculator values are invented and describe no named place; no reader input is stored or exported."}, ensure_ascii=False, indent=1))
     base = f"places/{ed['country']}/{ed['theme']}/"
     ed["_base"] = base
     for f in ["value-chain.csv", "barriers.csv", "measurement.csv", "cases.csv"]:
