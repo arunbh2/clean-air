@@ -6,6 +6,7 @@ A decision connection answers one funder question on an existing intervention pa
   - `research/decisions/decisions.yml`: stable IDs, typed evidence bindings and new authored wording.
   - `research/decisions/vocabulary.yml`: the concepts a binding can name (its "endpoint"), the qualifiers and an exact place crosswalk.
   - `research/decisions/relations.yml`: the typed relations, the decision kinds and the reviewed gap bindings.
+  - `research/taxonomy/taxonomy.yml`: how these record types and the glossary terms are grouped and matched for readers (`docs/taxonomy.md`).
 - **Loader:** `research/analysis/decisions.py`. It resolves claim text, sources, provenance, places and locators from the registers at build time. Source IDs come from the claims and are listed once each. Nothing is inferred: only declared bindings render, and no relation is derived by chaining others.
 - **Rendering:**
   - `site/templates/_decision.html`, inside **Evidence** on the bound intervention page and before the collapsed claims. Headings, stage labels and the funding section come from the decision kind;
@@ -68,6 +69,18 @@ python3 research/analysis/decisions.py --fingerprints
 ```
 
 Copy the reviewed value into the binding and rebuild. Builds never renew fingerprints.
+
+## Meaning locks
+
+Each decision records `semantics`: a short hash of the meaning of every concept, relation, qualifier and decision kind it uses. Only rule-bearing fields count:
+- concept: definition, includes, excludes, observation flag, allowed evidence types, required and forbidden qualifiers, status;
+- relation: direction, allowed kinds, place and period rules, required fields, endpoint limits;
+- qualifier: definition;
+- kind: record endpoints, record relation, allowed endpoints, banned words, required cohort.
+
+Labels, aliases, glossary links, key order, spacing, case and a final full stop do not count.
+
+A changed meaning holds only the decisions that use the changed item. For example, a new evidence type for personal exposure holds D002 and leaves D001. After review, print the current values with `python3 research/analysis/decisions.py --semantics` and copy them in. Builds never renew locks.
 
 ## Errata for dated exports
 

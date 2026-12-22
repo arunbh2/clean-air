@@ -30,6 +30,16 @@ decisions:
     anchor: registration-to-payment
     target_place: delhi
     target_period: "2024-2026"
+    # meaning locks reviewed 22 December 2026 (python3 research/analysis/decisions.py --semantics); never renewed on build
+    semantics:
+      concept:agency-reported-payment: 07788b62f31c
+      concept:agency-reported-registration: 1f21614e374e
+      concept:scheme-rule: 24018f73a397
+      concept:survey-reported-receipt: 4e6d6cc07d23
+      kind:income_protection: 63ad0451c0f0
+      qualifier:secondary_report: c1b10d342b3f
+      relation:cites_as_context: 72f90374647f
+      relation:shows_observation: 794617d852f0
     evidence:
       - {claim: C039, relation: cites_as_context, endpoint: scheme-rule, place: delhi-ncr, period: "2025", setting: "Supreme Court direction on construction closures under GRAP", locator: Body, limitation: register, fingerprint: 8af23f40e940}
       - {claim: C041, relation: cites_as_context, endpoint: agency-reported-registration, place: delhi, period: "2024-12", setting: "Welfare Board dashboard figures cited in an affidavit", locator: Body, limitation: register, qualifiers: [secondary_report], fingerprint: 8d64519ce0db}
@@ -59,6 +69,14 @@ decisions:
     anchor: fleet-to-exposure
     target_place: south-asia
     target_period: "2025-2026"
+    # meaning locks reviewed 22 December 2026 (python3 research/analysis/decisions.py --semantics); never renewed on build
+    semantics:
+      concept:diesel-service-displaced: 26a037c98351
+      concept:evaluated-effect: 103804f7d0b6
+      concept:in-vehicle-measurement: c4a75c5ba642
+      concept:personal-exposure: 4487a018c1e6
+      kind:fleet_exposure: e99f9d37a3ae
+      relation:cites_as_context: 72f90374647f
     evidence:
       - {claim: C031, relation: cites_as_context, endpoint: in-vehicle-measurement, place: delhi, period: "c.2010", setting: "Inside auto-rickshaws during trips in traffic, compared with simultaneous outdoor readings", locator: Abstract, limitation: "Measured inside vehicles, not beside the road or over a work shift; no fleet change was studied.", fingerprint: e5c082c920d7}
     stages:
