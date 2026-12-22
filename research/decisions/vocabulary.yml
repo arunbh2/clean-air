@@ -3,17 +3,18 @@
 # Concepts that match an existing glossary entry reuse it (glossary_slug); the glossary stays the reader-facing
 # definition. Claim prose, figures and verdicts are never stored here.
 #
-# Fields: id (stable), label (preferred English), aliases, definition, includes, excludes, near_miss (the
+# Fields: id (stable), label (preferred English), aliases (true synonyms only, for search; version 1.1 removed
+# narrower or different terms such as 'board approval', see docs/taxonomy.md), definition, includes, excludes, near_miss (the
 # closest thing it is NOT), basis (why the term is needed; which records ground it), status (active | candidate),
 # version, observation (true if a record of this kind can be a direct observation), allowed_evidence_types
 # (claims.csv evidence_type values a binding may carry), requires (qualifiers a binding must declare).
-version: "1.0"
+version: "1.1"
 reviewed: "2026-12-22"
 concepts:
   # ---- income protection (payment ladder) ----
   - id: scheme-rule
     label: Scheme rule or legal duty
-    aliases: [eligibility rule, court direction, payment rule]
+    aliases: []
     definition: What a scheme, order or law says is owed, to whom and on what conditions.
     includes: [court orders, eligibility conditions, announced entitlements]
     excludes: [money paid, who received it]
@@ -25,7 +26,7 @@ concepts:
     allowed_evidence_types: [journalism, official-document, legal-instrument]
   - id: agency-reported-registration
     label: Agency-reported registration count
-    aliases: [membership figures, dashboard registration counts]
+    aliases: [membership figures]
     definition: Counts of registered or active members published or stated by the administering agency.
     includes: [dashboard figures, board statements on registration]
     excludes: [whether any registered person was paid]
@@ -77,7 +78,7 @@ concepts:
   # ---- fleet and exposure ladder ----
   - id: fleet-approval
     label: Fleet programme approved
-    aliases: [approved bus programme, board approval]
+    aliases: []
     glossary_slug: board-approval
     definition: A financing or government decision to buy or deploy vehicles, with stated targets.
     includes: [loan approvals, announced procurement]
@@ -90,7 +91,7 @@ concepts:
     allowed_evidence_types: [official-document, journalism, programme-description]
   - id: vehicle-in-service
     label: New vehicles put into service
-    aliases: [buses deployed]
+    aliases: []
     definition: Vehicles actually running scheduled service, with dates and routes.
     includes: [operator or authority service records]
     excludes: [orders, approvals, diesel service withdrawn]
@@ -166,7 +167,7 @@ concepts:
     requires: [place, period, setting, locator, fingerprint]
   - id: personal-exposure
     label: Personal exposure
-    aliases: [breathing-zone exposure, shift exposure]
+    aliases: [breathing-zone exposure]
     glossary_slug: exposure
     definition: How much polluted air a person actually breathes, measured on or near the person over time.
     includes: [wearable monitors over a shift]
