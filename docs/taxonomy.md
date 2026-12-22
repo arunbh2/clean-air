@@ -50,6 +50,26 @@ These five came from the `glossary_slug` field in `vocabulary.yml`. They were re
 
 Two new navigation-only matches were added: roadside-concentration and in-vehicle-measurement are each related to exposure, as concentrations in places rather than a person's exposure.
 
+## Inventory and inventory share (CR018, CR019)
+
+Before 22 December 2026, the glossary term (emission inventory) and the record type (emissions inventory share) had the same definition, which also said inventories are not built from measurements. Source S285 (US EPA EIIP Volume IX, Chapter 1, 1999) describes inventories built from emission factors applied to activity data, and from stack monitors. It also says emission factors usually come from direct source tests.
+
+The definitions now differ:
+- **Emission inventory:** what sources release in an area and period.
+- **Emissions inventory share:** one source's percentage of that inventory's total for one pollutant. A caution says the share is not a share of the air at a place or of what a person breathed.
+
+The match stays `related`, and it was re-reviewed with a new hash. No published decision uses the record type, so no decision changed.
+
+When reading a share, check six things:
+- pollutant;
+- unit;
+- area boundary;
+- period;
+- which sources the inventory includes (C066: informal units can be missing);
+- the denominator (C149: a share of all pollutants by weight is not a share of PM2.5).
+
+**Synthetic illustration, not a finding:** if an inventory totals 100 tonnes of PM2.5 for a city in a year and attributes 20 tonnes to transport, transport's inventory share is 20%. That says nothing about how much of the PM2.5 measured at a roadside came from transport, or how much a person breathed.
+
 ## Meaning locks on decisions
 
 A change to a bound concept's meaning must not silently change a published decision. See `docs/decisions.md`, "Meaning locks".

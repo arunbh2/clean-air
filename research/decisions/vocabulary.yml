@@ -8,7 +8,8 @@
 # closest thing it is NOT), basis (why the term is needed; which records ground it), status (active | candidate),
 # version, observation (true if a record of this kind can be a direct observation), allowed_evidence_types
 # (claims.csv evidence_type values a binding may carry), requires (qualifiers a binding must declare).
-version: "1.1"
+# caution (optional): a reader-facing warning shown beside the definition; display only, not a rule.
+version: "1.2"
 reviewed: "2026-12-22"
 concepts:
   # ---- income protection (payment ladder) ----
@@ -118,13 +119,14 @@ concepts:
   - id: emissions-inventory
     label: Emissions inventory share
     glossary_slug: emission-inventory
-    definition: An estimate of how much each source releases, built from activity data, not from air measurements.
-    includes: [sector shares of emissions]
-    excludes: [concentrations, exposure]
+    definition: The percentage of the inventory's total emissions of a particular pollutant attributed to one source or group of sources in the same place and period.
+    caution: This share alone cannot tell us how much pollution from that source was in the air at a particular location or how much a person breathed.
+    includes: [one source's percentage of one inventory's total for one pollutant in one area and period]
+    excludes: [the inventory itself, shares of measured or modelled concentrations, exposure]
     near_miss: ambient-source-contribution
     basis: "C028 (three Delhi inventories; kept as page context, not bound to D002)."
     status: active
-    version: "1.0"
+    version: "1.1"
     observation: false
     allowed_evidence_types: [organisational-report, primary-study, modelled-estimate, official-document]
   - id: ambient-source-contribution

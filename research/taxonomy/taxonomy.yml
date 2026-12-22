@@ -110,12 +110,13 @@ terms:
     match:
       target: glossary:emission-inventory
       type: related
-      reviewed_hash: 6015bb4a792d   # both definitions reviewed 22 December 2026
+      reviewed_hash: 9d3a5e86e126   # re-reviewed 22 December 2026 after CR018 and CR019 separated the definitions
       basis: editorial
       rationale: >-
-        Same method under a singular and a plural spelling. The record type is a share of emissions taken from
-        an inventory, not the inventory itself, so the two are not treated as equivalent. Its definition repeats
-        the glossary wording; a narrower definition is proposed for owner review, not applied.
+        The glossary term is the inventory: an estimate of what sources release in an area and period. The record
+        type is one source's percentage of that inventory's total for one pollutant. A share is taken from an
+        inventory but is not a kind of inventory, so the match is related, not narrower; neither is a share of
+        the air people breathe.
   record:ambient-source-contribution:
     group: sources
     facets: [measurement-method]

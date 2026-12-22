@@ -225,6 +225,7 @@ def self_test():
     for label, mutate, want in [
         ("existing anchor lost", lambda d: _sub(d, PAGE, 'id="dose"', 'id="dose-x"'), "#dose lost"),
         ("caveat lost", lambda d: _sub(d, PAGE, "Rarely measured directly", "Measured"), "caveat lost for glossary:dose"),
+        ("inventory share caution lost", lambda d: _sub(d, PAGE, "This share alone cannot tell us", "This share can tell us"), "caveat lost for record:emissions-inventory"),
         ("broken in-page fragment", lambda d: _sub(d, PAGE, 'href="#dose"', 'href="#dosage"'), "#dosage"),
         ("internal term published", lambda d: _sub(d, PAGE, "</dl>", '<div id="record-problem-context"></div></dl>'), "record:problem-context is published"),
         ("superseded claim wording on an ordinary page", lambda d: _sub(d, "evidence/index.html", "</main>", "<p>Worker federations attribute low disbursement partly to welfare boards' weak enrolment and registration of workers.</p></main>"), "superseded wording of CR016"),
