@@ -32,6 +32,8 @@ STEPS = [
     ("Report checks fail on injected faults (WHO target, funding, orphan claim, unit)", T("tools", "check_boc.py") + ["--self-test"]),
     ("Country x theme sections: cutoff, claims, ratings, pages, independent voice", T("tools", "check_themes.py")),
     ("Theme checks fail on injected faults", T("tools", "check_themes.py") + ["--self-test"]),
+    ("Market test: evidence basis, forecasts, repeat sales, unpaid work, baseline, geography, calculator, pages", T("tools", "check_market_test.py")),
+    ("Market test checks fail on injected faults", T("tools", "check_market_test.py") + ["--self-test"]),
     ("Review history: one effective review per claim, view matches the ledger", T("tools", "review_events.py") + ["validate"]),
     ("Review history is append-only against the trusted base (fails if no base)", T("tools", "review_events.py") + ["check-base"]),
     ("Review history checks fail on injected faults", T("tools", "review_events.py") + ["--self-test"]),
