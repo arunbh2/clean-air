@@ -330,3 +330,26 @@ section:target{background:none}
 .gl-tag{ font-family:var(--sans); font-size:.75rem; font-weight:400; color:var(--ca-muted); }
 .gl-filter input{ font:inherit; font-weight:400; padding:.4rem; border:1px solid var(--ca-muted); border-radius:var(--radius); min-width:min(18rem,100%); max-width:100%; }
 .gl-filter .label-note{ flex-basis:100%; margin:0; }
+/* ---- Market test (India organic waste, markets page #market-test) ---- */
+.market-test .deck{ max-width:var(--measure); }
+.mt-dl{ display:grid; grid-template-columns:minmax(0,1fr); gap:.15rem 1rem; margin:.4rem 0 0; font-size:1rem; }
+.mt-dl dt{ font-family:var(--sans); font-size:.85rem; font-weight:700; color:var(--ca-navy); }
+.mt-dl dd{ margin:0 0 .35rem; overflow-wrap:anywhere; }
+@media (min-width:720px){ .mt-dl{ grid-template-columns:minmax(9rem,12rem) minmax(0,1fr); } .mt-dl dd{ margin:0; } }
+.mt-finding{ border-top:1px solid var(--ca-rule); padding-top:var(--pad-1); margin:1rem 0; max-width:var(--measure); }
+.mt-finding h4{ margin:.2rem 0 .3rem; }
+.mt-steps .flow p{ margin:0; }
+.mt-routes th[scope="row"]{ min-width:9rem; }
+.mt-fields{ display:grid; grid-template-columns:repeat(auto-fit,minmax(min(14rem,100%),1fr)); gap:12px 16px; }
+.mt-fields label{ display:flex; flex-direction:column; justify-content:space-between; gap:4px; font-family:var(--sans); font-size:.9rem; font-weight:600; color:var(--ca-navy); min-width:0; }
+.mt-fields input{ font:inherit; font-weight:400; color:var(--ca-ink); background:var(--ca-surface); padding:.45rem; border:1px solid var(--ca-muted); border-radius:var(--radius); width:100%; max-width:100%; }
+.mt-fields input[aria-invalid="true"]{ border:2px solid var(--ca-accent-dark); }
+.mt-out{ margin-top:.5rem; }
+.mt-entry a, .mt-return a{ font-family:var(--sans); }
+@media print{
+  .mt-calc{ display:none !important; }
+  .mt-finding, .mt-steps li, .mt-checklist{ break-inside:avoid; }
+  html.mt-print-sheet .site-header, html.mt-print-sheet .site-footer, html.mt-print-sheet main > *:not(.market-test){ display:none !important; }
+  html.mt-print-sheet .market-test > *:not(h2):not(.layer):not(.mt-checklist){ display:none !important; }
+  html.mt-print-sheet body{ font-size:10pt; } html.mt-print-sheet .market-test .simple-answer, html.mt-print-sheet .mt-checklist{ font-size:10pt; line-height:1.35; } html.mt-print-sheet .market-test .layer{ max-width:none; padding:.4rem .6rem; } html.mt-print-sheet .market-test{ border:0; padding:0; }
+}

@@ -1,0 +1,94 @@
+{# Market test section (OW-01). Data: research/themes/<country>/<theme>/<edition.market_test>; loader research/analysis/market_test.py.
+   Included by theme_page.html on the markets page only. Remove `market_test` from edition.yml to roll back this include alone. #}
+{% set mt = ed._mt %}
+{% set BASIS = {"legal-text": "Rule text", "government-account": "Government account", "case-page": "Case description",
+  "organisation-reported": "Reported by the organisation and its partners", "journalism-snapshot": "Dated news report",
+  "national-analysis": "National analysis", "forecast": "Plans and expected output, not performance", "method": "Method"} %}
+{% macro cl(ids) %}{{ ids|join(';')|claims(rel)|safe }}{% endmacro %}
+<section class="section-rule market-test" id="{{ mt.anchor }}" aria-labelledby="{{ mt.anchor }}-h">
+<h2 id="{{ mt.anchor }}-h">{{ mt.heading }}</h2>
+<p class="layer-label">{{ mt.lead_label }}</p>
+<p class="deck">{{ mt.lead }}</p>
+<div class="layer simple"><p class="layer-label">Short answer</p><p class="simple-answer">{{ mt.answer }}</p>
+<p class="layer-meta">{{ mt.audience }}</p></div>
+<nav class="sans small" aria-label="Parts of the market test"><ul class="inline-list">
+<li><a href="#mt-sequence">The last tonne, step by step</a></li><li><a href="#mt-findings">What the records show</a></li>
+<li><a href="#mt-routes">Three routes</a></li><li><a href="#mt-workers">Worker terms</a></li><li><a href="#mt-breakeven">Break-even</a></li>
+<li><a href="#mt-methane">Methane and air</a></li><li><a href="#mt-field-sheet">Field sheet</a></li></ul></nav>
+
+<h3 id="mt-sequence">The last tonne, step by step</h3>
+<p class="muted small">{{ mt.sequence_caption }}</p>
+<ol class="flow-list mt-steps">{% for s in mt.sequence %}<li class="flow"><p><strong>{{ loop.index }}. {{ s.step }}</strong></p>
+<dl class="mt-dl"><dt>Material</dt><dd>{{ s.material }}</dd><dt>Cash</dt><dd>{{ s.cash }}</dd>
+<dt>Responsibility</dt><dd>{{ s.responsibility }}{% if s.claim_ids %} {{ cl(s.claim_ids) }}{% endif %}</dd>
+<dt>Open question</dt><dd>{{ s.open_question }}</dd></dl></li>{% endfor %}</ol>
+
+<h3 id="mt-findings">What the records show</h3>
+<p class="muted small">Each finding names its basis, its scope and its limit. Labels: rule text, government account, case description, organisation report, dated news report, national analysis, or plans not yet performance.</p>
+{% for f in mt.findings %}<div class="mt-finding" id="mt-{{ f.id }}"><h4>{{ f.title }}</h4>
+<p>{{ f.shows }} {{ cl(f.claim_ids) }}</p>
+<dl class="mt-dl"><dt>Basis</dt><dd>{{ BASIS[f.basis] }}{% if f.same_outlet_as %}. Same newspaper as <a href="#mt-{{ f.same_outlet_as }}">the earlier report</a>, so not an independent confirmation{% endif %}</dd>
+<dt>Scope</dt><dd>{{ f.scope }}</dd><dt>Limit</dt><dd>{{ f.limit }}</dd>
+<dt>Decision it informs</dt><dd>{{ f.decision }}</dd><dt>Next useful question</dt><dd>{{ f.next_question }}</dd></dl></div>{% endfor %}
+{% for f in mt.contrast %}<div class="mt-finding" id="mt-{{ f.id }}"><h4>{{ f.title }}</h4>
+<p>{{ f.shows }} {{ cl(f.claim_ids) }}</p>
+<dl class="mt-dl"><dt>Basis</dt><dd>{{ BASIS[f.basis] }}</dd><dt>Scope</dt><dd>{{ f.scope }}</dd><dt>Limit</dt><dd>{{ f.limit }}</dd>
+<dt>Next useful question</dt><dd>{{ f.next_question }}</dd></dl></div>{% endfor %}
+
+<h3 id="mt-routes">Three routes for a market's food waste</h3>
+<p class="muted small">{{ mt.routes_caption }}</p>
+<div class="table-wrap"><table class="data mt-routes"><caption class="visually-hidden">Three routes compared on eleven points</caption>
+<thead><tr><th scope="col">Point</th>{% for r in mt.routes %}<th scope="col">{{ r.name }}</th>{% endfor %}</tr></thead><tbody>
+{% for key, label in mt.route_rows %}<tr><th scope="row">{{ label }}</th>{% for r in mt.routes %}<td>{{ r[key] }}</td>{% endfor %}</tr>{% endfor %}
+<tr><th scope="row">Records behind this route</th>{% for r in mt.routes %}<td>{{ cl(r.claim_ids) }}</td>{% endfor %}</tr>
+</tbody></table></div>
+<ul class="small">{% for r in mt.routes %}{% set i = I_BY[r.what_works] %}<li><a href="{{ rel }}what-works/{{ i.int_id }}.html">{{ i.intervention }}</a>: problem {{ badge(i.evidence_problem)|safe }} works {{ badge(i.evidence_intervention)|safe }} {{ rec_badge(i.recommendation)|safe }}</li>{% endfor %}</ul>
+<p><strong>Combining buyers.</strong> {{ mt.demand_caption }} {{ mt.demand_example }} {{ cl(mt.demand_example_claims) }}</p>
+<ul>{% for q in mt.demand_questions %}<li>{{ q }}</li>{% endfor %}</ul>
+<p>{{ mt.money_note }}</p>
+
+<h3 id="mt-workers">Worker terms, as design choices</h3>
+<p class="muted small">{{ mt.worker_note }} The Pune cooperative shows organised waste pickers collecting door to door under a city contract {{ cl(mt.worker_claims) }}; see <a href="{{ rel }}what-works/waste-worker-organics-cooperatives.html">waste worker cooperatives for organic waste</a> and <a href="people.html">the people who do the work</a>.</p>
+<ul>{% for w in mt.worker_choices %}<li>{{ w }}</li>{% endfor %}</ul>
+<p><strong>Compare before and after:</strong> {{ mt.worker_compare }}</p>
+
+<h3 id="mt-breakeven">Can a compost operation cover its monthly bills?</h3>
+{% set c = mt.calculator %}{% set A = mt._result_a %}{% set B = mt._result_b %}
+<p class="muted small">{{ c.caption }}</p>
+<ol class="small mt-formula"><li>Accepted tonnes = collected × accepted share</li><li>Tonnes sold = accepted × saleable compost per tonne × share sold</li>
+<li>Operating balance = accepted × service fee + tonnes sold × net price − labour − other costs</li>
+<li>Break-even service fee = the shortfall after compost sales, divided by accepted tonnes; zero if there is no shortfall, undefined if nothing is accepted</li></ol>
+<div class="table-wrap"><table class="data mt-example"><caption>Worked example with invented numbers</caption>
+<thead><tr><th scope="col">Line</th><th scope="col">Example: buyer takes everything</th><th scope="col">Example: {{ c.example_b_label|lower }}</th></tr></thead><tbody>
+{% for k, label, unit in c.inputs %}<tr><th scope="row">{{ label }} <span class="muted">({{ unit }})</span></th><td>{{ fmt_q(mt._example_a[k]) }}</td><td>{{ fmt_q(mt._example_b[k]) }}</td></tr>{% endfor %}
+<tr><th scope="row">Accepted</th><td>{{ fmt_q(A.accepted) }} t</td><td>{{ fmt_q(B.accepted) }} t</td></tr>
+<tr><th scope="row">Rejected, earning nothing</th><td>{{ fmt_q(A.rejected) }} t</td><td>{{ fmt_q(B.rejected) }} t</td></tr>
+<tr><th scope="row">Sold and paid for</th><td>{{ fmt_q(A.sold) }} t</td><td>{{ fmt_q(B.sold) }} t</td></tr>
+<tr><th scope="row">Unsold stock, no cash value assumed</th><td>{{ fmt_q(A.unsold) }} t</td><td>{{ fmt_q(B.unsold) }} t</td></tr>
+<tr><th scope="row">Operating balance</th><td><strong>{{ "Surplus" if A.balance >= 0 else "Deficit" }} {{ fmt_r(A.balance|abs) }}</strong></td><td><strong>{{ "Surplus" if B.balance >= 0 else "Deficit" }} {{ fmt_r(B.balance|abs) }}</strong></td></tr>
+<tr><th scope="row">Break-even fee per accepted tonne</th><td>{{ fmt_r(A.break_even_fee) }}</td><td>{{ fmt_r(B.break_even_fee) }}</td></tr>
+</tbody></table></div>
+<p>With half the compost unsold, wages and costs unchanged, the same operation moves from a surplus to a deficit. Who covers the shortfall: a higher fee from the market, a public payment, or unpaid work?</p>
+<ul class="small">{% for x in c.cautions %}<li>{{ x }}</li>{% endfor %}</ul>
+{% if ed.market_test_calculator %}<div class="mt-calc" id="mt-calc" hidden>
+<h4>Try your own numbers</h4>
+<p class="small muted">Inputs stay in this page. Nothing is saved or sent. A blank stays unknown.</p>
+<div class="mt-fields">{% for k, label, unit in c.inputs %}<label>{{ label }} <span class="muted">({{ unit }})</span><input type="number" inputmode="decimal" min="0" step="any"{% if k in ['a','y','u'] %} max="1"{% endif %} data-k="{{ k }}"></label>{% endfor %}</div>
+<div class="btn-row"><button type="button" class="btn" data-act="example">Load the example</button><button type="button" class="btn secondary" data-act="half">The buyer takes half</button><button type="button" class="btn secondary" data-act="clear">Clear all</button></div>
+<div class="mt-out" aria-live="polite" data-out></div></div>{% endif %}
+
+<h3 id="mt-methane">Methane and air</h3>
+<p class="muted small">{{ mt.methane_caption }}</p>
+<ol>{% for s in mt.methane_steps %}<li>{{ s }}</li>{% endfor %}</ol>
+<p>{{ mt.methane_metric_note }} {{ cl(mt.methane_metric_claims) }}</p>
+<p>{{ mt.methane_tool_note }} {{ cl(mt.methane_tool_claims) }}</p>
+<p>{{ mt.air_note }} {{ cl(mt.air_claims) }} See <a href="{{ rel }}what-works/{{ mt.air_link }}.html">{{ I_BY[mt.air_link].intervention|lower }}</a>.</p>
+
+<div class="notice mt-checklist" id="mt-field-sheet"><h3>{{ mt.field_sheet_label }}: a six-question field sheet</h3>
+<p>{{ mt.field_sheet_intro }}</p>
+<ol class="mt-sheet">{% for q in mt.field_sheet %}<li>{{ q }}</li>{% endfor %}</ol>
+<p class="small">Before expanding: if sales cover costs only because sorting is unpaid, the service terms come first. If the earlier disposal route is unknown, the methane estimate stays open.</p>
+<p class="small muted">From Clean Air, India organic waste: who pays for the last tonne? {{ BASE_URL }}{{ ed._base }}markets.html#{{ mt.anchor }}</p>
+{% if ed.market_test_calculator %}<p class="btn-row" data-print hidden><button type="button" class="btn secondary" data-act="print">Print this field sheet</button></p>{% endif %}</div>
+</section>
+{% if ed.market_test_calculator %}<script src="{{ rel }}js/market-test.js" defer></script>{% endif %}

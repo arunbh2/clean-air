@@ -1,0 +1,286 @@
+# Market test for India's organic waste markets page (places/india/organic-waste/markets.html#market-test).
+# Rendered by site/templates/_market_test.html when edition.yml sets `market_test: market-test.yml`; validated by tools/check_market_test.py.
+# Every finding cites claim IDs from research/data/claims.csv. Examples and calculator values are illustrative and describe no named place.
+# Basis values: legal-text | government-account | case-page | organisation-reported | journalism-snapshot | national-analysis | forecast | method
+id: market-test
+anchor: market-test
+heading: "Who pays for the last tonne?"
+lead_label: "Illustrative scenario, not a real market"
+lead: "A vegetable market has a buyer for its compost. Then a truck arrives with plastic mixed into the waste. Who pays for sorting, who takes the rejected load, and where does it end up?"
+answer: >-
+  Separately collected food waste can support paid work and a repeat buyer only when three things hold together: someone pays for sorting time
+  and rejected loads, a buyer pays more than once for a product that meets an agreed specification, and the operation keeps running when a
+  contract lapses. The Indian records read for this page show design capacity, planned purchases and reported operation. None of them shows
+  paid repeat sales, workers' net earnings or a measured change in methane or local air.
+audience: "For a wholesale market manager, a worker cooperative, a municipal commissioner or a processor deciding whether to test a market route."
+print_note: "Prints as a one-page checklist with the field sheet."
+
+sequence_caption: "One tonne of market waste, followed three ways at once. Questions in the last column have no public answer in the records read."
+sequence:
+  - step: "Separation at the stall"
+    material: "Wet waste leaves the stall separated or mixed."
+    cash: "The market or trader may pay a collection or service fee."
+    responsibility: "The generator. Since 1 April 2026 the rules list wholesale markets, including mandis, among bulk waste generators when they meet a threshold such as 100 kg a day."
+    claim_ids: [C430]
+    open_question: "Which fee, if any, does each stall pay, and is it linked to how clean the waste is?"
+  - step: "Collection and acceptance"
+    material: "A load is weighed, then accepted or rejected for contamination."
+    cash: "A service fee per accepted tonne, if one is agreed. Sorting time may be paid, unpaid or deducted."
+    responsibility: "The collector or operator. In Indore, segregated waste is weighed at the plant gate."
+    claim_ids: [C325]
+    open_question: "Who pays for sorting a contaminated load, and who is told why it was rejected?"
+  - step: "Treatment"
+    material: "Compost, or biogas and digestate."
+    cash: "Labour, power, maintenance and testing are paid every month, whether or not the product sells."
+    responsibility: "The operator under contract. At Bowenpally, the plant stopped for at least a month after the operating contract expired."
+    claim_ids: [C427]
+    open_question: "What happens to waste on days the plant does not run?"
+  - step: "Sale or use"
+    material: "Product leaves the site, is used on site, or stays as unsold stock."
+    cash: "A product sale, an avoided purchase, or a planned purchase. These are different kinds of money."
+    responsibility: "The buyer, or the market itself when it uses the energy."
+    claim_ids: [C426, C429]
+    open_question: "Is there an invoice that was paid, and a second one?"
+  - step: "Rejects and residues"
+    material: "Plastic, grit and unsold stock leave the site."
+    cash: "Disposal costs someone money."
+    responsibility: "Not stated in any record read for this page."
+    claim_ids: []
+    open_question: "Where do rejected loads go, and who pays for the trip?"
+  - step: "Methane and air"
+    material: "What would have happened to the same tonne without the service."
+    cash: "None assumed."
+    responsibility: "Whoever measures the earlier disposal route and the new one."
+    claim_ids: [C336]
+    open_question: "Did this waste previously go to a dumpsite that burns, or to another use?"
+
+findings:
+  - id: indore-terms
+    title: "Indore: capacity and planned purchases"
+    place: Indore
+    claim_ids: [C324, C429]
+    basis: forecast
+    scope: "One plant at its inauguration in February 2022."
+    shows: "Design capacity, expected output and a planned municipal purchase of at least half the gas."
+    limit: "Expected output is not measured output. These sources report no monthly intake, operating days, sales or cash collected. National commentary cannot establish this plant's utilisation."
+    next_question: "How many tonnes were accepted each month, and how much gas did the municipal corporation actually buy?"
+    decision: "Whether a planned anchor buyer reduces the risk for a smaller processor."
+  - id: indore-weighing
+    title: "Indore: separation and weighing"
+    place: Indore
+    claim_ids: [C325]
+    basis: case-page
+    scope: "Plant operations described on a national mission case page."
+    shows: "Segregated waste arrives by compactor truck and is weighed at the plant gate."
+    limit: "A description of the process, not a record of contamination or rejected loads."
+    next_question: "What share of loads is rejected, and where do they go?"
+    decision: "Which acceptance threshold to write into a collection contract."
+  - id: pune-fees
+    title: "Pune: who pays the collectors"
+    place: Pune
+    claim_ids: [C332, C333, C334, C335, C331]
+    basis: organisation-reported
+    scope: "A worker-owned cooperative with a city contract from 2008."
+    shows: "Members earn from customer fees and from selling recyclables; collectors serving slum households also receive a per-household payment from the city."
+    limit: "The figures come from different years and count different things: more than 2,100 members and 360,000 homes; more than 3,000 women workers and 600,000 homes in 2018; about 80 per cent of citizens. They are not combined here. No source read reports a payment specifically for wet waste."
+    next_question: "Who pays for the time spent separating wet waste, and who keeps the income from recyclables?"
+    decision: "How a service contract can pay for separation without cutting recyclables income."
+  - id: bowenpally-2023
+    title: "Hyderabad, Bowenpally market: the 2023 government account"
+    place: "Hyderabad (Bowenpally)"
+    claim_ids: [C425, C426]
+    basis: government-account
+    scope: "A wholesale vegetable market that uses its own biogas for electricity and its kitchen."
+    shows: "Reported daily waste of 7 to 10 tons, about 400 to 500 units of electricity and 30 kg of biofuel, used on site; a reported halving of the electricity bill; public funding for the plant."
+    limit: "Figures are quoted from market officials and differ within the release. An avoided electricity purchase is not a product sale, and public funding is not operating revenue."
+    next_question: "What do the market committee's monthly logs show for tonnes, operating days and electricity bills?"
+    decision: "Whether on-site use can stand in for an external buyer."
+  - id: bowenpally-2025
+    title: "Bowenpally, May 2025: stopped"
+    place: "Hyderabad (Bowenpally)"
+    claim_ids: [C427]
+    basis: journalism-snapshot
+    scope: "One dated report."
+    shows: "The plant had been defunct for about a month; the market secretary said the operating contract expired in April."
+    limit: "A single snapshot. It does not show how long the stoppage lasted or where the waste went meanwhile."
+    next_question: "Where did the market's waste go while the plant was idle?"
+    decision: "Who carries outage risk when an operating contract ends."
+  - id: bowenpally-2026
+    title: "Bowenpally, March 2026: running again"
+    place: "Hyderabad (Bowenpally)"
+    claim_ids: [C428]
+    basis: journalism-snapshot
+    same_outlet_as: bowenpally-2025
+    scope: "One dated report from the same newspaper as the May 2025 report."
+    shows: "The market committee secretary said the plant, unused for the past few months, was operating again."
+    limit: "Not an independent confirmation of the earlier report, and not a log of operating days. A separate plant at another market in the same article is not used here."
+    next_question: "How many days a month has the plant run since it restarted?"
+    decision: "What operating record a buyer or lender would ask for."
+  - id: national-feedstock
+    title: "India: plants waiting for clean feedstock"
+    place: India
+    claim_ids: [C327, C329]
+    basis: national-analysis
+    scope: "A national specialist analysis of compressed biogas plants."
+    shows: "Municipal waste supplies a small share of compressed biogas; city plants run half empty when separated waste does not reach them."
+    limit: "A national pattern. It cannot establish any one plant's utilisation."
+    next_question: "Which contract terms route separated waste to a plant reliably?"
+    decision: "Whether to start from a plant or from a feedstock contract."
+  - id: rules-2026
+    title: "The 2026 rules and wholesale markets"
+    place: India
+    claim_ids: [C430]
+    basis: legal-text
+    scope: "Rule text in force from 1 April 2026."
+    shows: "Wholesale markets meeting a threshold are bulk waste generators under the rules."
+    limit: "Rule text, not implementation or compliance. The Hyderabad reports from before April 2026 fall under the earlier 2016 rules. Local bylaws and any rights to sell compost, digestate or energy are not checked here."
+    next_question: "Which local bylaw and registration apply to a given market, and what do they require?"
+    decision: "Who in the market holds the legal duty, and who can be paid to meet it."
+contrast:
+  - id: faridpur
+    title: "Regional contrast, Bangladesh: Faridpur"
+    place: "Faridpur, Bangladesh"
+    claim_ids: [C433]
+    basis: case-page
+    scope: "Faecal sludge co-composting in a Bangladeshi town, a different material and a different country."
+    shows: "The compost from the plant is sold to farmers."
+    limit: "Not evidence about Indian market vegetable waste. Repeat purchases, prices, workers' earnings and air effects are not reported in the sources read."
+    next_question: "Does any Indian market stream have a comparable record of sales to farmers?"
+    decision: "None for India; shown only to separate one sale from repeat demand."
+
+routes_caption: "Three routes for a market's food waste. Entries marked 'to agree' are questions for negotiation, not verified contract terms."
+route_rows:
+  - [generator_material, "Generator and material"]
+  - [collection_operator, "Who collects"]
+  - [payment_terms, "Payment terms"]
+  - [acceptance_threshold, "Acceptance threshold"]
+  - [treatment, "Treatment"]
+  - [buyer, "Buyer or user"]
+  - [quality_test, "Quality test"]
+  - [cash_timing, "When cash arrives"]
+  - [maintenance, "Maintenance"]
+  - [risk_holder, "Who carries rejection and outage risk"]
+  - [money_kind, "Kind of money"]
+routes:
+  - id: contracted-collection
+    name: "Contracted collection to an existing processor"
+    what_works: bulk-generator-organics-contracts
+    generator_material: "Stall and market waste, separated at source"
+    collection_operator: "A licensed collector or a worker cooperative"
+    payment_terms: "To agree: a fee per accepted tonne, with sorting time paid"
+    acceptance_threshold: "To agree: a written contamination limit and a weighbridge record"
+    treatment: "At the processor's site"
+    buyer: "The processor accepts the waste; it sells the product"
+    quality_test: "To agree: a load check at the gate, with the reason for any rejection recorded"
+    cash_timing: "To agree: monthly invoice and payment period"
+    maintenance: "The processor's"
+    risk_holder: "To agree: rejected loads and days the processor refuses waste"
+    money_kind: "Service fee"
+    claim_ids: [C325, C329]
+  - id: compost-farmers
+    name: "Compost sold through a farmer group or distributor"
+    what_works: compost-quality-offtake
+    generator_material: "Clean vegetable and fruit waste"
+    collection_operator: "Market staff or a cooperative"
+    payment_terms: "To agree: price per tonne at the gate or delivered"
+    acceptance_threshold: "To agree: what the composter takes in"
+    treatment: "Composting on or near the market"
+    buyer: "A farmer group or distributor"
+    quality_test: "To agree: the specification the buyer uses, and who pays for the test"
+    cash_timing: "Seasonal; payment may follow the crop"
+    maintenance: "The composter's"
+    risk_holder: "To agree: unsold stock between seasons"
+    money_kind: "Product sale; a public per-tonne marketing support was offered from 2016"
+    claim_ids: [C310, C311]
+  - id: digestion-own-use
+    name: "Digestion with on-site use or a contracted energy buyer"
+    what_works: market-anaerobic-digestion
+    generator_material: "High-moisture market waste"
+    collection_operator: "Market staff feeding the digester"
+    payment_terms: "To agree: who pays the operator, and on what basis"
+    acceptance_threshold: "Contaminants that damage the shredder or digester"
+    treatment: "Anaerobic digestion; digestate as a by-product"
+    buyer: "The market itself, or a contracted gas buyer"
+    quality_test: "Gas output and digestate quality, measured by the operator"
+    cash_timing: "Monthly, as a lower electricity or fuel bill"
+    maintenance: "Under the operating contract"
+    risk_holder: "The market, when the contract lapses"
+    money_kind: "Avoided purchase; public capital; a planned purchase where a buyer has committed"
+    claim_ids: [C425, C426, C427, C429]
+
+demand_caption: "Before signing one buyer, ask several the same questions. Shared answers are what make a combined order possible."
+demand_example: "Indore's plant had a planned anchor buyer: the municipal corporation committed to purchase at least half of the gas for city buses, with the rest sold on the open market. Whether those purchases happened is not reported in the source read."
+demand_example_claims: [C429]
+demand_questions:
+  - "Which buyers use the same product specification?"
+  - "Do their delivery windows and lot sizes match?"
+  - "What price, at what point of delivery, and within what transport radius?"
+  - "Who pays for testing, and who holds stock between seasons?"
+money_note: "Working capital, the cash to pay wages and bills before buyers pay, is a separate need from the cost of building a plant. A plant paid for with public money can still stop when there is no cash to run it."
+
+worker_note: "These are design choices for a service, not practices observed in the cases above."
+worker_choices:
+  - "Workers, including women, help design the routes, the loads and the rejection rules."
+  - "Members hold voting rights in the body that signs the contract."
+  - "A base pay with clear incentives, negotiated rather than set alone by the buyer."
+  - "Recyclables income stays with the workers who separate it."
+  - "Sorting time and rejected loads are paid, not deducted."
+  - "Any deduction can be challenged, with an answer in writing."
+  - "A worker can refuse an unsafe load without losing pay."
+  - "A named route to a remedy when terms are broken."
+worker_compare: "Net hourly earnings, working time, delayed payments, livelihoods displaced, injuries and exposure, leadership roles and how any surplus is shared, compared by group. Collected without names or personal details."
+worker_claims: [C331, C334]
+
+calculator:
+  caption: "A teaching calculation for one month of a mature compost operation in steady state. Every number is invented and describes none of the places above."
+  inputs:
+    - [T, "Wet waste collected", "tonnes a month"]
+    - [a, "Share of collected waste accepted for processing", "fraction from 0 to 1"]
+    - [y, "Saleable compost per accepted tonne", "fraction from 0 to 1"]
+    - [u, "Share of saleable compost sold and paid for", "fraction from 0 to 1"]
+    - [p, "Net price received per tonne sold", "rupees"]
+    - [f, "Service fee per accepted tonne", "rupees"]
+    - [L, "Monthly labour, including benefits", "rupees"]
+    - [O, "Other monthly operating costs, including paid sorting if not in labour", "rupees"]
+  example_a: {T: 100, a: 0.9, y: 0.2, u: 1, p: 4000, f: 1000, L: 80000, O: 65000}
+  example_b_label: "The buyer takes half"
+  example_b_change: {u: 0.5}
+  cautions:
+    - "Count each cost once. Other costs cover transport, safety, testing, rejects, power, maintenance and administration."
+    - "Rejected waste and unsold stock are shown separately and earn nothing."
+    - "A positive balance excludes debt service, capital replacement, tax and late payment. It is not an investment rating."
+    - "Compost yields do not apply to biogas."
+    - "If labour is entered as zero, the result hides unpaid work."
+
+methane_caption: "How to tell whether a market route reduces methane. With no known baseline, this page gives no number."
+methane_baseline: unknown
+methane_steps:
+  - "Establish the old disposal route for this waste, with a record such as a dumpsite gate log or a contract."
+  - "Check additionality: waste already going to another suitable use earns no avoided-landfill credit."
+  - "Record the waste composition, and where rejected loads and residues go."
+  - "Count emissions from treatment itself, gas leaks, and days the plant does not run."
+  - "Keep annual and lifetime figures apart, and never multiply one month's tonnage by an arbitrary factor."
+  - "Use a recognised method for the scope, such as a first-order decay model or a scenario tool."
+methane_metric_note: "Report methane in tonnes of methane, and separately as CO2-equivalent with the time horizon and factor stated. The factor differs by time horizon: for non-fossil methane the IPCC gives 27.0 over 100 years and 79.7 over 20 years."
+methane_metric_claims: [C432]
+methane_tool_note: "Scenario tools compare a baseline with alternatives at project or city level; they need the baseline evidence above to give a meaningful answer."
+methane_tool_claims: [C431]
+air_note: "Methane and local air are separate questions. Tonnes handled say nothing about fine particles, exposure or health. Check burning at the original site and at the receiving site separately; dumpsite fires are one documented link to city air."
+air_claims: [C336]
+air_link: landfill-fire-burning-control
+
+field_sheet_label: "Proposed evidence requests"
+field_sheet_intro: "Six records to ask for from one generator and one processor. None of these records is public for the cases above."
+field_sheet:
+  - "Weighbridge or gate records for one generator: tonnes collected and accepted, by day, for at least one season."
+  - "The rejected-load log: date, weight, reason, and the destination of each rejected load."
+  - "The signed service contract: fee, acceptance threshold, payment period, and who carries outage risk."
+  - "Proof of a repeat paid sale, such as two settled invoices to the same buyer, or a metered record of on-site use."
+  - "Worker terms and net earnings: pay, hours, deductions and delayed payments, summarised without names."
+  - "The methane baseline and treatment records: the earlier disposal route, operating days, and residue destinations."
+
+return_links:
+  cases: "Test a case against the market questions: who pays for the last tonne?"
+  people: "See how worker terms enter the market test: who pays for the last tonne?"
+  measurement: "Use these indicators in the market test and its field sheet: who pays for the last tonne?"
+index_link: "Who pays for the last tonne? A market test for organic waste: three routes, a break-even calculation, the methane questions and a printable field sheet."

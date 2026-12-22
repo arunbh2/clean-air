@@ -6,11 +6,15 @@ country: india
 researched: "30 November 2026"
 researched_iso: "2026-11-30"
 evidence_published_up_to: "22 November 2026"
-claim_ranges: ["C324-C336"]
-source_ranges: ["S217-S224"]
+claim_ranges: ["C324-C336", "C425-C432"]
+source_ranges: ["S217-S224", "S286-S290"]
 gaps: [G27, G23, G24, G25]
 scope: >-
   How India's urban organic waste reaches landfills and fires, why bio-CNG and compost plants often run below capacity, how cooperatives of waste pickers have changed collection, and how change could be measured.
 chain_caption: "The organic waste chain in urban India, stage by stage. Sources are linked by claim."
 cases_caption: "Organic waste cases in India. No case has an independent evaluation of air or income effects."
 measure_caption: "Indicators for organic waste, burning and methane, with what each cannot show."
+# Market test (places/india/organic-waste/markets.html#market-test). Each key can be removed on its own to roll back that part.
+market_test: market-test.yml        # the section on the markets page (data record + template include)
+market_test_links: true             # entry link on the index and return links on cases, people and measurement
+market_test_calculator: true        # optional calculator script; the static worked example stays without it
