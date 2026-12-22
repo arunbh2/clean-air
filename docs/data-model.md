@@ -17,7 +17,10 @@ One canonical record in `research/`. Everything public is generated from it by `
 | `data/interventions.csv`, `evidence-map.csv`, `evidence-gaps.csv`, `community-impacts.csv`, `countries.csv`, ... | various | evidence, communities, places |
 | `site-content/*.md`, `site-content/questions/*.md`, `report/*.md` | file | narrative copy, worked questions, report |
 | `data-dictionary.csv` | dataset, column | descriptions used in the catalogue and JSON Schemas |
-| `decisions/decisions.yml` | `decision_id` (Dnnn) | editorial decision connections: stable IDs by role (problem, rule, reported payment, receipt, evaluated effect), gaps, edges, lever, and new authored wording only. Resolved by `analysis/decisions.py`; rules in `docs/decisions.md` |
+| `decisions/decisions.yml` | `decision_id` (Dnnn) | editorial decision connections: decision kind, typed evidence bindings (claim, relation, vocabulary endpoint, place, period, setting, locator, limitation, dependency fingerprint), gaps, edges, lever, and new authored wording only. Resolved by `analysis/decisions.py`; rules in `docs/decisions.md` |
+| `decisions/vocabulary.yml` | concept `id` | decision vocabulary (version 1.0): concepts with label, aliases, definition, inclusions, exclusions, near miss, basis, status and allowed evidence types; qualifiers; exact geography-to-place crosswalk. Reuses glossary entries by `glossary_slug` |
+| `decisions/relations.yml` | relation `id` | typed relations (subject, object, direction, inverse wording, allowed kinds, required qualifiers, basis, what invalidates them), decision kinds and reviewed gap bindings |
+| `exports/errata.yml` | export `file` | errata for dated exports: recorded sha256 (the file is never overwritten), the corrections it predates and where they appear |
 
 ## Derived fields (computed at build, never stored twice)
 

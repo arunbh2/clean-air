@@ -1,20 +1,27 @@
 {# Decision connection (research/decisions/decisions.yml, resolved by research/analysis/decisions.py).
-   Every claim text, source, date and locator comes from the registers; authored wording comes from the selection file. #}
-{% macro decision_block(d, rel, level=3) %}{% set h = level %}
+   Every claim text, source, date and locator comes from the registers; authored wording comes from the selection file;
+   headings, stage labels and the funding section come from the decision kind (research/decisions/relations.yml). #}
+{% macro decision_block(d, rel, level=3) %}{% set h = level %}{% set k = d._kind %}{% set hd = k.headings %}
 <section id="{{ d.anchor }}" class="section-rule decision" aria-labelledby="{{ d.anchor }}-h">
 <h{{ h }} id="{{ d.anchor }}-h">{{ d.question }}</h{{ h }}>
 <p class="label-note">Decision {{ d.decision_id }}. {{ d.scope_note }}</p>
-<h{{ h + 1 }}>What the records show</h{{ h + 1 }}>
-{% for c in d._claims.receipt_claim_ids %}<p class="measure">{{ c.claim }} <a href="{{ rel }}evidence/claims.html#{{ c.claim_id }}">Claim {{ c.claim_id }} in the register</a>.</p>
-<p class="measure label-note">{% for sid in c.source_ids.split(';') %}{% set s = SOURCES_BY[sid] %}Source: <a href="{{ rel }}evidence/sources.html#{{ sid }}">{{ s.publisher or s.author_org }}, {{ s.pub_date }}</a> ({{ PROVENANCE.get(c.evidence_type, c.evidence_type) }}), section "{{ d._pointers.get(c.claim_id) or c.locator }}". {% endfor %}{{ c.notes }}.</p>{% endfor %}
+{% if k.stage_labels %}<ul class="decision-stages sans small">{% for s in d._stages %}<li><strong>{{ s.state_label }}:</strong> {{ s.label }}{% if s.claim_ids %} ({% for c in s.claim_ids %}claim {{ c }}{% if not loop.last %}, {% endif %}{% endfor %}){% endif %}</li>{% endfor %}<li><strong>Proposed:</strong> a local check, described below</li></ul>
+{% endif %}<h{{ h + 1 }}>{{ hd.records }}</h{{ h + 1 }}>
+{% for x in d._records %}{% set c = x.c %}<p class="measure">{{ c.claim }} <a href="{{ rel }}evidence/claims.html#{{ c.claim_id }}">Claim {{ c.claim_id }} in the register</a>.</p>
+{% if k.stage_labels %}<p class="measure label-note">{{ x.concept.label }}. Place and period: {{ x.place.label }}, {{ c.period }}. Setting: {{ x.b.setting }}.{% if x.elsewhere %} Context from {{ x.place.label }}, not the place this question concerns.{% endif %}</p>
+{% endif %}<p class="measure label-note">{% for sid in c.source_ids.split(';') %}{% set s = SOURCES_BY[sid] %}Source: <a href="{{ rel }}evidence/sources.html#{{ sid }}">{{ s.publisher or s.author_org }}, {{ s.pub_date }}</a> ({{ PROVENANCE.get(c.evidence_type, c.evidence_type) }}), section "{{ x.pointer or c.locator }}". {% endfor %}{% if x.limitation %}{{ x.limitation }}{% if not x.limitation.endswith('.') %}.{% endif %}{% endif %}</p>{% endfor %}
 <p class="measure">{{ d.records_note|md(rel)|safe|replace('<p>', '')|replace('</p>', '') }}</p>
-<h{{ h + 1 }}>What remains open</h{{ h + 1 }}>
-<p class="measure">{{ d.open_question }} {% for g in d._gaps %}<a href="{{ rel }}evidence/gaps.html#{{ g.gap_id }}">Evidence gap {{ g.gap_id }}: {{ g.question }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
-<p class="measure">{{ d.funding_note|md(rel)|safe|replace('<p>', '')|replace('</p>', '') }}</p>
-<h{{ h + 1 }}>What a local team could check</h{{ h + 1 }}>
+<h{{ h + 1 }}>{{ hd.open }}</h{{ h + 1 }}>
+<p class="measure">{{ d.open_question }}{% for g in d._gaps %} <a href="{{ rel }}evidence/gaps.html#{{ g.gap_id }}">Evidence gap {{ g.gap_id }}: {{ g.question }}</a>{% if not loop.last %} ·{% endif %}{% endfor %}</p>
+{% if d.missing_note %}<p class="measure">{{ d.missing_note }}</p>
+{% endif %}{% if not hd.funding %}<p class="measure">{{ d.funding_note|md(rel)|safe|replace('<p>', '')|replace('</p>', '') }}</p>
+{% endif %}<h{{ h + 1 }}>{{ hd.check }}</h{{ h + 1 }}>
 <p class="measure"><strong>Proposed check:</strong> {{ d.proposed_check }}</p>
 <p class="measure">{{ d.cohort_note }}</p>
 <p class="measure label-note">{{ d.design_note }}</p>
-<p class="label-note">On the systems map: <a href="{{ rel }}systems-map/levers/{{ d.lever_id }}.html">this response as a lever</a>, which targets {% for e in d._edges %}<a href="{{ rel }}systems-map/links.html#{{ e.edge_id }}">connection {{ e.edge_id }}</a>{% if not loop.last %} and {% endif %}{% endfor %}. {% for m in d._emap %}<a href="{{ rel }}evidence/map.html#{{ m.map_id }}">The evidence-map judgement on this question</a>.{% endfor %}</p>
+{% if hd.funding %}<h{{ h + 1 }}>{{ hd.funding }}</h{{ h + 1 }}>
+{% if k.show_philanthropy_role and d._int.philanthropy_role %}<p class="measure">The funding judgement on this page: {{ d._int.philanthropy_role[0]|lower }}{{ d._int.philanthropy_role[1:].rstrip('.') }}.</p>
+{% endif %}<p class="measure">{{ d.funding_note|md(rel)|safe|replace('<p>', '')|replace('</p>', '') }}</p>
+{% endif %}<p class="label-note">On the systems map: <a href="{{ rel }}systems-map/levers/{{ d.lever_id }}.html">this response as a lever</a>, which targets {% for e in d._edges %}<a href="{{ rel }}systems-map/links.html#{{ e.edge_id }}">connection {{ e.edge_id }}</a>{% if not loop.last %} and {% endif %}{% endfor %}.{% for m in d._emap %} <a href="{{ rel }}evidence/map.html#{{ m.map_id }}">The evidence-map judgement on this question</a>.{% endfor %}</p>
 </section>
 {% endmacro %}

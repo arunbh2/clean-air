@@ -1,17 +1,25 @@
 # Decision connections: a small editorial selection that links existing records to one funding question.
-# This file holds stable IDs and new authored wording only. Claim text, figures, sources, ratings and funding
-# records stay in their own registers and are resolved at build time by research/analysis/decisions.py.
+# This file holds stable IDs, typed evidence bindings and new authored wording only. Claim text, figures, sources,
+# ratings and funding records stay in their own registers and are resolved at build time by
+# research/analysis/decisions.py, using the vocabulary (vocabulary.yml) and typed relations (relations.yml).
 # Rules (enforced by tools/check_decisions.py):
-#   - every ID exists; the lever targets each listed edge; the decision binds explicitly to its intervention and gaps
-#     (a shared claim ID never attaches a decision to another page)
-#   - receipt claims are direct observations (not derived, modelled, official totals or a partial review), dated,
-#     read, not withdrawn, sourced on or before the research cutoff, and match the fingerprint recorded here
-#   - evaluated_effect_claim_ids stays empty unless an evaluation exists; a funding judgement is never an effect
+#   - every decision has a known kind; every ID exists; the lever targets each listed edge; a gap is linked only
+#     through a reviewed gap binding in relations.yml (a shared claim ID never attaches a decision to another page)
+#   - every claim the decision shows or cites, including [Cnnn] references inside authored text, is declared as a
+#     binding with a relation, an endpoint from the vocabulary, a place ID, the claim's own period, a setting, the
+#     register's locator, a limitation and a dependency fingerprint. A changed claim, source, locator, passage state,
+#     review or withdrawal changes the fingerprint and holds the decision until a person reviews it again
+#     (python3 research/analysis/decisions.py --fingerprints prints current values; builds never renew them)
+#   - income_protection decisions need a dated observation of receipt or non-receipt; fleet_exposure decisions need
+#     a dated measurement and never carry payment records or payment words
+#   - an evaluated effect needs an evaluation of this intervention, in the target place and period, with a comparator
 #   - authored text carries no figures (numbers come only from claims), no em dashes, no imperatives and no
 #     "current" legal statements; the proposed check is labelled as proposed
-# A decision that fails a rule is held: its section is not rendered anywhere until the record is fixed.
+# A decision that fails a rule is held: its section is not rendered anywhere until the record is fixed. A held
+# decision never holds another decision.
 decisions:
   - decision_id: D001
+    kind: income_protection
     status: published            # published | held (held: never rendered)
     reviewed: "2026-12-22"
     intervention_id: registration-compensation
@@ -20,13 +28,15 @@ decisions:
     gap_ids: [G2]
     evidence_map_ids: [em-compensation]
     anchor: registration-to-payment
-    problem_claim_ids: [C039, C041]
-    rule_claim_ids: [C040]
-    reported_payment_claim_ids: [C043]
-    receipt_claim_ids: [C042]
-    evaluated_effect_claim_ids: []
-    fingerprints:                 # sha256 (first 12 hex) of each receipt claim's text when this selection was reviewed
-      C042: 9014c7cc6693
+    target_place: delhi
+    target_period: "2024-2026"
+    evidence:
+      - {claim: C039, relation: cites_as_context, endpoint: scheme-rule, place: delhi-ncr, period: "2025", setting: "Supreme Court direction on construction closures under GRAP", locator: Body, limitation: register, fingerprint: 8af23f40e940}
+      - {claim: C041, relation: cites_as_context, endpoint: agency-reported-registration, place: delhi, period: "2024-12", setting: "Welfare Board dashboard figures cited in an affidavit", locator: Body, limitation: register, qualifiers: [secondary_report], fingerprint: 8d64519ce0db}
+      - {claim: C040, relation: cites_as_context, endpoint: scheme-rule, place: delhi, period: "2024-2025", setting: "Delhi's announced payment and its eligibility condition", locator: "S017 para on Rs 8000 after the 25 Nov 2024 order; S019 minister's statement", limitation: register, fingerprint: 65de3c010195}
+      - {claim: C043, relation: cites_as_context, endpoint: agency-reported-payment, place: delhi, period: "2026-11", setting: "Welfare Board statement and a union affidavit", locator: Body, limitation: register, fingerprint: 20b375d88c83}
+      - {claim: C038, relation: cites_as_context, endpoint: scheme-rule, place: delhi-ncr, period: "2021-2025", setting: "GRAP construction restrictions and the order on financial assistance", locator: Body, limitation: register, fingerprint: 3a16c59b4121}
+      - {claim: C042, relation: shows_observation, endpoint: survey-reported-receipt, place: delhi, period: "2024-12", setting: "Four central-Delhi construction sites", locator: Survey findings, limitation: register, qualifiers: [secondary_report], fingerprint: 797706d541bf}
     question: "Does help with registration lead to payment?"
     records_note: "The payment rule and the board's reported totals describe the scheme, not who in this group was paid [C040] [C043]."
     scope_note: "Delhi construction closures under GRAP. One small survey, reported second hand; not a citywide rate and not current legal advice."
@@ -36,3 +46,33 @@ decisions:
     cohort_note: "Define the group of affected migrant workers before help is offered, including people without active registration, and record eligibility separately. Counting only the workers who registered after help would hide the people it did not reach, so unresolved cases are counted separately."
     design_note: "Proposed design, not a finding: offer registration help at some sites first and at similar sites later during the same closure, and follow everyone up over the same period. A phased start does not delay anyone's existing access to payment. The question can be answered from aggregate counts, without collecting names, phone numbers or benefit identifiers."
     inverse_prompt: "What could registration support change?"
+
+  - decision_id: D002
+    kind: fleet_exposure
+    status: published
+    reviewed: "2026-12-22"
+    intervention_id: e-bus-fleet-renewal
+    lever_id: e-bus-fleet-renewal
+    edge_ids: [E11]
+    gap_ids: []                 # G13 asks about programme results across countries, not a route evaluation (relations.yml)
+    evidence_map_ids: []        # no evidence-map question covers fleet renewal
+    anchor: fleet-to-exposure
+    target_place: south-asia
+    target_period: "2025-2026"
+    evidence:
+      - {claim: C031, relation: cites_as_context, endpoint: in-vehicle-measurement, place: delhi, period: "c.2010", setting: "Inside auto-rickshaws during trips in traffic, compared with simultaneous outdoor readings", locator: Abstract, limitation: "Measured inside vehicles, not beside the road or over a work shift; no fleet change was studied.", fingerprint: e5c082c920d7}
+    stages:
+      - {endpoint: in-vehicle-measurement, state: observed}
+      - {endpoint: diesel-service-displaced, state: unknown}
+      - {endpoint: personal-exposure, state: unknown}
+      - {endpoint: evaluated-effect, state: unknown}
+    question: "Do people working along a bus route breathe less pollution when diesel buses are replaced?"
+    scope_note: "Bus routes in South Asian cities where diesel buses are replaced. The one measurement linked here comes from one city, was taken years before the fleet programmes on this page, and was taken inside vehicles rather than beside the road."
+    records_note: "These readings show that people riding in auto-rickshaws breathed more combustion particles than the simultaneous outdoor readings recorded. They were taken inside auto-rickshaws, not beside the road or over a work shift, and no fleet change was studied. Roadside vendors, traffic police, loaders and people waiting at bus stops were not measured."
+    open_question: "The records linked here do not tell us how much workers' exposure changed after a fleet replacement."
+    missing_note: "A bus order or an approved loan cannot show how many diesel trips ended: new buses can be added while old ones keep running or move to other routes. A street monitor alone cannot tell us what a worker breathed during a shift, because exposure depends on where people stand and for how long."
+    funding_note: "Measurement and equity work can be funded separately from buying vehicles. Funding that measurement is not evidence that fleet renewal lowers anyone's exposure."
+    proposed_check: "On routes where diesel buses are replaced and on similar routes where they are not, did the pollution that roadside workers breathe change after the switch?"
+    cohort_note: "Compare actual diesel and electric service kilometres, retirements and redeployments, route frequency, fares and access, before and after, on changed and similar unchanged routes. Record who could lose service or face higher fares."
+    design_note: "Proposed design, not a finding: measure the same pollutant at comparable times and places before and after the switch, beside the road and, separately, through voluntary and consented monitoring of shift exposure. Account for weather, background air, season, other traffic, how routes were chosen and spillover onto nearby roads, and state the comparison routes and the follow-up period. Even a careful comparison may still be confounded. The site holds no personal data from this work."
+    inverse_prompt: "What could replacing diesel buses change for roadside workers?"

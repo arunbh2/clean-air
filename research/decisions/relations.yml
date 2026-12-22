@@ -1,0 +1,92 @@
+# Typed relations and decision kinds for decision connections (read by research/analysis/decisions.py).
+# A relation is declared, never inferred: nothing is derived by chaining relations, and a navigation link or a
+# systems-map connection never asserts an effect. Each relation states its subject and object kinds, direction,
+# inverse wording, the decision kinds that may use it, required qualifiers, evidence basis and what invalidates it.
+version: "1.0"
+reviewed: "2026-12-22"
+relations:
+  - id: shows_observation
+    subject: decision
+    object: claim
+    direction: decision -> claim
+    wording: "shows this record as the observation it is about"
+    inverse: "is shown as an observation in"
+    allowed_kinds: [income_protection, fleet_exposure]
+    endpoint_must_be_observation: true
+    place_rule: within_target          # the record's place is the target place or inside it
+    period_rule: within_target         # the record's period overlaps the target period
+    requires: [endpoint, place, period, setting, locator, limitation, fingerprint]
+    basis: A dated, located, read claim whose passage was found and not partially reviewed.
+    invalidated_by: [claim text, status, evidence type, geography, period, sources, locator, passage state, review decision, source date or URL]
+  - id: cites_as_context
+    subject: decision
+    object: claim
+    direction: decision -> claim
+    wording: "cites this record as context"
+    inverse: "is cited as context in"
+    allowed_kinds: [income_protection, fleet_exposure]
+    endpoint_must_be_observation: false
+    place_rule: labelled_if_elsewhere  # another place is allowed only with its own visible label
+    period_rule: shown                 # the record's own period is kept with it
+    may_not_use_endpoints: [evaluated-effect]
+    requires: [endpoint, place, period, setting, locator, limitation, fingerprint]
+    basis: A read claim with a located passage, shown as background; it never establishes the decision's outcome.
+    invalidated_by: [claim text, status, evidence type, geography, period, sources, locator, passage state, review decision, source date or URL]
+  - id: cites_evaluation
+    subject: decision
+    object: claim
+    direction: decision -> claim
+    wording: "cites this study as an evaluation of the intervention"
+    inverse: "is cited as the evaluation of the intervention in"
+    allowed_kinds: [income_protection, fleet_exposure]
+    endpoint_must_be_observation: true
+    only_endpoints: [evaluated-effect]
+    place_rule: within_target
+    period_rule: within_target
+    requires: [endpoint, place, period, setting, locator, limitation, fingerprint, evaluates, comparator]
+    basis: An evaluation study of this intervention (evaluates equals the decision's intervention) with a comparator.
+    invalidated_by: [claim text, status, evidence type, geography, period, sources, locator, passage state, review decision, source date or URL]
+  - id: links_open_gap
+    subject: decision
+    object: gap
+    direction: decision -> gap
+    wording: "links to the open question it leaves"
+    inverse: "has a decision that points here"
+    allowed_kinds: [income_protection, fleet_exposure]
+    requires: [reviewed gap binding below]
+    basis: A reviewed binding between the intervention and the gap; a shared claim ID never creates one.
+    invalidated_by: [gap removed, binding removed]
+  - id: returns_via_lever
+    subject: lever
+    object: decision
+    direction: lever -> decision
+    wording: "links back to the decision (navigation only)"
+    inverse: "is reached from the lever page"
+    allowed_kinds: [income_protection, fleet_exposure]
+    requires: [lever targets each listed edge]
+    basis: Navigation. It asserts no effect; the map's connections and ratings are unchanged.
+    invalidated_by: [lever removed, edge no longer targeted]
+# Reviewed gap bindings (intervention -> gaps a decision on it may link to). G13 is deliberately absent for
+# e-bus-fleet-renewal: it asks about World Bank programme results across countries, not a route evaluation.
+gap_bindings:
+  registration-compensation: [G2]
+  e-bus-fleet-renewal: []
+decision_kinds:
+  income_protection:
+    records_endpoints: [survey-reported-receipt, confirmed-receipt]   # shown under the records heading; at least one required
+    record_relation: shows_observation
+    allowed_endpoints: [scheme-rule, agency-reported-registration, agency-reported-payment, survey-reported-receipt, confirmed-receipt, evaluated-effect, problem-context]
+    authored: [question, records_note, scope_note, open_question, funding_note, proposed_check, cohort_note, design_note, inverse_prompt]
+    cohort_must_include: "without active registration"
+    headings: {records: What the records show, open: What remains open, check: What a local team could check}
+    stage_labels: false
+    show_philanthropy_role: false
+  fleet_exposure:
+    records_endpoints: [in-vehicle-measurement, roadside-concentration, personal-exposure]
+    record_relation: cites_as_context
+    allowed_endpoints: [fleet-approval, vehicle-in-service, diesel-service-displaced, emissions-inventory, ambient-source-contribution, roadside-concentration, in-vehicle-measurement, personal-exposure, evaluated-effect, problem-context]
+    authored: [question, records_note, scope_note, open_question, missing_note, funding_note, proposed_check, cohort_note, design_note, inverse_prompt]
+    banned_words: ["payment", "paid", "receipt", "compensation", "registration", "registered"]
+    headings: {records: What was measured, open: What is missing, check: What a local team could check, funding: What funding could cover}
+    stage_labels: true
+    show_philanthropy_role: true
