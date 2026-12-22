@@ -9,7 +9,8 @@ One canonical record in `research/`. Everything public is generated from it by `
 | `data/claims.csv` | `claim_id` (Cnnn, append-only) | claim text, sources, locator, evidence type, place, period, status (`read`, `provisional`, `withdrawn`) |
 | `data/sources.csv` | `source_id` (Snnn, append-only) | title, publisher, dates, URL, type, access status |
 | `data/claim-passages.csv` | `claim_id` | passage-level verification state, excerpt, scores, date |
-| `data/passage-reviews.csv` | `claim_id` | reviewer decisions (located, partial, not_located) for claims the automated check missed, with notes |
+| `data/review-events.csv` | `event_id` | append-only history of passage reviews (one row per review event, bound to the claim text read; explicit `supersedes`). Rules in `docs/review-history.md`; changes only through `tools/review_events.py` |
+| `data/passage-reviews.csv` | `claim_id` | generated view: the effective review per claim (located, partial, not_located) with notes. Same columns as before; never edited by hand |
 | `data/verification.csv`, `data/source-checks.csv` | claim / source | earlier figure-level verification and reachability (kept) |
 | `data/corrections.csv` | `correction_id` (CRnnn) | what changed, earlier wording, reason, date |
 | `data/changelog.csv` | `change_id` | dated public changes (feed) |

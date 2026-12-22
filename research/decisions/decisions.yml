@@ -43,10 +43,10 @@ decisions:
     evidence:
       - {claim: C039, relation: cites_as_context, endpoint: scheme-rule, place: delhi-ncr, period: "2025", setting: "Supreme Court direction on construction closures under GRAP", locator: Body, limitation: register, fingerprint: 8af23f40e940}
       - {claim: C041, relation: cites_as_context, endpoint: agency-reported-registration, place: delhi, period: "2024-12", setting: "Welfare Board dashboard figures cited in an affidavit", locator: Body, limitation: register, qualifiers: [secondary_report], fingerprint: 8d64519ce0db}
-      - {claim: C040, relation: cites_as_context, endpoint: scheme-rule, place: delhi, period: "2024-2025", setting: "Delhi's announced payment and its eligibility condition", locator: "S017 para on Rs 8000 after the 25 Nov 2024 order; S019 minister's statement", limitation: register, fingerprint: 65de3c010195}
+      - {claim: C040, relation: cites_as_context, endpoint: scheme-rule, place: delhi, period: "2024-2025", setting: "Delhi's announced payment and its eligibility condition", locator: "S017 para on Rs 8000 after the 25 Nov 2024 order; S019 minister's statement", limitation: register, fingerprint: 65de3c010195, review_event: RV0017}
       - {claim: C043, relation: cites_as_context, endpoint: agency-reported-payment, place: delhi, period: "2026-11", setting: "Welfare Board statement and a union affidavit", locator: Body, limitation: register, fingerprint: 20b375d88c83}
       - {claim: C038, relation: cites_as_context, endpoint: scheme-rule, place: delhi-ncr, period: "2021-2025", setting: "GRAP construction restrictions and the order on financial assistance", locator: Body, limitation: register, fingerprint: 3a16c59b4121}
-      - {claim: C042, relation: shows_observation, endpoint: survey-reported-receipt, place: delhi, period: "2024-12", setting: "Four central-Delhi construction sites", locator: Survey findings, limitation: register, qualifiers: [secondary_report], fingerprint: 797706d541bf}
+      - {claim: C042, relation: shows_observation, endpoint: survey-reported-receipt, place: delhi, period: "2024-12", setting: "Four central-Delhi construction sites", locator: Survey findings, limitation: register, qualifiers: [secondary_report], fingerprint: 797706d541bf, review_event: RV0104}
     question: "Does help with registration lead to payment?"
     records_note: "The payment rule and the board's reported totals describe the scheme, not who in this group was paid [C040] [C043]."
     scope_note: "Delhi construction closures under GRAP. One small survey, reported second hand; not a citywide rate and not current legal advice."
@@ -78,7 +78,7 @@ decisions:
       kind:fleet_exposure: e99f9d37a3ae
       relation:cites_as_context: 72f90374647f
     evidence:
-      - {claim: C031, relation: cites_as_context, endpoint: in-vehicle-measurement, place: delhi, period: "c.2010", setting: "Inside auto-rickshaws during trips in traffic, compared with simultaneous outdoor readings", locator: Abstract, limitation: "Measured inside vehicles, not beside the road or over a work shift; no fleet change was studied.", fingerprint: e5c082c920d7}
+      - {claim: C031, relation: cites_as_context, endpoint: in-vehicle-measurement, place: delhi, period: "c.2010", setting: "Inside auto-rickshaws during trips in traffic, compared with simultaneous outdoor readings", locator: Abstract, limitation: "Measured inside vehicles, not beside the road or over a work shift; no fleet change was studied.", fingerprint: e5c082c920d7, review_event: RV0011}
     stages:
       - {endpoint: in-vehicle-measurement, state: observed}
       - {endpoint: diesel-service-displaced, state: unknown}

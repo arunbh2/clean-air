@@ -150,7 +150,8 @@ def _rebind(res, idx, cid, endpoint, relation, place, quals=None):
     p = os.path.join(res, "decisions", "decisions.yml"); doc = yaml.safe_load(open(p, encoding="utf-8"))
     doc["decisions"][idx]["evidence"].append({"claim": cid, "relation": relation, "endpoint": endpoint, "place": place, "period": c["period"],
         "setting": "fixture", "locator": R["reviews"].get(cid, {}).get("passage_pointer") or c["locator"], "limitation": "register",
-        "qualifiers": quals or [], "fingerprint": DEC.dep_fingerprint(c, R["passages"].get(cid, {}), R["reviews"].get(cid, {}), srcs)})
+        "qualifiers": quals or [], "fingerprint": DEC.dep_fingerprint(c, R["passages"].get(cid, {}), R["reviews"].get(cid, {}), srcs),
+        **({"review_event": R["review_heads"][cid]["event_id"]} if cid in R["review_heads"] else {})})
     with open(p, "w", encoding="utf-8") as fh: yaml.safe_dump(doc, fh, sort_keys=False, allow_unicode=True, width=120)
 
 
