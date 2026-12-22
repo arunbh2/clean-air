@@ -233,6 +233,12 @@ def render(path, template, title, description, section=None, crumbs=None, **ctx)
     if ctx.get("glossify", True) and "<main" in out:
         a, rest = out.split("<main", 1); mid, b = rest.split("</main>", 1)
         out = a + "<main" + glossify(mid, rel) + "</main>" + b
+    elif ctx.get("glossify_within") and "<main" in out:          # one region only (the glossary's worked comparisons)
+        a, rest = out.split("<main", 1); mid, b = rest.split("</main>", 1)
+        soup = BeautifulSoup(mid, "html.parser"); region = soup.find(id=ctx["glossify_within"])
+        if region is not None:
+            region.replace_with(BeautifulSoup(glossify(str(region), rel), "html.parser"))
+            out = a + "<main" + str(soup) + "</main>" + b
     full = os.path.join(DIST, path)
     os.makedirs(os.path.dirname(full), exist_ok=True)
     open(full, "w", encoding="utf-8").write(out)
@@ -260,7 +266,7 @@ for f in sorted(os.listdir(ex_dir)):
 # errata for dated exports (research/exports/errata.yml): shown beside each link; the dated files stay unchanged
 _err_path = os.path.join(ex_dir, "errata.yml")
 _err = yaml.safe_load(open(_err_path, encoding="utf-8")) if os.path.exists(_err_path) else {}
-ERRATA = {e["file"]: dict(e, note=_err.get("note", "")) for e in (_err or {}).get("errata") or [] if e.get("file") in exports}
+ERRATA = {e["file"]: dict(e, note=e.get("note") or _err.get("note", "")) for e in (_err or {}).get("errata") or [] if e.get("file") in exports}
 env.globals.update(ERRATA=ERRATA)
 
 # home
@@ -369,8 +375,22 @@ home_c = [("Clean Air", "index.html")]
 # Start here, glossary
 sfm, sbody = site_md("start.md")
 render("start/index.html", "simple.html", sfm["title"], sfm["summary"], None, home_c, body_html=md(sbody, "../", 0))
-render("crisis/glossary.html", "glossary.html", "Glossary", "Plain-language definitions of the terms used on this site.", "crisis",
-       home_c + [("The crisis", "crisis/index.html")], terms=sorted(glossary, key=lambda g: g["term"].lower()), glossify=False)
+# term classification (research/taxonomy/taxonomy.yml): glossary terms and decision record types on one page.
+# Inverse links come only from published decisions' validated bindings; a held decision leaves no trace here.
+import taxonomy as _taxonomy
+TAXONOMY = _taxonomy.load(RES, DECISIONS)
+TAXONOMY["roles"] = _taxonomy.ROLE
+TAXONOMY["group_label"] = {g["id"]: g["label"] for g in TAXONOMY["groups"]}
+for _e in TAXONOMY["entries"]:
+    _e["search"] = " ".join([_e["label"]] + _e["aliases"]).lower()
+_letters = {}
+for _e in TAXONOMY["entries"]:
+    if _e["visibility"] == "public": _letters.setdefault(_e["label"][0].upper() if _e["label"][0].isalpha() else "#", _e["anchor"])
+_QUALS = {q["id"]: q for q in (yaml.safe_load(open(os.path.join(RES, "decisions", "vocabulary.yml"), encoding="utf-8")) or {}).get("qualifiers") or []}
+env.filters["lower_first"] = lambda s: (s[:1].lower() + s[1:]) if s else s
+render("crisis/glossary.html", "glossary.html", "Glossary", "Plain-language meanings of the terms used on this site, the kinds of record a decision can cite, and worked comparisons of what each record can show.", "crisis",
+       home_c + [("The crisis", "crisis/index.html")], T=TAXONOMY, LETTERS=sorted(_letters.items(), key=lambda x: (x[0] == "#", x[0])),
+       QUALIFIERS=_QUALS, glossify=False, glossify_within="comparisons-region")
 # journeys
 for story in sorted(os.listdir(os.path.join(RES, "site-content", "stories"))):
     fm, body = site_md(os.path.join("stories", story))

@@ -15,6 +15,7 @@ Nothing is inferred: only declared bindings render, and no relation is derived b
 Deterministic rules only: semantic accuracy of authored prose still needs a person (see docs/decisions.md).
 
 CLI: python3 research/analysis/decisions.py --fingerprints   (current dependency fingerprints, for a reviewer)
+     python3 research/analysis/decisions.py --semantics      (current meaning locks, for a reviewer)
 """
 import csv, hashlib, json, os, re, sys
 
@@ -55,6 +56,47 @@ def dep_fingerprint(c, passage, review, sources):
            "review": [review.get("decision", ""), review.get("passage_pointer", "")],
            "sources": [[s.get("source_id", ""), s.get("pub_date", ""), s.get("url", ""), s.get("access_status", "")] for s in sources]}
     return fingerprint(json.dumps(dep, sort_keys=True, ensure_ascii=False))
+
+
+# Meaning locks (CA-02B). A reviewer records, per decision, a short hash of the meaning of every concept, relation,
+# qualifier and decision kind the decision uses. Only rule-bearing fields count; labels, aliases, glossary links,
+# key order, spacing, case and a final full stop do not, so a layout or alias edit holds nothing and a change of
+# meaning holds only the decisions that use the changed item. Builds never renew locks.
+SEM_FIELDS = {
+    "concept": ("definition", "includes", "excludes", "observation", "allowed_evidence_types", "requires", "forbids", "status"),
+    "relation": ("subject", "object", "direction", "allowed_kinds", "endpoint_must_be_observation", "place_rule", "period_rule",
+                 "requires", "only_endpoints", "may_not_use_endpoints"),
+    "qualifier": ("definition",),
+    "kind": ("records_endpoints", "record_relation", "allowed_endpoints", "banned_words", "cohort_must_include"),
+}
+
+
+def _sem_norm(v):
+    if isinstance(v, str): return re.sub(r"\s+", " ", v).strip().rstrip(".").lower()
+    if isinstance(v, (list, tuple)): return sorted(_sem_norm(x) for x in v)
+    return v
+
+
+def semantic_fingerprint(kind_of, rec):
+    return fingerprint(json.dumps({f: _sem_norm((rec or {}).get(f)) for f in SEM_FIELDS[kind_of]}, sort_keys=True, ensure_ascii=False))
+
+
+def semantic_uses(d, R):
+    """{ref: meaning hash} for everything this decision's rules depend on (kind, relations, endpoints, stages, qualifiers)."""
+    uses = {}
+    k = d.get("kind")
+    if k in R["kinds"]: uses[f"kind:{k}"] = semantic_fingerprint("kind", R["kinds"][k])
+    for b in d.get("evidence") or []:
+        rel, con = R["relations"].get(b.get("relation")), R["concepts"].get(b.get("endpoint"))
+        if rel: uses[f"relation:{rel['id']}"] = semantic_fingerprint("relation", rel)
+        if con: uses[f"concept:{con['id']}"] = semantic_fingerprint("concept", con)
+        qs = set(b.get("qualifiers") or []) | {q for q in ((rel or {}).get("requires") or []) + ((con or {}).get("requires") or []) + ((con or {}).get("forbids") or []) if q in R["qualifiers"]}
+        for q in qs:
+            if q in R["qualifiers"]: uses[f"qualifier:{q}"] = semantic_fingerprint("qualifier", R["qualifiers"][q])
+    for s in d.get("stages") or []:
+        con = R["concepts"].get(s.get("endpoint"))
+        if con: uses[f"concept:{con['id']}"] = semantic_fingerprint("concept", con)
+    return dict(sorted(uses.items()))
 
 
 def _split(s):
@@ -265,6 +307,15 @@ def load(res, cutoff_iso="2026-11-22"):
         for x in records:
             for s in x["sources"]:
                 if s["source_id"] not in [y["source_id"] for y in srcs]: srcs.append(s)
+        # meaning locks: a changed concept, relation, qualifier or kind holds only the decisions that use it
+        locks, uses = d.get("semantics") or {}, semantic_uses(d, R)
+        if not locks: bad("no reviewed meaning locks (semantics); print them with --semantics after review")
+        else:
+            for ref, h in uses.items():
+                if ref not in locks: bad(f"{ref} has no reviewed meaning lock")
+                elif locks[ref] != h: bad(f"meaning of {ref} changed since review (lock {locks[ref]} != {h})")
+            for ref in locks:
+                if ref not in uses: bad(f"semantics lists {ref}, which this decision does not use")
         rec = dict(d)
         rec.update(_kind=kind, _int=i, _lever=lv, _edges=[R["edges"][e] for e in d.get("edge_ids") or [] if e in R["edges"]],
                    _gaps=[R["gaps"][g] for g in d.get("gap_ids") or [] if g in R["gaps"]],
@@ -288,6 +339,15 @@ if __name__ == "__main__":
                 srcs = [R["sources"][s] for s in _split(c["source_ids"]) if s in R["sources"]]
                 fp = dep_fingerprint(c, R["passages"].get(c["claim_id"], {}), R["reviews"].get(c["claim_id"], {}), srcs)
                 print(d["decision_id"], c["claim_id"], fp, "(recorded)" if fp == b.get("fingerprint") else f"(recorded {b.get('fingerprint')})")
+        sys.exit(0)
+    if "--semantics" in sys.argv:
+        R = registers(res)
+        doc = yaml.safe_load(open(os.path.join(res, "decisions", "decisions.yml"), encoding="utf-8")) or {}
+        for d in doc.get("decisions") or []:
+            locks = d.get("semantics") or {}
+            print(f"{d['decision_id']}:\n  semantics:")
+            for ref, h in semantic_uses(d, R).items():
+                print(f"    {ref}: {h}" + ("" if locks.get(ref) == h else f"   # recorded {locks.get(ref)}"))
         sys.exit(0)
     ds, errs = load(res)
     for e in errs: print("ERROR", e)

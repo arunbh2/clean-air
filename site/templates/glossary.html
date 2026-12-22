@@ -1,14 +1,71 @@
 {% extends "base.html" %}
 {% block content %}
 <h1>Glossary</h1>
-<p class="finding">Plain-language meanings of the words used on this site. Underlined terms elsewhere link here.</p>
-<dl class="glossary">
-{% for g in terms %}
-<div class="gl-item" id="{{ g.slug }}">
-<dt>{{ g.term }}</dt>
-<dd><p>{{ g.plain }}</p>
-{% if g.analogy %}<p class="label-note"><strong>Think of it as:</strong> {{ g.analogy }}</p>{% endif %}
-{% if g.caution %}<p class="label-note"><strong>Careful:</strong> {{ g.caution }} {{ g.claim_ids|claims(rel)|safe }}</p>{% endif %}
+<p class="finding">What did the study measure?</p>
+<p>A monitor beside a road, a sensor inside a vehicle and a monitor worn through a shift can tell different stories. Find a term, see what it means and check how it was used.</p>
+<p class="label-note">Underlined terms elsewhere on the site link here. Terms marked "record type" are the kinds of record a decision on this site can cite, each with what it can and cannot show.</p>
+<nav class="gl-jump sans small" aria-label="On this page"><a href="#comparisons">Worked comparisons</a> · <a href="#topics">Browse by topic</a> · <a href="#a-z">All terms, A to Z</a></nav>
+
+{% if T.comparisons %}
+<div id="comparisons-region">
+<h2 id="comparisons">Worked comparisons</h2>
+{% for c in T.comparisons %}{% set d = c._decision %}
+<section class="gl-compare" id="{{ c.id }}" aria-labelledby="{{ c.id }}-h">
+<h3 id="{{ c.id }}-h">{{ c.question }}</h3>
+<p>{{ c.intro }}</p>
+<ol class="gl-rows">
+{% for r in c._rows %}{% set e = r.entry %}
+<li><p><strong><a href="#{{ e.anchor }}">{{ e.label }}</a></strong>: {{ e.plain }}</p>
+{% if r.bindings %}{% for x in r.bindings %}
+<p class="gl-record">{{ x.c.claim }} <a href="{{ rel }}evidence/claims.html#{{ x.claim_id }}">Claim {{ x.claim_id }}</a>.</p>
+<p class="label-note">What the linked decision does with it: {{ T.roles[x.relation] }}. Place and period: {{ x.place.label }}, {{ x.c.period }}.{% if x.elsewhere %} Context from {{ x.place.label }}, outside the decision's place.{% endif %}{% for q in x.b.qualifiers or [] %} {{ QUALIFIERS[q].label }}: {{ QUALIFIERS[q].definition|lower_first }}{% endfor %}{% if x.limitation %} Limitation: {{ x.limitation }}{% endif %}</p>
+{% endfor %}{% elif r.stage %}
+<p class="label-note"><strong>{{ r.stage.state_label }}</strong> in this decision.</p>
+{% else %}
+<p class="label-note"><strong>No record of this kind is linked to this decision.</strong></p>
+{% endif %}</li>
+{% endfor %}
+</ol>
+<p>{{ c.takeaway }}</p>
+<p class="label-note">Go to the decision: <a href="{{ rel }}{{ c._url }}">{{ d.question }}</a>{% for g in c.gap_ids %} · Open question: <a href="{{ rel }}evidence/gaps.html#{{ g }}">gap {{ g }}</a>{% endfor %}</p>
+</section>
+{% endfor %}
+</div>
+{% endif %}
+
+<h2 id="topics">Browse by topic</h2>
+{% for g in T.groups %}
+<h3 id="topic-{{ g.id }}">{{ g.label }}</h3>
+<p class="label-note">{{ g.question }}</p>
+<ul class="gl-topic sans small">{% for e in T.entries if e.group == g.id and e.visibility == "public" %}<li><a href="#{{ e.anchor }}">{{ e.label }}</a>{% if e.ns == "record" %} <span class="gl-tag">record type</span>{% endif %}</li>{% endfor %}</ul>
+{% endfor %}
+
+<h2 id="a-z">All terms, A to Z</h2>
+{% set pub = T.entries|selectattr("visibility", "equalto", "public")|list %}
+<nav class="gl-letters sans" aria-label="Terms by first letter">{% for l, first in LETTERS %}<a href="#{{ first }}">{{ l }}</a>{% endfor %}</nav>
+<form class="filters gl-filter" data-gl-filter="gl-list" role="search" hidden>
+<label>Find a term or another name for it<input type="search" data-q autocomplete="off" spellcheck="false"></label>
+<label>Topic<select data-f="group"><option value="">All topics</option>{% for g in T.groups %}<option value="{{ g.id }}">{{ g.label }}</option>{% endfor %}</select></label>
+<button type="button" class="btn" data-clear>Clear search</button>
+<p class="label-note" id="gl-list-count" aria-live="polite"></p>
+</form>
+<p class="label-note" id="gl-list-none" hidden>No term matches that search. Use "Clear search" to see every term.</p>
+<dl class="glossary" id="gl-list">
+{% for e in pub %}
+<div class="gl-item" id="{{ e.anchor }}" data-group="{{ e.group }}" data-search="{{ e.search }}">
+<dt>{{ e.label }}{% if e.ns == "record" %} <span class="gl-tag">record type</span>{% endif %}</dt>
+<dd><p>{{ e.plain }}</p>
+{% if e.aliases %}<p class="label-note"><strong>Also called:</strong> {{ e.aliases|join("; ") }}</p>{% endif %}
+{% if e.analogy %}<p class="label-note"><strong>Think of it as:</strong> {{ e.analogy }}</p>{% endif %}
+{% if e.caution %}<p class="label-note"><strong>Careful:</strong> {{ e.caution }} {{ e.claim_ids|join(";")|claims(rel)|safe }}</p>{% endif %}
+{% if e.includes %}<p class="label-note"><strong>Includes:</strong> {{ e.includes|join("; ") }}. <strong>Does not include:</strong> {{ e.excludes|join("; ") }}.</p>{% endif %}
+{% if e.not_same_as %}{% set n = T.by_ref[e.not_same_as] %}<p class="label-note"><strong>Not the same as:</strong> <a href="#{{ n.anchor }}">{{ n.label }}</a>.</p>{% endif %}
+{% if e.match %}{% set m = T.by_ref[e.match.target] %}<p class="label-note"><strong>Compared with the glossary term:</strong> this record type {{ T.match_types[e.match.type] }} <a href="#{{ m.anchor }}">{{ m.label }}</a>. {{ e.match.rationale }}</p>{% endif %}
+{% if e.matched_by %}<p class="label-note"><strong>Record types compared with this term:</strong> {% for mb in e.matched_by %}{% set r = T.by_ref[mb.ref] %}<a href="#{{ r.anchor }}">{{ r.label }}</a> ({{ T.match_types[mb.type] }} this term){% if not loop.last %}; {% endif %}{% endfor %}.</p>{% endif %}
+{% if e.broader %}<p class="label-note"><strong>A kind of:</strong> {% for b in e.broader %}<a href="#{{ T.by_ref[b].anchor }}">{{ T.by_ref[b].label }}</a>{% if not loop.last %}, {% endif %}{% endfor %}.</p>{% endif %}
+{% if e.related %}<p class="label-note"><strong>See also:</strong> {% for r in e.related %}<a href="#{{ T.by_ref[r].anchor }}">{{ T.by_ref[r].label }}</a>{% if not loop.last %}, {% endif %}{% endfor %}.</p>{% endif %}
+{% if e.used_in %}<p class="label-note"><strong>Used in:</strong> {% for u in e.used_in %}<a href="{{ rel }}{{ u.url }}">decision {{ u.decision_id }}</a>: {{ u.role }}{% if u.claim_id %} (<a href="{{ rel }}evidence/claims.html#{{ u.claim_id }}">claim {{ u.claim_id }}</a>){% endif %}{% if not loop.last %}; {% endif %}{% endfor %}.</p>{% endif %}
+<p class="label-note">Topic: <a href="#topic-{{ e.group }}">{{ T.group_label[e.group] }}</a></p>
 </dd></div>
 {% endfor %}
 </dl>

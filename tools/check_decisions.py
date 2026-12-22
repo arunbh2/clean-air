@@ -22,6 +22,7 @@ trace in any page, mirror, pack or corpus, and never removes another decision.
 
 These checks are structural. Whether authored prose is a fair reading of the evidence still needs a person.
 """
+import yaml
 import csv, glob, json, os, re, shutil, subprocess, sys, tempfile
 from urllib.parse import urldefrag
 
@@ -174,6 +175,16 @@ def _csv_edit(res, fname, key, kid, **kw):
         w = csv.DictWriter(fh, fieldnames=f, lineterminator="\n"); w.writeheader(); w.writerows(rows)
 
 
+def _yedit(res, rel_path, fn, sort=False):
+    """Edit a YAML register in the scratch copy (vocabulary.yml or relations.yml); sort=True rewrites its layout."""
+    p = os.path.join(res, "decisions", rel_path); doc = yaml.safe_load(open(p, encoding="utf-8")); fn(doc)
+    with open(p, "w", encoding="utf-8") as fh: yaml.safe_dump(doc, fh, sort_keys=sort, allow_unicode=True, width=60 if sort else 120)
+
+
+def _concept(doc, cid):
+    return next(c for c in doc["concepts"] if c["id"] == cid)
+
+
 def _place(res, pid, label, within, geo):
     import yaml
     p = os.path.join(res, "decisions", "vocabulary.yml"); v = yaml.safe_load(open(p, encoding="utf-8"))
@@ -219,7 +230,7 @@ DATA_CASES = [
     ("post-cutoff signal shown as evidence", 0, lambda r: _edit(r, records_note="See sig-85fa178ea7f6 for the latest [C040] [C043]."), "cites a signal"),
     ("cohort filters out initially unregistered workers", 0, lambda r: _edit(r, cohort_note="Count registered workers who received help and were paid."), "without active registration"),
     ("design not labelled as proposed", 0, lambda r: _edit(r, design_note="Offer help at some sites first."), "not labelled as proposed"),
-    ("one spokesperson treated as several federations", 0, lambda r: _bind(r, 0, "C102", **_ok_binding("C102", "cites_as_context", "problem-context", "india", "2023", "")), "not_located review"),
+    ("claim whose passage review is not_located", 0, lambda r: _bind(r, 0, "C046", **_ok_binding("C046", "cites_as_context", "problem-context", "delhi", "2025-09", "")), "not_located review"),
     ("plural attribution in authored text", 0, lambda r: _edit(r, records_note="Worker federations say boards rarely register workers [C040] [C043]."), "plural attribution"),
     ("lever does not target the edge", 0, lambda r: _edit(r, edge_ids=["E28", "E01"]), "does not target"),
     ("unrelated gap linked because IDs overlap", 0, lambda r: _edit(r, gap_ids=["G2", "G13"]), "no reviewed binding"),
@@ -241,6 +252,13 @@ DATA_CASES = [
     ("stale locator on the measurement", 1, lambda r: _bind(r, 1, "C031", locator="Body"), "differs from the register"),
     ("changed measurement claim", 1, lambda r: _csv_edit(r, "claims.csv", "claim_id", "C031", period="2011"), "changed since review"),
     ("broader programme gap linked as a route evaluation", 1, lambda r: _edit(r, 1, gap_ids=["G13"]), "no reviewed binding"),
+    # meaning locks: a changed meaning holds only the decisions that use the changed item
+    ("meaning of a bound record type changed (scheme rule)", 0, lambda r: _yedit(r, "vocabulary.yml", lambda v: _concept(v, "scheme-rule").update(definition="What a scheme says is paid to everyone affected.")), "meaning of concept:scheme-rule changed"),
+    ("admissible evidence widened for a fleet stage (personal exposure)", 1, lambda r: _yedit(r, "vocabulary.yml", lambda v: _concept(v, "personal-exposure")["allowed_evidence_types"].append("journalism")), "meaning of concept:personal-exposure changed"),
+    ("qualifier meaning changed (secondary report)", 0, lambda r: _yedit(r, "vocabulary.yml", lambda v: next(q for q in v["qualifiers"] if q["id"] == "secondary_report").update(definition="An independent confirmation.")), "meaning of qualifier:secondary_report changed"),
+    ("decision-kind rule changed (fleet banned words)", 1, lambda r: _yedit(r, "relations.yml", lambda v: v["decision_kinds"]["fleet_exposure"]["banned_words"].remove("paid")), "meaning of kind:fleet_exposure changed"),
+    ("record-type exclusion dropped (in-vehicle measurement)", 1, lambda r: _yedit(r, "vocabulary.yml", lambda v: _concept(v, "in-vehicle-measurement").update(excludes=[])), "meaning of concept:in-vehicle-measurement changed"),
+    ("meaning locks removed", 1, lambda r: _edit(r, 1, semantics={}), "no reviewed meaning locks"),
     ("effect implied without an evaluation", 1, lambda r: _edit(r, 1, open_question="Replacing diesel buses reduced roadside exposure."), "states an effect without an evaluation"),
 ]
 
@@ -269,6 +287,26 @@ def self_test():
         print(("ok   " if ok else "MISS ") + "held status: D002 not published, D001 unaffected" + ("" if ok else f"  {errs[:3]}")); fails += not ok
     finally:
         shutil.rmtree(tmp)
+    # meaning locks: layout, aliases, labels and wording case hold nothing; an unused concept's change holds nothing;
+    # a shared relation's change holds both decisions
+    for label, mutate, want_pub in [
+        ("layout, aliases, labels, case and a final full stop changed: both stay published", lambda r: (
+            _yedit(r, "vocabulary.yml", lambda v: [c.update(aliases=["x " + c["id"]], label=c["label"].upper()) for c in v["concepts"]]
+                   + [_concept(v, "scheme-rule").update(definition=_concept(v, "scheme-rule")["definition"].upper().rstrip(".") + "  ")], sort=True),
+            _yedit(r, "relations.yml", lambda v: [x.update(wording=x["wording"] + " (reworded)") for x in v["relations"]], sort=True)), [True, True]),
+        ("an unused record type's meaning changed (emissions inventory): both stay published", lambda r:
+            _yedit(r, "vocabulary.yml", lambda v: _concept(v, "emissions-inventory").update(definition="A share taken from an inventory.")), [True, True]),
+        ("a shared relation's rule changed (context binding): both held", lambda r:
+            _yedit(r, "relations.yml", lambda v: next(x for x in v["relations"] if x["id"] == "cites_as_context").update(place_rule="within_target")), [False, False]),
+    ]:
+        tmp, res = _scratch(); total += 1
+        try:
+            mutate(res); ds, errs = DEC.load(res, CUTOFF)
+            got = [d["_published"] for d in ds]
+            ok = got == want_pub and (want_pub != [False, False] or all(any("relation:cites_as_context" in e for e in errs if e.startswith(d["decision_id"])) for d in ds))
+            print(("ok   " if ok else "MISS ") + label + ("" if ok else f"  got {got} {errs[:3]}")); fails += not ok
+        finally:
+            shutil.rmtree(tmp)
     # loader derives one source entry when two record observations share a source
     tmp, res = _scratch(); total += 1
     try:
