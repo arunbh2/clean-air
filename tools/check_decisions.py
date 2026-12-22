@@ -219,7 +219,7 @@ DATA_CASES = [
     ("post-cutoff signal shown as evidence", 0, lambda r: _edit(r, records_note="See sig-85fa178ea7f6 for the latest [C040] [C043]."), "cites a signal"),
     ("cohort filters out initially unregistered workers", 0, lambda r: _edit(r, cohort_note="Count registered workers who received help and were paid."), "without active registration"),
     ("design not labelled as proposed", 0, lambda r: _edit(r, design_note="Offer help at some sites first."), "not labelled as proposed"),
-    ("one spokesperson treated as several federations", 0, lambda r: _bind(r, 0, "C102", **_ok_binding("C102", "cites_as_context", "problem-context", "india", "2023", "")), "not_located review"),
+    ("claim whose passage review is not_located", 0, lambda r: _bind(r, 0, "C046", **_ok_binding("C046", "cites_as_context", "problem-context", "delhi", "2025-09", "")), "not_located review"),
     ("plural attribution in authored text", 0, lambda r: _edit(r, records_note="Worker federations say boards rarely register workers [C040] [C043]."), "plural attribution"),
     ("lever does not target the edge", 0, lambda r: _edit(r, edge_ids=["E28", "E01"]), "does not target"),
     ("unrelated gap linked because IDs overlap", 0, lambda r: _edit(r, gap_ids=["G2", "G13"]), "no reviewed binding"),

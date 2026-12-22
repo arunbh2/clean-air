@@ -43,8 +43,9 @@ def check(res, dist):
     note = (doc or {}).get("note", "")
     corr = {r["correction_id"]: r for r in csv.DictReader(open(os.path.join(res, "data", "corrections.csv"), encoding="utf-8"))}
     claims = {r["claim_id"]: r for r in csv.DictReader(open(os.path.join(res, "data", "claims.csv"), encoding="utf-8"))}
-    if re.search(r"\b(corrected|updated|fixed) (copy|file|version)\b|\bthis (copy|file) (was|has been) corrected\b", note, re.I):
-        errs.append("erratum note says the dated copy was corrected")
+    BAD = r"\b(corrected|updated|fixed) (copy|file|version)\b|\bthis (copy|file) (was|has been) corrected\b"
+    for nt in [note] + [e.get("note") or "" for e in errata.values()]:   # an entry's own note overrides the shared one
+        if re.search(BAD, nt, re.I): errs.append("erratum note says the dated copy was corrected"); break
     for f, e in errata.items():
         fp = os.path.join(ex, f)
         if not os.path.exists(fp): errs.append(f"{f}: listed in errata.yml but missing"); continue
@@ -69,6 +70,7 @@ def check(res, dist):
     if dist and os.path.isdir(dist):
         full = norm(open(os.path.join(dist, "llms-full.txt"), encoding="utf-8").read()) if os.path.exists(os.path.join(dist, "llms-full.txt")) else ""
         for f, e in errata.items():
+            enote = e.get("note") or note
             if not os.path.exists(os.path.join(dist, "downloads", f)): errs.append(f"{f}: not published in downloads/"); continue
             pages = [("support/downloads.html", True)] + ([("support/brief.html", True)] if "decision-brief" in f and f.endswith(".pdf") else [])
             for page, _ in pages:
@@ -83,8 +85,8 @@ def check(res, dist):
                     cp = os.path.join(dist, "about", "corrections.html")
                     if os.path.exists(cp) and f'id="{c}"' not in open(cp, encoding="utf-8").read(): errs.append(f"corrections page has no anchor {c}")
                 md = hp[:-5] + ".md"
-                if os.path.exists(md) and norm(note) not in norm(open(md, encoding="utf-8").read()): errs.append(f"{page[:-5]}.md: erratum missing from the Markdown mirror")
-            if norm(note) not in full: errs.append("llms-full.txt: erratum missing")
+                if os.path.exists(md) and norm(enote) not in norm(open(md, encoding="utf-8").read()): errs.append(f"{page[:-5]}.md: erratum missing from the Markdown mirror")
+            if norm(enote) not in full: errs.append("llms-full.txt: erratum missing")
         cat = os.path.join(dist, "downloads", "data", "catalogue.json")
         listed = {x["file"]: x for x in json.load(open(cat, encoding="utf-8")).get("export_errata", [])} if os.path.exists(cat) else {}
         for f, e in errata.items():

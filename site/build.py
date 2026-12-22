@@ -260,7 +260,7 @@ for f in sorted(os.listdir(ex_dir)):
 # errata for dated exports (research/exports/errata.yml): shown beside each link; the dated files stay unchanged
 _err_path = os.path.join(ex_dir, "errata.yml")
 _err = yaml.safe_load(open(_err_path, encoding="utf-8")) if os.path.exists(_err_path) else {}
-ERRATA = {e["file"]: dict(e, note=_err.get("note", "")) for e in (_err or {}).get("errata") or [] if e.get("file") in exports}
+ERRATA = {e["file"]: dict(e, note=e.get("note") or _err.get("note", "")) for e in (_err or {}).get("errata") or [] if e.get("file") in exports}
 env.globals.update(ERRATA=ERRATA)
 
 # home
