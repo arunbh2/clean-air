@@ -1,4 +1,4 @@
-{% extends "base.html" %}{% from "macros.html" import dl %}{% from "_signal.html" import sig_list %}
+{% extends "base.html" %}{% from "macros.html" import dl %}{% from "_decision.html" import decision_block %}{% from "_signal.html" import sig_list %}
 {% block content %}
 <h1>{{ i.intervention }}</h1>
 <p>{{ rec_badge(i.recommendation)|safe }} <span class="badge">Class {{ i.portfolio_class }}</span> <span class="label-note">{{ i.category }} · {{ i.approach }}</span></p>
@@ -19,6 +19,7 @@
 <h2>Evidence</h2>
 <dl class="kv"><dt>Problem exists</dt><dd>{{ badge(i.evidence_problem)|safe }}</dd><dt>Intervention works</dt><dd>{{ badge(i.evidence_intervention)|safe }}</dd><dt>Relevance to India</dt><dd>{{ i.india_relevance }}</dd></dl>
 <p class="measure">{{ i.evidence_reason }}</p>
+{% if DEC_BY_INT.get(i.int_id) %}{{ decision_block(DEC_BY_INT[i.int_id], rel, 3) }}{% endif %}
 <details class="evidence"><summary>Claims and sources</summary><p class="sans">{{ i.claim_ids|claims(rel)|safe }}</p>
 {% for e in emap %}<p class="sans"><strong>{{ e.question }}</strong> {{ badge(e.rating_intervention_works)|safe }}. {{ e.judgement }}</p>{% endfor %}</details>
 <h2>Operating requirements</h2>

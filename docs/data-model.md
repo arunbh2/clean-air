@@ -17,6 +17,7 @@ One canonical record in `research/`. Everything public is generated from it by `
 | `data/interventions.csv`, `evidence-map.csv`, `evidence-gaps.csv`, `community-impacts.csv`, `countries.csv`, ... | various | evidence, communities, places |
 | `site-content/*.md`, `site-content/questions/*.md`, `report/*.md` | file | narrative copy, worked questions, report |
 | `data-dictionary.csv` | dataset, column | descriptions used in the catalogue and JSON Schemas |
+| `decisions/decisions.yml` | `decision_id` (Dnnn) | editorial decision connections: stable IDs by role (problem, rule, reported payment, receipt, evaluated effect), gaps, edges, lever, and new authored wording only. Resolved by `analysis/decisions.py`; rules in `docs/decisions.md` |
 
 ## Derived fields (computed at build, never stored twice)
 

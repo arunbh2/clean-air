@@ -42,7 +42,7 @@ A classroom purifier does nothing for a child's parent who loses a week's wages 
 
 ## Ready to support
 
-**Making statutory compensation reach the workers it is meant for.** The duty to compensate construction workers idled by GRAP exists by Supreme Court order, and the money exists in welfare cess funds [C039][C101]. What fails is registration and renewal. Only 89,518 of 1.38 million workers ever registered in Delhi were active members in December 2024 [C041], and a site survey found 5 of 75 workers registered and none paid [C042]. Philanthropy can fund:
+**Making statutory compensation reach the workers it is meant for.** The duty to compensate construction workers idled by GRAP exists by Supreme Court order, and the money exists in welfare cess funds [C039][C101]. What fails is registration and renewal. Only 89,518 of 1.38 million workers ever registered in Delhi were active members in December 2024 [C041], and in a site survey of 75 workers, none of the five described as registered had received the ₹8,000 payment [C042]. Philanthropy can fund:
 
 - registration and renewal drives;
 - tracking of payment after each closure;

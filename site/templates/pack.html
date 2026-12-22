@@ -18,6 +18,10 @@
 {% if pk.uncertainties %}<ul>{% for u in pk.uncertainties %}<li>{{ u|md(rel)|safe }}</li>{% endfor %}</ul>{% else %}<p>No specific uncertainty is recorded beyond the caveats on each claim.</p>{% endif %}
 </section>
 
+{% if pk.decisions %}<section aria-labelledby="pk-dec" class="section-rule"><h2 id="pk-dec">Decision questions</h2>
+<ul>{% for d in pk.decisions %}<li><a href="{{ rel }}what-works/{{ d.intervention_id }}.html#{{ d.html_url.split('#')[1] }}">{{ d.question }}</a> {{ d.scope_note }} Records: {% for r in d.records %}{{ r.claim_id|claims(rel)|safe }}{% endfor %}. Open: {{ d.open_question }} <span class="sans small muted">Proposed check (not a finding): {{ d.editorial_next_steps.proposed_check }}</span></li>{% endfor %}</ul>
+</section>{% endif %}
+
 {% if pk.interventions %}<section aria-labelledby="pk-int" class="section-rule"><h2 id="pk-int">Responses and their evidence</h2>
 <div class="table-wrap"><table class="data"><caption>Two separate ratings: does the problem exist, and does the response improve outcomes?</caption>
 <thead><tr><th scope="col">Response</th><th scope="col">Problem exists</th><th scope="col">Response improves outcomes</th><th scope="col">Why</th><th scope="col">Recommendation</th></tr></thead>
