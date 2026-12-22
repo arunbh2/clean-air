@@ -150,7 +150,8 @@ def _rebind(res, idx, cid, endpoint, relation, place, quals=None):
     p = os.path.join(res, "decisions", "decisions.yml"); doc = yaml.safe_load(open(p, encoding="utf-8"))
     doc["decisions"][idx]["evidence"].append({"claim": cid, "relation": relation, "endpoint": endpoint, "place": place, "period": c["period"],
         "setting": "fixture", "locator": R["reviews"].get(cid, {}).get("passage_pointer") or c["locator"], "limitation": "register",
-        "qualifiers": quals or [], "fingerprint": DEC.dep_fingerprint(c, R["passages"].get(cid, {}), R["reviews"].get(cid, {}), srcs)})
+        "qualifiers": quals or [], "fingerprint": DEC.dep_fingerprint(c, R["passages"].get(cid, {}), R["reviews"].get(cid, {}), srcs),
+        **({"review_event": R["review_heads"][cid]["event_id"]} if cid in R["review_heads"] else {})})
     with open(p, "w", encoding="utf-8") as fh: yaml.safe_dump(doc, fh, sort_keys=False, allow_unicode=True, width=120)
 
 
@@ -224,6 +225,7 @@ def self_test():
     for label, mutate, want in [
         ("existing anchor lost", lambda d: _sub(d, PAGE, 'id="dose"', 'id="dose-x"'), "#dose lost"),
         ("caveat lost", lambda d: _sub(d, PAGE, "Rarely measured directly", "Measured"), "caveat lost for glossary:dose"),
+        ("inventory share caution lost", lambda d: _sub(d, PAGE, "This share alone cannot tell us", "This share can tell us"), "caveat lost for record:emissions-inventory"),
         ("broken in-page fragment", lambda d: _sub(d, PAGE, 'href="#dose"', 'href="#dosage"'), "#dosage"),
         ("internal term published", lambda d: _sub(d, PAGE, "</dl>", '<div id="record-problem-context"></div></dl>'), "record:problem-context is published"),
         ("superseded claim wording on an ordinary page", lambda d: _sub(d, "evidence/index.html", "</main>", "<p>Worker federations attribute low disbursement partly to welfare boards' weak enrolment and registration of workers.</p></main>"), "superseded wording of CR016"),

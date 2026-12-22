@@ -70,6 +70,10 @@ python3 research/analysis/decisions.py --fingerprints
 
 Copy the reviewed value into the binding and rebuild. Builds never renew fingerprints.
 
+## Review events
+
+A binding to a claim that has an effective passage review also records `review_event`, the review event (`research/data/review-events.csv`) it was checked against. A changed effective review holds the decision that cites it, even if the decision word and locator are unchanged. See `docs/review-history.md`. `python3 research/analysis/decisions.py --fingerprints` prints each binding's fingerprint and review event, and whether each is the one recorded.
+
 ## Meaning locks
 
 Each decision records `semantics`: a short hash of the meaning of every concept, relation, qualifier and decision kind it uses. Only rule-bearing fields count:

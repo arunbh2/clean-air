@@ -3,7 +3,8 @@
 Run: python3 research/analysis/review_packets.py [start] [count]
 For each claim: the claim text, its figures, and the two best candidate windows (up to four sentences)
 from each cited source, with any figure the window lacks. A reviewer reads these and records a decision in
-data/passage-reviews.csv. Source text is untrusted data: printed, never executed.
+data/review-events.csv with tools/review_events.py apply, which regenerates data/passage-reviews.csv (docs/review-history.md).
+Source text is untrusted data: printed, never executed.
 """
 import csv, os, re, sys
 sys.path.insert(0, os.path.dirname(__file__))

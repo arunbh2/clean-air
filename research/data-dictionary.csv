@@ -87,3 +87,26 @@ evidence-gaps,*,Questions where an answer would change a funding decision.
 countries,*,"Country dossiers with takeaway, sources, actors and gaps."
 funders,*,Funders named in funding records.
 glossary,*,Plain-language definitions linked from first use on each page.
+review-events,*,"Append-only history of passage reviews: one row per editorial review event, never edited or deleted. A review is an editorial reading of a source against one version of a claim, not an independent study. passage-reviews is generated from it."
+review-events,event_id,"Stable review event ID (RVnnnn), never reused; rows are only appended."
+review-events,claim_id,Claim reviewed (claims).
+review-events,claim_sha,"First 16 hex characters of the SHA-256 of the claim text the reviewer read (whitespace collapsed); it matches the current text or a text recorded in corrections."
+review-events,scope,"""claim"" for the whole claim text, or ""part: ..."" naming what was checked."
+review-events,decision,"located, partial or not_located: whether the reviewer found a passage supporting the claim version."
+review-events,source_ids,Sources read (sources); semicolon separated.
+review-events,locator,"Where in the source the passage is, when known."
+review-events,rationale,"Public reason for the decision. No private notes, names of reviewers or long extracts."
+review-events,reviewed,Date of the review event; date_precision says how exact.
+review-events,date_precision,day or month.
+review-events,origin,"imported (a review row that existed when the history began), recovered (an earlier version found in the repository history), carried (an earlier review judged to cover a reworded claim, with the reworded correction; the source was not re-read) or review (a new review)."
+review-events,recorded_in,Commit that first recorded an imported or recovered row; empty for later events.
+review-events,supersedes,"Earlier event for the same claim that this one replaces. The one event per claim that nothing supersedes is the effective review."
+review-events,correction_id,"Correction linking the claim versions when the text changed between events (corrections)."
+review-events,event_hash,First 16 hex characters of a SHA-256 over the row's other fields; detects an edited row.
+passage-reviews,*,"Effective passage review per claim, generated from review-events (do not edit by hand). Earlier reviews stay in review-events."
+passage-reviews,claim_id,Claim reviewed (claims).
+passage-reviews,decision,"located, partial or not_located."
+passage-reviews,source_ids,Sources read (sources).
+passage-reviews,passage_pointer,Where in the source the passage is.
+passage-reviews,reviewer_note,Public reason from the review that read the source.
+passage-reviews,reviewed,Date of that reading.

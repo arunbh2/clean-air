@@ -132,6 +132,12 @@ def registers(res):
     R["gap_bindings"] = rel.get("gap_bindings") or {}
     R["kinds"] = rel.get("decision_kinds") or {}
     R["vocab_version"] = voc.get("version", "")
+    # effective review events (CA-02C.1): each use of a reviewed claim cites the event it was checked against
+    import reviews as _rv
+    if os.path.exists(os.path.join(D, "review-events.csv")):
+        R["review_heads"], _, R["review_errors"] = _rv.resolve(res)
+    else:
+        R["review_heads"], R["review_errors"] = {}, []
     return R
 
 
@@ -257,6 +263,16 @@ def load(res, cutoff_iso="2026-11-22"):
             # locator from the register
             want_loc = rv.get("passage_pointer") or c.get("locator") or ""
             if b.get("locator") != want_loc: bad(f"{tag}: locator {b.get('locator')!r} differs from the register ({want_loc!r})")
+            # the review event this use was checked against: a changed effective review (scope, sources, locator or
+            # claim version) holds the use even when its decision text is unchanged; never updated on build
+            head = R["review_heads"].get(cid)
+            if head:
+                if not b.get("review_event"): bad(f"{tag}: cites no review event (effective review is {head['event_id']})")
+                elif b["review_event"] != head["event_id"]:
+                    bad(f"{tag}: review changed since this use was checked ({b['review_event']} -> {head['event_id']})")
+                for x in R["review_errors"]:
+                    if x.startswith(cid + ":"): bad(f"{tag}: {x}")
+            elif b.get("review_event"): bad(f"{tag}: cites review event {b['review_event']}, but {cid} has no effective review")
             # dependency fingerprint (never renewed on build)
             fp = dep_fingerprint(c, p, rv, srcs)
             if b.get("fingerprint") != fp: bad(f"{tag}: changed since review (fingerprint {b.get('fingerprint')} != {fp})")
@@ -338,7 +354,9 @@ if __name__ == "__main__":
                 if not c: print(d["decision_id"], b.get("claim"), "unknown claim"); continue
                 srcs = [R["sources"][s] for s in _split(c["source_ids"]) if s in R["sources"]]
                 fp = dep_fingerprint(c, R["passages"].get(c["claim_id"], {}), R["reviews"].get(c["claim_id"], {}), srcs)
-                print(d["decision_id"], c["claim_id"], fp, "(recorded)" if fp == b.get("fingerprint") else f"(recorded {b.get('fingerprint')})")
+                hd = R["review_heads"].get(c["claim_id"], {}).get("event_id", "-")
+                print(d["decision_id"], c["claim_id"], fp, "(recorded)" if fp == b.get("fingerprint") else f"(recorded {b.get('fingerprint')})",
+                      "review", hd, "(cited)" if hd == (b.get("review_event") or "-") else f"(cited {b.get('review_event') or '-'})")
         sys.exit(0)
     if "--semantics" in sys.argv:
         R = registers(res)

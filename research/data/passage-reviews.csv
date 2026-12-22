@@ -16,7 +16,7 @@ C034,not_located,S014,,The 15% population and 200 million figures were not locat
 C036,located,S015,Body paragraph on 2021-2022 refills,"9.6% no refill, 11.3% one, 56.5% four or fewer; seven refills a year needed.",2026-11-23
 C037,not_located,S015,,Delhi and Jharkhand research on autonomy and access not located in the extracted text. Kept for review.,2026-11-23
 C040,located,S017;S019,S017 para on Rs 8000 after the 25 Nov 2024 order; S019 minister's statement,Rs 8000 after GRAP-4 (2024); Rs 10000 for 16 days of GRAP III; limited to registered workers.,2026-11-23
-C042,located,S017,Survey findings,75 workers interviewed; five registered; none received Rs 8000.,2026-11-23
+C042,located,S017,Survey findings,"Re-read 22 December 2026 after CR014. The Survey findings section reports 75 workers interviewed, five registered (four re-registered, one unable to register despite repeated attempts) and none of those five paid. The affidavit date (16 December 2024) and the central-Delhi sites are stated in the same article, which names four sites. The article does not report on the other 70 workers.",2026-12-22
 C044,not_located,S017;S016,,"This is the site's synthesis of C041 to C043, not a single source passage. Labelled for review rather than as a located passage.",2026-11-23
 C045,located,S020,Abstract,Productivity suffers with pollution shocks; heterogeneous across workers and tasks; managers reassign workers.,2026-11-23
 C046,not_located,S021,,Sample size 582 and the 9-in-10 versus 1-in-10 air-conditioner figures not located in the extracted text. Kept for review.,2026-11-23
@@ -76,27 +76,28 @@ C212,located,S150;S151,S150 21 October 2025 report; S151 3 September 2026 report
 C216,located,S174,Article body,"Winrock works with local partners through the USAID Reducing Pollution project on transport, open burning and other sources.",2026-11-23
 C217,not_located,S176,,"GEF project page content (IDs, dates, amounts) not present in the fetched text; the page appears to render with JavaScript. Kept for review.",2026-11-23
 C220,not_located,S178,,The soft-launch passage was not located in the fetched page text. Kept for review.,2026-11-23
-C224,located,S074,"Solutions section, household cooking","The page states: biomass-fueled stoves create both indoor and ambient air pollution.",2026-11-23
+C224,located,S074,"Solutions section, household cooking",The page states: biomass-fueled stoves create both indoor and ambient air pollution.,2026-11-23
 C226,located,S181,Abstract,"Complete mitigation of household sources: national population-weighted mean 38 µg/m³ versus 55.1 at the 2015 baseline, meeting the 40 µg/m³ standard on average; Delhi would remain out of attainment.",2026-11-23
 C231,located,S182,"Overview pp. xx-xxi (PDF 20-21), Figure 3 note","52% local; about 60% at most in Kathmandu Valley, Uttar Pradesh and Dhaka; Terai 68% from other countries; GAINS, 2020-24 averages.",2026-11-23
-C232,located,S182,"Ch. 2 p. 22 (PDF 74)","Kathmandu 63% local; Terai 68% from India, local about 20%; Bangladesh about 40% from India; Punjab (Pakistan) 45% local; Jharkhand 60-70% outside the state. Differs from the overview for some jurisdictions; disclosed.",2026-11-23
-C233,located,S182,"Overview p. xxi (PDF 21); Figure 4 note p. xxii","Five sectors in descending order; household cooking the only top-four source everywhere; average 33%; 2020-24.",2026-11-23
-C237,located,S182,"Ch. 2 Box 2.1 p. 19 (PDF 71)","Precursors SO2, NOx, NH3, VOCs; secondary 40-60% of PM2.5 mass; travel hundreds of kilometres.",2026-11-23
-C239,located,S182,"Overview p. xxiii (PDF 23)","4I framework definitions with examples for each I.",2026-11-23
-C241,located,S182,"Overview pp. xxvi-xxvii (PDF 26-27)","124 million households lack clean cooking; listed demand and supply barriers; Ujjwala success with refill-cost and supply limits.",2026-11-23
-C242,located,S182,"Overview p. xxvii (PDF 27)","Measures 1-3 for clean cooking as listed.",2026-11-23
-C243,located,S182,"Ch. 3 Box 3.1 p. 38 (PDF 90)","TERI with BRLPS-Jeevika; women energy entrepreneurs; costs down more than 17%; VGF, MFI loans, carbon credits; lessons on gender relations.",2026-11-23
-C244,located,S182,"Ch. 4 Table 4.2 p. 59 (PDF 111)","Values read from Table 4.2 rows (fuel efficiency, PM2.5, upfront investment, payback).",2026-11-23
-C247,located,S182,"Ch. 4 Box 4.4 and Table 4.5 p. 65 (PDF 117)","22 km pipeline; 83% vs 65% efficiency; up to 40% fuel savings; 50-70% emissions mass reduction; 2015 and 2020 subsidy.",2026-11-23
-C248,located,S182,"Overview p. xlvii (PDF 47); Box 11.2 p. 240 (PDF 292)","318 plants; GPCB with EPIC, Yale, J-PAL; CEMS; cap 280 to 170 tonnes; 80% free and 20% auctioned; inconsistent results between overview and box.",2026-11-23
-C249,located,S183,Abstract,"Treatment plants reduced emissions by 20%-30% relative to control; abatement costs down an estimated 11%; permits covered emissions 99% of the time.",2026-11-23
-C250,located,S182,"Ch. 11 p. 240 (PDF 292)","ETS scope limited where MSMEs, farmers and households dominate, and for forest fires and crop burning.",2026-11-23
-C251,located,S182,"Overview p. xxxii (PDF 32) and p. xlvii (PDF 47)","Fossil fuel subsidies 1.2% of regional GDP, 9.8% with implicit; MBI revenue potential 1.3% of regional GDP by 2030.",2026-11-23
-C254,located,S182,"Ch. 8 Box 8.2 p. 174 (PDF 226)","Bangkok six clinics; masks; Chiang Mai clean air centers; village health volunteers; no outcome data reported.",2026-11-23
-C257,located,S182,"Ch. 1 pp. 6-7 (PDF 58-59), Figure 1.5","255 million students; 81% above 35 µg/m³; country shares as stated.",2026-11-23
-C266,located,S182,"Ch. 5 Box 5.1 p. 102 (PDF 154)","504 buses; PKR 670 million; drivers absorbed; lessons on informal operators, compensation and alternative employment.",2026-11-23
+C232,located,S182,Ch. 2 p. 22 (PDF 74),"Kathmandu 63% local; Terai 68% from India, local about 20%; Bangladesh about 40% from India; Punjab (Pakistan) 45% local; Jharkhand 60-70% outside the state. Differs from the overview for some jurisdictions; disclosed.",2026-11-23
+C233,located,S182,Overview p. xxi (PDF 21); Figure 4 note p. xxii,Five sectors in descending order; household cooking the only top-four source everywhere; average 33%; 2020-24.,2026-11-23
+C237,located,S182,Ch. 2 Box 2.1 p. 19 (PDF 71),"Precursors SO2, NOx, NH3, VOCs; secondary 40-60% of PM2.5 mass; travel hundreds of kilometres.",2026-11-23
+C239,located,S182,Overview p. xxiii (PDF 23),4I framework definitions with examples for each I.,2026-11-23
+C241,located,S182,Overview pp. xxvi-xxvii (PDF 26-27),124 million households lack clean cooking; listed demand and supply barriers; Ujjwala success with refill-cost and supply limits.,2026-11-23
+C242,located,S182,Overview p. xxvii (PDF 27),Measures 1-3 for clean cooking as listed.,2026-11-23
+C243,located,S182,Ch. 3 Box 3.1 p. 38 (PDF 90),"TERI with BRLPS-Jeevika; women energy entrepreneurs; costs down more than 17%; VGF, MFI loans, carbon credits; lessons on gender relations.",2026-11-23
+C244,located,S182,Ch. 4 Table 4.2 p. 59 (PDF 111),"Values read from Table 4.2 rows (fuel efficiency, PM2.5, upfront investment, payback).",2026-11-23
+C247,located,S182,Ch. 4 Box 4.4 and Table 4.5 p. 65 (PDF 117),22 km pipeline; 83% vs 65% efficiency; up to 40% fuel savings; 50-70% emissions mass reduction; 2015 and 2020 subsidy.,2026-11-23
+C248,located,S182,Overview p. xlvii (PDF 47); Box 11.2 p. 240 (PDF 292),"318 plants; GPCB with EPIC, Yale, J-PAL; CEMS; cap 280 to 170 tonnes; 80% free and 20% auctioned; inconsistent results between overview and box.",2026-11-23
+C249,located,S183,Abstract,Treatment plants reduced emissions by 20%-30% relative to control; abatement costs down an estimated 11%; permits covered emissions 99% of the time.,2026-11-23
+C250,located,S182,Ch. 11 p. 240 (PDF 292),"ETS scope limited where MSMEs, farmers and households dominate, and for forest fires and crop burning.",2026-11-23
+C251,located,S182,Overview p. xxxii (PDF 32) and p. xlvii (PDF 47),"Fossil fuel subsidies 1.2% of regional GDP, 9.8% with implicit; MBI revenue potential 1.3% of regional GDP by 2030.",2026-11-23
+C254,located,S182,Ch. 8 Box 8.2 p. 174 (PDF 226),Bangkok six clinics; masks; Chiang Mai clean air centers; village health volunteers; no outcome data reported.,2026-11-23
+C257,located,S182,"Ch. 1 pp. 6-7 (PDF 58-59), Figure 1.5",255 million students; 81% above 35 µg/m³; country shares as stated.,2026-11-23
+C266,located,S182,Ch. 5 Box 5.1 p. 102 (PDF 154),"504 buses; PKR 670 million; drivers absorbed; lessons on informal operators, compensation and alternative employment.",2026-11-23
 C267,located,S182,Overview pp. xliv-xlv (PDF 44-45),"No competency frameworks, curricula or teacher training; three-pillar proposal; performance-based grants or accreditation for schools.",2026-11-23
 C286,located,S211,Project description,Passage read on 2026-11-30; page markup prevents automated sentence windowing. Passage: The objective of this study was to quantify the methane gas emission from the Amin Bazar and Matuail Landfills and differentiate it from the report published by GHGSat Inc. The primary goal of the project is to calculate landfill methane emissions using the First Order Decay Model (FODM).,2026-11-30
 C306,located,S214,Lead and section on manpower,Passage read on 2026-11-30; page markup prevents automated sentence windowing. Passage: A waste treatment plant in Barguna town constructed at a cost of Tk 16 crore under the LGSP project with World Bank funding has been lying inoperative for the last three years,2026-11-30
 C398,located,S266,Paragraphs 1-2,"Passage read on 2026-11-30; source is in Indonesian, so the English claim cannot be matched automatically; figures checked by the reviewer. Passage: Dari hasil razia uji emisi hari pertama tgl 1 September 2023, terdapat 66 kendaraan bermotor yang tidak lulus uji emisi dan dikenakan sanksi tilang ... denda paling banyak Rp 250 ribu untuk sepeda motor dan Rp 500 ribu untuk mobil.",2026-11-30
 C399,located,S267,Paragraphs 1-3,"Passage read on 2026-11-30; source is in Indonesian, so the English claim cannot be matched automatically; figures checked by the reviewer. Passage: Dalam pelaksanaan kampanye uji emisi hingga 6 Oktober, baru ada 1.120.670 kendaraan roda empat dan 119.729 kendaraan roda dua yang telah melakukan uji emisi. Sementara menurut data Badan Pusat Statistik (BPS), jumlah kendaraan roda empat di Jakarta mencapai 3,7 juta dan sepeda motor sebanyak 17,3 juta unit (data tahun 2022).",2026-11-30
+C424,located,S285,"Sections 3.1 and 3.1.2, pp. 1.3-1 to 1.3-3","Section 3.1 (p. 1.3-1) says emission factors are often applied to activity data to develop emission estimates; section 3.1.2 (p. 1.3-3) describes continuous monitors that measure emissions in a stack being used for inventories, and says emission factors are usually developed from direct source tests. Automated match fell just short (word overlap 0.47).",2026-12-22

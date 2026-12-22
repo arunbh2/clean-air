@@ -7,7 +7,7 @@
 {% if rows %}<div class="table-wrap"><table class="data"><caption>{{ rows|length }} recorded changes</caption>
 <thead><tr><th scope="col">Entry</th><th scope="col">Record</th><th scope="col">Change</th><th scope="col">Earlier wording</th><th scope="col">Current wording</th><th scope="col">Reason</th><th scope="col">Pages citing it</th></tr></thead>
 <tbody>{% for r in rows %}<tr id="{{ r.correction_id }}"><th scope="row">{{ r.correction_id }}<br><span class="muted">{{ r.date }}</span></th>
-<td>{% if r.record_type == 'claim' %}<a href="../evidence/claims.html#{{ r.record_id }}">{{ r.record_id }}</a>{% else %}{{ r.record_id }}{% endif %}</td>
+<td>{% if r.record_type == 'claim' %}<a href="../evidence/claims.html#{{ r.record_id }}">{{ r.record_id }}</a>{% elif r.record_type == 'glossary' %}<a href="../crisis/glossary.html#{{ r.record_id }}">{{ r.record_id }}</a>{% elif r.record_type == 'vocabulary' %}<a href="../crisis/glossary.html#record-{{ r.record_id }}">{{ r.record_id }}</a>{% else %}{{ r.record_id }}{% endif %}</td>
 <td>{{ r.change_type }}</td><td data-voice="verbatim">{{ r.old_text or 'Not retained' }}</td><td>{{ r.current }}</td><td>{{ r.reason }}{% if r.note %} {{ r.note }}{% endif %}</td>
 <td>{% if r.affected %}{{ r.affected|length }}: {% for p in r.affected[:6] %}<a href="../{{ p }}">{{ p }}</a>{% if not loop.last %}, {% endif %}{% endfor %}{% if r.affected|length > 6 %} and {{ r.affected|length - 6 }} more{% endif %}{% else %}Claim register only{% endif %}</td></tr>{% endfor %}</tbody>
 </table></div>{% else %}<p>No corrections have been recorded.</p>{% endif %}

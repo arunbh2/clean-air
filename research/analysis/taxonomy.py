@@ -89,7 +89,7 @@ def load(res, decisions=None):
             c = con[key]
             if t.get("aliases"): errs.append(f"{ref}: record-type aliases belong in vocabulary.yml, not taxonomy.yml")
             e = dict(ref=ref, ns=ns, key=key, anchor=f"record-{key}", label=c["label"], plain=c.get("definition", ""), analogy="",
-                     caution="", claim_ids=[], aliases=list(c.get("aliases") or []), related_raw=[],
+                     caution=c.get("caution", ""), claim_ids=[], aliases=list(c.get("aliases") or []), related_raw=[],
                      includes=list(c.get("includes") or []), excludes=list(c.get("excludes") or []), near_miss=c.get("near_miss") or "",
                      status=c.get("status"), glossary_slug=c.get("glossary_slug"))
         e.update(lang=t.get("lang", "en"), group=t.get("group"), facets=list(t.get("facets") or []), broader=list(t.get("broader") or []),
