@@ -357,7 +357,27 @@ for f in sorted(os.listdir(DATA)):
     open(os.path.join(DIST, "downloads", "schemas", f"{name}.schema.json"), "w", encoding="utf-8").write(json.dumps(schema, ensure_ascii=False, indent=1))
     datasets.append({"name": name, "description": schema["description"], "format": "text/csv", "url": f"{BASE_URL}downloads/data/{f}",
                      "schema": schema["$id"], "rows": len(rows), "columns": [{"name": c, "description": schema["properties"][c]["description"]} for c in cols]})
-for jname, jdesc in [("organisations-atlas.json", "Organisations, activity records, roles and funding links (public fields only)."),
+# term classification: public terms only, same meaning as the glossary page (research/taxonomy/taxonomy.yml)
+_tx = TAXONOMY
+_txe = [e for e in _tx["entries"] if e["visibility"] == "public"]
+tax_export = {"title": "Clean Air terms: glossary and decision record types", "version": _tx["version"], "research_cutoff": CUTOFF_ISO,
+              "html_url": f"{BASE_URL}crisis/glossary.html", "languages": ["en"],
+              "note": "Classification and navigation only. Match types: exact, narrower, broader, related (navigation only, not the same), "
+                      "unresolved (never a synonym). Used-in links come only from published decisions.",
+              "groups": [{"id": g["id"], "label": g["label"], "question": g["question"]} for g in _tx["groups"]],
+              "terms": [{"ref": e["ref"], "url": f"{BASE_URL}crisis/glossary.html#{e['anchor']}", "label": e["label"], "lang": e["lang"],
+                         "definition": e["plain"], "aliases": e["aliases"], "caution": e["caution"], "includes": e["includes"], "excludes": e["excludes"],
+                         "not_same_as": e["not_same_as"], "group": e["group"], "facets": e["facets"], "broader": e["broader"], "related": e["related"],
+                         "match": ({k: e["match"][k] for k in ("target", "type", "basis", "rationale")} if e.get("match") else None),
+                         "claim_ids": e["claim_ids"],
+                         "used_in": [{"decision_id": u["decision_id"], "url": BASE_URL + u["url"], "role": u["role"], "claim_id": u["claim_id"]} for u in e["used_in"]]}
+                        for e in _txe],
+              "comparisons": [{"id": c["id"], "question": c["question"], "url": f"{BASE_URL}crisis/glossary.html#{c['id']}", "decision_id": c["decision"],
+                               "decision_url": BASE_URL + c["_url"], "rows": [r["ref"] for r in c["_rows"]],
+                               "claims_shown": [x["claim_id"] for r in c["_rows"] for x in r["bindings"]]} for c in _tx["comparisons"]]}
+open(os.path.join(DIST, "downloads", "data", "taxonomy.json"), "w", encoding="utf-8").write(json.dumps(tax_export, ensure_ascii=False, indent=1))
+for jname, jdesc in [("taxonomy.json", "Glossary terms and the record types decisions cite: definitions, approved other names, topic, facets, typed matches and where each is used."),
+                     ("organisations-atlas.json", "Organisations, activity records, roles and funding links (public fields only)."),
                      ("claims.json", "Every claim with its sources, verification state, provenance class and corrections."),
                      ("signals.json", "Latest signals: indexed third-party publications and announcements found by the scheduled feed. Discovery records, not verified findings; no evidence ratings.")]:
     datasets.append({"name": jname[:-5], "description": jdesc, "format": "application/json", "url": f"{BASE_URL}downloads/data/{jname}"}

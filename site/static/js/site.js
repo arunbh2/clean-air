@@ -137,3 +137,36 @@ document.querySelectorAll('[data-print]').forEach(function (b) { b.addEventListe
   form.addEventListener('submit', function (e) { e.preventDefault(); });
   form.querySelector('[data-clear]').addEventListener('click', function () { q.value = ''; sels.forEach(function (s) { s.value = ''; }); apply(); q.focus(); });
 })();
+(function () {
+  // Glossary: progressive search over terms and their approved other names. Without JavaScript every term is listed.
+  var form = document.querySelector('[data-gl-filter]');
+  if (!form) return;
+  var id = form.getAttribute('data-gl-filter'), list = document.getElementById(id);
+  var items = Array.prototype.slice.call(list.children), q = form.querySelector('[data-q]'), sel = form.querySelector('select[data-f]');
+  var count = document.getElementById(id + '-count'), none = document.getElementById(id + '-none');
+  function key(s) { return (s || '').normalize('NFKC').toLowerCase().replace(/[µμ]/g, 'u').replace(/[^a-z0-9]+/g, ''); }
+  form.hidden = false;
+  function apply() {
+    var text = key(q.value), g = sel.value, shown = 0;
+    items.forEach(function (el) {
+      var ok = (!text || key(el.getAttribute('data-search')).indexOf(text) !== -1) && (!g || el.getAttribute('data-group') === g);
+      el.hidden = !ok; if (ok) shown++;
+    });
+    count.textContent = shown + ' of ' + items.length + ' terms shown';
+    none.hidden = shown !== 0;
+  }
+  function clear() { q.value = ''; sel.value = ''; apply(); }
+  function reveal() {
+    var h = decodeURIComponent(location.hash.slice(1)), t = h && document.getElementById(h);
+    if (t && t.closest && t.closest('#' + id) && t.closest('[hidden]')) { clear(); t.scrollIntoView(); }
+  }
+  form.addEventListener('input', apply); form.addEventListener('change', apply);
+  form.addEventListener('submit', function (e) { e.preventDefault(); });
+  form.querySelector('[data-clear]').addEventListener('click', function () { clear(); q.focus(); });
+  window.addEventListener('hashchange', reveal);
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (a) { var t = document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1))); if (t && t.hidden) clear(); }
+  });
+  apply(); reveal();
+})();

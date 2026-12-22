@@ -1,0 +1,210 @@
+# Clean Air term classification (taxonomy), version 1.0.
+#
+# One classification over two existing sources of meaning; it copies neither:
+#   glossary:<slug>  plain-language terms; text lives in research/data/glossary.csv
+#   record:<id>      record types used by decision connections; definitions and evidence rules live in
+#                    research/decisions/vocabulary.yml (the authority for endpoint constraints)
+# This file holds only what neither source holds: topic group, facets, search aliases for glossary terms (record
+# types keep theirs in vocabulary.yml), broader
+# concepts, typed matches between record types and glossary terms, explicit destinations and the worked
+# comparisons. Loader: research/analysis/taxonomy.py. Checks: tools/check_taxonomy.py. Rules: docs/taxonomy.md.
+#
+# Aliases are true synonyms or spelled-out forms only (search, never reasoning, never site-wide autolinks).
+# broader: the broader concept includes every case of this one (generic, not "part of").
+# match types (record type -> glossary term): exact | narrower | broader | related | unresolved.
+# reviewed_hash: both definitions as reviewed (python3 research/analysis/taxonomy.py --hashes); an edit to either
+#   definition fails the check until the match is re-read. exact also needs an equivalence_review.
+#   narrower: every case of the record type is a case of the glossary term, not the reverse.
+#   related: navigation only; it asserts no inclusion and no equivalence.
+#   unresolved: not yet decided; shown as "not yet reconciled", never used as a synonym.
+version: "1.0"
+reviewed: "2026-12-22"
+languages: [en]
+
+groups:
+  - id: pollutants
+    label: Pollutants, units and limits
+    question: What is in the air, and how is it counted?
+  - id: sources
+    label: Where pollution comes from
+    question: Who or what released it, and how do studies tell?
+  - id: breathing
+    label: What people breathe
+    question: Was it measured where people are, and for how long?
+  - id: evidence
+    label: Reading the evidence
+    question: Does the study show a cause, a pattern or a model result?
+  - id: responses
+    label: Rules and responses
+    question: What does the rule or programme say it will do?
+  - id: money
+    label: Money, payments and delivery
+    question: Was money approved, paid out, received, or turned into service?
+
+facets: [pollutant, activity-sector, source-technology, atmospheric-process, place-airshed, exposure-setting, people-work,
+         time-episode, measurement-method, consequence, intervention, delivery-conditions, organisation-role,
+         policy-authority, finance-payment-stage, evaluation-uncertainty]
+
+terms:
+  glossary:pm25: {group: pollutants, facets: [pollutant], aliases: [fine particles, fine particulate matter], broader: [glossary:pm10]}
+  glossary:pm10: {group: pollutants, facets: [pollutant]}
+  glossary:aqi: {group: pollutants, facets: [measurement-method, policy-authority], aliases: [air quality index]}
+  glossary:ugm3: {group: pollutants, facets: [measurement-method], aliases: [micrograms per cubic metre]}
+  glossary:who-guideline: {group: pollutants, facets: [policy-authority], aliases: [WHO guideline]}
+  glossary:interim-target: {group: pollutants, facets: [policy-authority]}
+  glossary:black-carbon: {group: pollutants, facets: [pollutant]}
+  glossary:secondary-particles: {group: pollutants, facets: [pollutant, atmospheric-process]}
+  glossary:ammonia-precursor: {group: pollutants, facets: [pollutant, activity-sector]}
+  glossary:emissions: {group: sources, facets: [source-technology]}
+  glossary:emission-inventory: {group: sources, facets: [measurement-method, source-technology], aliases: [emissions inventory]}
+  glossary:source-apportionment: {group: sources, facets: [measurement-method], broader: [glossary:source-attribution]}
+  glossary:source-attribution: {group: sources, facets: [measurement-method, place-airshed]}
+  glossary:airshed: {group: sources, facets: [place-airshed, atmospheric-process]}
+  glossary:transboundary: {group: sources, facets: [place-airshed, atmospheric-process], aliases: [cross-border pollution]}
+  glossary:fuel-stacking: {group: sources, facets: [activity-sector, delivery-conditions]}
+  glossary:exposure: {group: breathing, facets: [exposure-setting]}
+  glossary:dose: {group: breathing, facets: [exposure-setting, consequence]}
+  glossary:association: {group: evidence, facets: [evaluation-uncertainty], aliases: [correlation]}
+  glossary:causal-evidence: {group: evidence, facets: [evaluation-uncertainty]}
+  glossary:confidence-interval: {group: evidence, facets: [evaluation-uncertainty]}
+  glossary:modelled-estimate: {group: evidence, facets: [evaluation-uncertainty, measurement-method], aliases: [model estimate]}
+  glossary:daly: {group: evidence, facets: [consequence], aliases: [disability-adjusted life year]}
+  glossary:independent-evaluation: {group: evidence, facets: [evaluation-uncertainty]}
+  glossary:cost-effectiveness: {group: evidence, facets: [evaluation-uncertainty]}
+  glossary:grap: {group: responses, facets: [policy-authority, time-episode], aliases: [Graded Response Action Plan]}
+  glossary:ncap: {group: responses, facets: [policy-authority], aliases: [National Clean Air Programme]}
+  glossary:abatement: {group: responses, facets: [intervention]}
+  glossary:protection: {group: responses, facets: [intervention]}
+  glossary:four-is: {group: responses, facets: [delivery-conditions], aliases: [four Is]}
+  glossary:emissions-trading: {group: responses, facets: [intervention, policy-authority], aliases: [emissions trading scheme]}
+  glossary:mrv: {group: responses, facets: [measurement-method, delivery-conditions], aliases: ["measurement, reporting and verification"]}
+  glossary:grant: {group: money, facets: [finance-payment-stage]}
+  glossary:loan: {group: money, facets: [finance-payment-stage]}
+  glossary:concessional-finance: {group: money, facets: [finance-payment-stage], aliases: [concessional loan]}
+  glossary:board-approval: {group: money, facets: [finance-payment-stage]}
+  glossary:csr: {group: money, facets: [finance-payment-stage], aliases: [corporate social responsibility]}
+  glossary:results-based-finance: {group: money, facets: [finance-payment-stage]}
+
+  record:scheme-rule: {group: responses, facets: [policy-authority]}
+  record:agency-reported-registration: {group: money, facets: [finance-payment-stage, people-work]}
+  record:agency-reported-payment: {group: money, facets: [finance-payment-stage]}
+  record:survey-reported-receipt: {group: money, facets: [finance-payment-stage, people-work, measurement-method]}
+  record:confirmed-receipt: {group: money, facets: [finance-payment-stage, evaluation-uncertainty]}
+  record:fleet-approval:
+    group: money
+    facets: [finance-payment-stage, intervention]
+    match:
+      target: glossary:board-approval
+      type: related
+      reviewed_hash: f8880ba457f7   # both definitions reviewed 22 December 2026
+      basis: editorial
+      rationale: >-
+        A fleet approval can be a government decision or a lender's board decision; a board approval can be for
+        anything a development bank funds. The two overlap when a bank board approves a bus loan, and neither
+        definition includes the other.
+  record:vehicle-in-service: {group: money, facets: [delivery-conditions, intervention]}
+  record:diesel-service-displaced: {group: money, facets: [delivery-conditions]}
+  record:emissions-inventory:
+    group: sources
+    facets: [measurement-method]
+    match:
+      target: glossary:emission-inventory
+      type: related
+      reviewed_hash: 6015bb4a792d   # both definitions reviewed 22 December 2026
+      basis: editorial
+      rationale: >-
+        Same method under a singular and a plural spelling. The record type is a share of emissions taken from
+        an inventory, not the inventory itself, so the two are not treated as equivalent. Its definition repeats
+        the glossary wording; a narrower definition is proposed for owner review, not applied.
+  record:ambient-source-contribution:
+    group: sources
+    facets: [measurement-method]
+    match:
+      target: glossary:source-apportionment
+      type: related
+      reviewed_hash: ce5cf908d1c6   # both definitions reviewed 22 December 2026
+      basis: editorial
+      rationale: >-
+        Source apportionment is the procedure; an ambient source contribution is one result of it at given sites
+        and times. A result and the procedure used to estimate it are kept apart.
+  record:roadside-concentration:
+    group: breathing
+    facets: [exposure-setting, measurement-method]
+    match:
+      target: glossary:exposure
+      type: related
+      reviewed_hash: ffa1c3752e8b   # both definitions reviewed 22 December 2026
+      basis: IPCS 2004 (Microenvironment, printed page 103)
+      rationale: >-
+        A fixed roadside reading is a concentration in one place. It can feed an exposure estimate, combined with
+        where a person spends time, but it is not the person's exposure.
+  record:in-vehicle-measurement:
+    group: breathing
+    facets: [exposure-setting, measurement-method]
+    match:
+      target: glossary:exposure
+      type: related
+      reviewed_hash: 14d3b4c90001   # both definitions reviewed 22 December 2026
+      basis: IPCS 2004 (Microenvironment, printed page 103, lists an automobile as a microenvironment)
+      rationale: >-
+        A reading inside a vehicle describes one microenvironment during trips. It describes what people in that
+        vehicle breathed while inside it, not what people outside the vehicle breathed or a full day or shift.
+  record:personal-exposure:
+    group: breathing
+    facets: [exposure-setting, measurement-method, people-work]
+    match:
+      target: glossary:exposure
+      type: narrower
+      reviewed_hash: a2660e13af7f   # both definitions reviewed 22 December 2026
+      basis: IPCS 2004 (Exposure, printed page 12; inhalation exposure and personal monitors, printed page 104)
+      rationale: >-
+        Exposure is the amount of a pollutant reaching a person over a defined time, whether measured or estimated
+        by combining activity patterns with concentrations in places. This record type admits only measurement on
+        or near the person over time, so every case of it is a case of exposure, not the reverse. Dose, what is
+        taken up by the body, is a separate term.
+  record:evaluated-effect:
+    group: evidence
+    facets: [evaluation-uncertainty]
+    match:
+      target: glossary:independent-evaluation
+      type: related
+      reviewed_hash: 8dbdbcc357e1   # both definitions reviewed 22 December 2026
+      basis: editorial
+      rationale: >-
+        An evaluated effect is a result from a comparison with a stated comparator. Independence describes who
+        did the evaluation. An evaluation can be independent and weak, and an effect can be shown by the team that
+        ran the work; an independent evaluator does not by itself establish attribution.
+  record:problem-context: {group: evidence, facets: [evaluation-uncertainty], visibility: internal,
+                           internal_reason: "Editorial binding role, not a kind of measurement a reader looks up."}
+
+# Worked comparisons on the glossary page. Each one follows a published decision; it is not rendered when that
+# decision is held. Rows name concepts; what the decision's records show for each row is resolved from its
+# validated bindings and stages at build time, never typed here.
+comparisons:
+  - id: compare-payment
+    question: Did the payment reach the worker?
+    decision: D001
+    gap_ids: [G2]
+    intro: >-
+      Four different records can sit behind a sentence about compensation. A rule says what is owed, an agency
+      reports how many people are registered and how much it paid, and a survey asks workers what they received.
+      Only the last one says anything about receipt, and only for the people it asked.
+    rows: [record:scheme-rule, record:agency-reported-registration, record:agency-reported-payment, record:survey-reported-receipt, record:confirmed-receipt]
+    takeaway: >-
+      The survey record is a secondary report of a court affidavit. It describes non-receipt among the five
+      workers described as registered; the report does not say whether the others were paid. It is not a check
+      against payment records and not an evaluation of help with registration.
+    forbid: [bank confirmation, confirmed that, independently verified, evaluated assistance, none of the 75, all 75]
+  - id: compare-monitor
+    question: What did the monitor measure?
+    decision: D002
+    gap_ids: []
+    intro: >-
+      A monitor beside a road, a sensor inside a vehicle and a monitor worn through a shift can tell different
+      stories. Each answers a different question about the same street.
+    rows: [record:roadside-concentration, record:in-vehicle-measurement, record:personal-exposure, glossary:dose, record:diesel-service-displaced, record:evaluated-effect]
+    takeaway: >-
+      The one measurement linked here was taken inside moving auto-rickshaws in Delhi, years before the fleet
+      programmes. It describes that setting. It cannot say whether replacing diesel buses changed what a roadside
+      worker breathed over a shift, and it is not a measurement of dose.
+    forbid: [dose was measured, personal exposure was measured, workers' exposure fell, exposure fell, shift exposure was]
