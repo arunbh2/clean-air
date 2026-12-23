@@ -208,7 +208,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-16T06:00:54Z",
    "discovered_at": "2026-12-16T13:29:29Z",
-   "last_checked_at": "2026-12-23T08:49:41Z",
+   "last_checked_at": "2026-12-23T19:58:33Z",
    "countries": [
     "bangladesh"
    ],
@@ -292,7 +292,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-19T21:00:44Z",
    "discovered_at": "2026-12-20T08:13:52Z",
-   "last_checked_at": "2026-12-23T08:49:41Z",
+   "last_checked_at": "2026-12-23T19:58:33Z",
    "countries": [
     "india"
    ],
@@ -733,7 +733,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-18T08:19:36Z",
-   "last_checked_at": "2026-12-18T08:19:36Z",
+   "last_checked_at": "2026-12-23T19:58:33Z",
    "countries": [
     "india"
    ],
@@ -834,7 +834,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-18T08:19:36Z",
+   "last_checked_at": "2026-12-23T19:58:33Z",
    "countries": [
     "myanmar"
    ],
@@ -1089,7 +1089,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-21T08:57:41Z",
-   "last_checked_at": "2026-12-23T08:49:41Z",
+   "last_checked_at": "2026-12-23T19:58:33Z",
    "countries": [
     "indonesia"
    ],
@@ -1269,7 +1269,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-23T08:49:41Z",
-   "last_checked_at": "2026-12-23T08:49:41Z",
+   "last_checked_at": "2026-12-23T19:58:33Z",
    "countries": [
     "nepal"
    ],
@@ -2573,7 +2573,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-18T08:19:36Z",
+   "last_checked_at": "2026-12-23T19:58:33Z",
    "countries": [
     "indonesia",
     "singapore",
@@ -3022,7 +3022,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-22T07:04:34Z",
    "discovered_at": "2026-12-22T08:57:26Z",
-   "last_checked_at": "2026-12-23T08:49:41Z",
+   "last_checked_at": "2026-12-23T19:58:33Z",
    "countries": [
     "india"
    ],
@@ -3323,7 +3323,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-16T12:01:35Z",
    "discovered_at": "2026-12-16T13:29:29Z",
-   "last_checked_at": "2026-12-23T08:49:41Z",
+   "last_checked_at": "2026-12-23T19:58:33Z",
    "countries": [
     "thailand"
    ],
@@ -3715,7 +3715,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-16T12:03:10Z",
    "discovered_at": "2026-12-16T13:29:29Z",
-   "last_checked_at": "2026-12-23T08:49:41Z",
+   "last_checked_at": "2026-12-23T19:58:33Z",
    "countries": [
     "india"
    ],
@@ -4057,7 +4057,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-18T08:19:36Z",
+   "last_checked_at": "2026-12-23T19:58:33Z",
    "countries": [
     "india",
     "myanmar"
@@ -4212,7 +4212,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-21T10:03:08Z",
    "discovered_at": "2026-12-21T22:05:37Z",
-   "last_checked_at": "2026-12-23T08:49:41Z",
+   "last_checked_at": "2026-12-23T19:58:33Z",
    "countries": [
     "india"
    ],
@@ -4300,6 +4300,68 @@
    "feed_run_id": "run-20261219T075648Z"
   },
   {
+   "signal_id": "sig-6b637b788063",
+   "source_registry_id": "dawn",
+   "also_listed_by": [],
+   "canonical_url": "https://www.dawn.com/news/2053262/lahores-winter-smog-has-worsened-by-around-45pc-every-decade-since-2003-says-wwf-pakistan-report",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "Lahore’s winter smog has worsened by around 45pc every decade since 2003, says WWF-Pakistan report",
+   "language": "en",
+   "publisher": "Dawn (Pakistan)",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2026-12-23T14:02:33Z",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2026-12-23T19:58:33Z",
+   "last_checked_at": "2026-12-23T19:58:33Z",
+   "countries": [
+    "pakistan"
+   ],
+   "country_basis": "title names Pakistan",
+   "cross_border_region": false,
+   "ambiguous_places": [
+    "punjab"
+   ],
+   "subjects": [
+    "agriculture",
+    "dust-construction",
+    "exposure",
+    "kilns-industry",
+    "monitoring",
+    "transport"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "community-led-monitoring",
+    "continuous-emissions-monitoring",
+    "crop-residue-markets",
+    "e-bus-fleet-renewal",
+    "industrial-boiler-transition",
+    "kiln-transition",
+    "low-cost-sensors-action",
+    "residue-machinery",
+    "vehicle-inspection-maintenance"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (\\bsmog); title names Pakistan",
+   "content_flags": [],
+   "feed_run_id": "run-20261223T195833Z"
+  },
+  {
    "signal_id": "sig-6cef93dfd9da",
    "source_registry_id": "hei",
    "also_listed_by": [],
@@ -4381,7 +4443,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-22",
    "discovered_at": "2026-12-22T20:26:40Z",
-   "last_checked_at": "2026-12-23T08:49:41Z",
+   "last_checked_at": "2026-12-23T19:58:33Z",
    "countries": [
     "india"
    ],
@@ -4526,7 +4588,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-18T08:19:36Z",
-   "last_checked_at": "2026-12-23T08:49:41Z",
+   "last_checked_at": "2026-12-23T19:58:33Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -4618,7 +4680,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-10T16:53:45Z",
-   "last_checked_at": "2026-12-23T08:49:41Z",
+   "last_checked_at": "2026-12-23T19:58:33Z",
    "countries": [
     "india"
    ],
@@ -4661,7 +4723,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-23",
    "discovered_at": "2026-12-23T08:49:41Z",
-   "last_checked_at": "2026-12-23T08:49:41Z",
+   "last_checked_at": "2026-12-23T19:58:33Z",
    "countries": [
     "india"
    ],
@@ -4827,6 +4889,55 @@
    "inclusion_reason": "included: air-pollution term in title (black carbon); title names Nepal; names a region in scope (himalaya)",
    "content_flags": [],
    "feed_run_id": "run-20261123T114338Z"
+  },
+  {
+   "signal_id": "sig-7e9233cf81f0",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.54302/mausam.v78i1.7289",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.54302/mausam.v78i1.7289",
+   "title_original": "Spatial and temporal analysis of air quality index across the Mumbai metropolitan region in India during 2021-2024",
+   "language": "en",
+   "publisher": "India Meteorological Department",
+   "journal": "MAUSAM",
+   "publication_type_in_source": "journal-article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2026-12-23",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-23T10:02:31Z",
+   "discovered_at": "2026-12-23T19:58:33Z",
+   "last_checked_at": "2026-12-23T19:58:33Z",
+   "countries": [
+    "india"
+   ],
+   "country_basis": "title names India",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "exposure",
+    "governance"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "airshed-management-plans",
+    "independent-evaluation"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (\\baqi\\b|air quality index); title names India",
+   "content_flags": [],
+   "feed_run_id": "run-20261223T195833Z"
   },
   {
    "signal_id": "sig-8076af2ee6eb",
@@ -5422,7 +5533,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-23T08:49:41Z",
+   "last_checked_at": "2026-12-23T19:58:33Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -5949,7 +6060,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-18T08:19:36Z",
+   "last_checked_at": "2026-12-23T19:58:33Z",
    "countries": [],
    "country_basis": "names a region in scope (south asia)",
    "cross_border_region": true,
@@ -6047,7 +6158,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-14T17:28:54Z",
-   "last_checked_at": "2026-12-23T08:49:41Z",
+   "last_checked_at": "2026-12-23T19:58:33Z",
    "countries": [],
    "country_basis": "",
    "cross_border_region": false,
@@ -6528,7 +6639,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-23T08:49:41Z",
+   "last_checked_at": "2026-12-23T19:58:33Z",
    "countries": [
     "india"
    ],
@@ -7413,7 +7524,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-18",
    "discovered_at": "2026-12-18T08:19:36Z",
-   "last_checked_at": "2026-12-23T08:49:41Z",
+   "last_checked_at": "2026-12-23T19:58:33Z",
    "countries": [
     "bangladesh"
    ],
@@ -7760,7 +7871,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-17T01:59:45Z",
    "discovered_at": "2026-12-17T08:29:06Z",
-   "last_checked_at": "2026-12-23T08:49:41Z",
+   "last_checked_at": "2026-12-23T19:58:33Z",
    "countries": [
     "india",
     "pakistan"
@@ -7835,6 +7946,63 @@
    "inclusion_reason": "included: air-pollution term in title (air pollut); title names India",
    "content_flags": [],
    "feed_run_id": "run-20261123T114338Z"
+  },
+  {
+   "signal_id": "sig-e8a1651e3ed0",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.59256/ijire.20260706051",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.59256/ijire.20260706051",
+   "title_original": "Household Environmental Conditions, Indoor Air Pollution and Respiratory Health among Women and Children in an Urban Slum of Raipur, Chhattisgarh",
+   "language": "en",
+   "publisher": "Fifth Dimension Research Publications",
+   "journal": "International Journal of Innovative Research in Engineering",
+   "publication_type_in_source": "journal-article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2026-12-16",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-23T13:58:30Z",
+   "discovered_at": "2026-12-23T19:58:33Z",
+   "last_checked_at": "2026-12-23T19:58:33Z",
+   "countries": [
+    "india"
+   ],
+   "country_basis": "title names India",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "children-schools",
+    "clean-cooking",
+    "health",
+    "indoor-protection",
+    "justice"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "classroom-purifiers",
+    "clean-cooking-sustained",
+    "health-readiness",
+    "mass-masks",
+    "new-clean-air-shelters",
+    "night-shelter-filtration",
+    "school-education"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (air pollut); title names India",
+   "content_flags": [],
+   "feed_run_id": "run-20261223T195833Z"
   },
   {
    "signal_id": "sig-e8f83b1e76c7",
