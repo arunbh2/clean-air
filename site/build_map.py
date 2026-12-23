@@ -45,6 +45,19 @@ for e in SM_EDGES:
     e["_levers"] = lev_targets.get(e["edge_id"], [])
     e["_claims"] = [sm_claim(c) for c in split(e["claim_ids"]) if c in claims]
     e["_sentence"] = f"{f['label']} {DIR_LABEL[e['direction']]} {t['label'].lower()}"
+# What each citation establishes (CA-02C.2, research/systems-map/edge-evidence.csv). Public pages show only editorial
+# decisions; drafts appear only in a private preview build (CLEAN_AIR_EDGE_EVIDENCE_PREVIEW=1), marked as drafts.
+_EE_PREVIEW = os.environ.get("CLEAN_AIR_EDGE_EVIDENCE_PREVIEW") == "1"
+_EE_ROLE = {"observed-link": "Direct observation", "modelled-link": "Modelled estimate", "mechanism": "Mechanism",
+            "context": "Context", "node-only": "About one end of the link only"}
+_EE_SUP = {"qualifies": "narrows the link", "conflicts": "points against the link"}
+_ee_rows = list(csv.DictReader(open(os.path.join(SM, "edge-evidence.csv"), encoding="utf-8"))) if os.path.exists(os.path.join(SM, "edge-evidence.csv")) else []
+for e in SM_EDGES:
+    us = [u for u in _ee_rows if u["edge_id"] == e["edge_id"]]
+    shown = [u for u in us if u["assessment"] == "editorial" or (_EE_PREVIEW and u["assessment"] == "draft")]
+    e["_uses_shown"] = [{"claim_id": u["claim_id"], "role": _EE_ROLE.get(u["role"], u["role"]), "support": _EE_SUP.get(u["support"], ""),
+                         "shows": u["shows"], "limit": u["limit"], "draft": u["assessment"] == "draft"} for u in shown]
+    e["_uses_open"] = sum(1 for u in us if u not in shown)
 for n in SM_NODES:
     n["_out"] = [e for e in SM_EDGES if e["from"] == n["node_id"]]; n["_in"] = [e for e in SM_EDGES if e["to"] == n["node_id"]]
     n["_claims"] = [sm_claim(c) for c in split(n["claim_ids"]) if c in claims]

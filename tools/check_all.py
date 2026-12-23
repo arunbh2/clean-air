@@ -28,6 +28,8 @@ STEPS = [
     ("Format comparison fails on tampered JSON", T("tools", "test_formats.py") + ["--self-test"]),
     ("Systems map: graph, evidence, loops, levers, equivalence", T("tools", "check_systems_map.py")),
     ("Systems-map validator fails on bad fixture", T("tools", "check_systems_map.py") + ["--self-test"]),
+    ("Edge evidence: one use per link citation, roles, review events, fingerprints, fit, legacy list", T("tools", "check_edge_evidence.py") + [os.path.join(ROOT, "research"), os.path.join(ROOT, "site", "dist"), "--require-base"]),
+    ("Edge-evidence checks catch injected faults (pairs, roles, events, supersession, geography, conflicts, models, hypotheses)", T("tools", "check_edge_evidence.py") + ["--self-test"]),
     ("A Breath of Change: target wording, origins vs sectors, locators, funding, claim kinds", T("tools", "check_boc.py")),
     ("Report checks fail on injected faults (WHO target, funding, orphan claim, unit)", T("tools", "check_boc.py") + ["--self-test"]),
     ("Country x theme sections: cutoff, claims, ratings, pages, independent voice", T("tools", "check_themes.py")),
