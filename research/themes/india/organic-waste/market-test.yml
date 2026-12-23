@@ -15,7 +15,7 @@ answer: >-
 audience: "For a wholesale market manager, a worker cooperative, a municipal commissioner or a processor deciding whether to test a market route."
 print_note: "Prints as a one-page checklist with the field sheet."
 
-sequence_caption: "One tonne of market waste, followed three ways at once. Questions in the last column have no public answer in the records read."
+sequence_caption: "One tonne of market waste, followed three ways at once. We did not find answers to the questions in the last column in the sources reviewed."
 sequence:
   - step: "Separation at the stall"
     material: "Wet waste leaves the stall separated or mixed."
@@ -44,7 +44,7 @@ sequence:
   - step: "Rejects and residues"
     material: "Plastic, grit and unsold stock leave the site."
     cash: "Disposal costs someone money."
-    responsibility: "Not stated in any record read for this page."
+    responsibility: "We did not find this in the sources reviewed."
     claim_ids: []
     open_question: "Where do rejected loads go, and who pays for the trip?"
   - step: "Methane and air"
@@ -75,6 +75,16 @@ findings:
     limit: "A description of the process, not a record of contamination or rejected loads."
     next_question: "What share of loads is rejected, and where do they go?"
     decision: "Which acceptance threshold to write into a collection contract."
+  - id: indore-2022-buyers
+    title: "Indore, November 2022: the buyers as reported"
+    place: Indore
+    claim_ids: [C443, C440, C444]
+    basis: journalism-snapshot
+    scope: "One dated ground report nine months after the plant opened."
+    shows: "The plant was reported fuelling 146 city buses, and the regional gas supplier was taking the other half of the gas at a government-mandated price."
+    limit: "Reported buyers and prices, not settlement records. We did not find invoices, payment records or monthly volumes. Capacity is not output."
+    next_question: "How much gas did the bus company pay for each month, and how much did the gas supplier pay?"
+    decision: "Whether a planned anchor purchase turned into paid deliveries."
   - id: pune-fees
     title: "Pune: who pays the collectors"
     place: Pune
@@ -105,6 +115,16 @@ findings:
     limit: "A single snapshot. It does not show how long the stoppage lasted or where the waste went meanwhile."
     next_question: "Where did the market's waste go while the plant was idle?"
     decision: "Who carries outage risk when an operating contract ends."
+  - id: bowenpally-2025-visit
+    title: "Bowenpally, May 2025: a second outlet's visit"
+    place: "Hyderabad (Bowenpally)"
+    claim_ids: [C438, C439]
+    basis: journalism-snapshot
+    scope: "One site visit by a different newspaper three days after the first report."
+    shows: "Two people were running the plant with very little waste inside; the supervisor said more than a year of delayed bill payments led the contractor not to renew, and the market official said waste was going to the dump yard while a new tender waited for a decision."
+    limit: "Statements reported by one outlet. The payment delay is the supervisor's account, not a verified cause. The first report said fresh tenders had been floated; this one says the decision to call a tender was pending."
+    next_question: "What do the department's payment records show for the contractor's bills, and when was a new operator appointed?"
+    decision: "Whether late payment by the authority, rather than the technology, put the service at risk."
   - id: bowenpally-2026
     title: "Bowenpally, March 2026: running again"
     place: "Hyderabad (Bowenpally)"
@@ -209,8 +229,8 @@ routes:
     claim_ids: [C425, C426, C427, C429]
 
 demand_caption: "Before signing one buyer, ask several the same questions. Shared answers are what make a combined order possible."
-demand_example: "Indore's plant had a planned anchor buyer: the municipal corporation committed to purchase at least half of the gas for city buses, with the rest sold on the open market. Whether those purchases happened is not reported in the source read."
-demand_example_claims: [C429]
+demand_example: "Indore's plant had a planned anchor buyer: the municipal corporation committed to purchase at least half of the gas for city buses, with the rest sold on the open market. Nine months later a news report said the plant was fuelling 146 city buses and selling the rest to the regional gas supplier. We did not find invoices or payment records for either buyer."
+demand_example_claims: [C429, C443, C440]
 demand_questions:
   - "Which buyers use the same product specification?"
   - "Do their delivery windows and lot sizes match?"
@@ -270,12 +290,18 @@ air_claims: [C336]
 air_link: landfill-fire-burning-control
 
 field_sheet_label: "Proposed evidence requests"
-field_sheet_intro: "Six records to ask for from one generator and one processor. None of these records is public for the cases above."
+field_sheet_intro: "Six records to ask for from one generator and one processor. We did not find these records in the sources reviewed for the cases above."
 field_sheet:
   - "Weighbridge or gate records for one generator: tonnes collected and accepted, by day, for at least one season."
   - "The rejected-load log: date, weight, reason, and the destination of each rejected load."
   - "The signed service contract: fee, acceptance threshold, payment period, and who carries outage risk."
-  - "Proof of a repeat paid sale, such as two settled invoices to the same buyer, or a metered record of on-site use."
+  - question: "Was the output sold or used on site?"
+    alternatives:
+      - label: "If sold"
+        text: "For repeat sales, match two separate deliveries to the same buyer with invoices and payment records."
+      - label: "If used on site"
+        text: "Ask for a meter log. A meter reading alone cannot show that anyone paid."
+    note: "A saving on a bill is an avoided expense, not cash received. Estimate it only from the purchase it displaced and the tariff that purchase would have paid."
   - "Worker terms and net earnings: pay, hours, deductions and delayed payments, summarised without names."
   - "The methane baseline and treatment records: the earlier disposal route, operating days, and residue destinations."
 
@@ -284,3 +310,198 @@ return_links:
   people: "See how worker terms enter the market test: who pays for the last tonne?"
   measurement: "Use these indicators in the market test and its field sheet: who pays for the last tonne?"
 index_link: "Who pays for the last tonne? A market test for organic waste: three routes, a break-even calculation, the methane questions and a printable field sheet."
+
+# ---- OW-02: should a city renew this service? -------------------------------------------------------------------------
+# Entry on the Places page (the India evidence overview), reached from the home page's Places link.
+overview_entry:
+  question: "Renewing an organic waste service: what decides it when a plant stops or a buyer takes half?"
+  text: "One real market case, date by date, and one fictional stress test show who pays, which records to ask for and what would change the decision."
+  link: "Read the market test for India's organic waste"
+
+renewal:
+  question: "What decides a renewal?"
+  text: "When a plant stops or a buyer takes half, three questions decide it. Who carries the cost while it is down? Which records show what happened? What changes in the contract before it is signed again?"
+
+# One real case. Event date and publication date are kept apart. Never infer operation between dated reports.
+trace_place: "Bowenpally vegetable market, Hyderabad"
+trace_caption: "Each row is one dated statement. Event dates come from the source; publication dates come from the source register. Nothing here shows what happened between the rows."
+trace:
+  - event: "March 2020"
+    what: "Plant installed and in trial runs with 6 tonnes a day; the turnkey company to run operation and maintenance for one year, with six helpers and an operator."
+    claim_ids: [C434, C435]
+    basis: journalism-snapshot
+    cannot_show: "Whether the one-year term was extended, or on what terms."
+  - event: "February 2021"
+    what: "The operating company said the plant cost about Rs 1.5 lakh a month to run, with around eight employees; a staff member said it generated about 100 units of electricity."
+    claim_ids: [C436, C437]
+    basis: organisation-reported
+    cannot_show: "Audited costs, or a meter log. The 100 units differ from the 500 units reported in other statements."
+  - event: "April 2023 release"
+    what: "A government release quoted market officials: 7 to 10 tons of waste a day, about 500 units of electricity used on site, and an electricity bill cut by half."
+    claim_ids: [C425, C426]
+    basis: government-account
+    cannot_show: "Operating days, or the bills themselves. An avoided bill is not cash received."
+  - event: "April 2025"
+    what: "The operating contract expired, as reported in May 2025 by two newspapers."
+    claim_ids: [C427, C438]
+    basis: journalism-snapshot
+    cannot_show: "The contract itself, its value, or the date it was signed."
+  - event: "About mid-April to 19 May 2025"
+    what: "One newspaper reported the plant defunct for about a month, with fresh tenders floated."
+    claim_ids: [C427]
+    basis: journalism-snapshot
+    cannot_show: "How long the stoppage lasted. A second newspaper the same week said the tender decision was still pending."
+  - event: "21 May 2025"
+    what: "A second newspaper found two people running the plant with very little waste; the supervisor cited more than a year of delayed bill payments; waste was going to the dump yard."
+    claim_ids: [C438, C439]
+    basis: journalism-snapshot
+    cannot_show: "Whether the payment delay is the cause. It is one person's account, reported once."
+  - event: "March 2026"
+    what: "The market committee secretary said the plant, unused for the past few months, was operating again."
+    claim_ids: [C428]
+    basis: journalism-snapshot
+    same_outlet: "Same newspaper as the mid-May 2025 report, so not an independent confirmation."
+    cannot_show: "Who runs it now, on what contract, or how many days a month it runs."
+trace_not_found: "We looked for the operating tender and its award, a signed service order, an operations log, the department's payment records to the contractor, an account from the workers or a workers' organisation, and receipts for the digestate. We did not find any of them in the sources reviewed."
+trace_records:
+  - record: "The operating contract and the new award"
+    would_show: "Who carries downtime, the payment period and the remedy."
+    decision: "Renew only if the contract names a fallback destination and a payment period."
+  - record: "The department's payment record for the contractor's bills"
+    would_show: "Whether bills were paid late, and by how much."
+    decision: "If payment was late, fix the payment terms before blaming the plant."
+  - record: "The operating-day log since March 2026"
+    would_show: "Whether the restart lasted."
+    decision: "Renew on a record of operating days, not on one statement."
+  - record: "Monthly electricity bills before and after"
+    would_show: "The avoided expense, at the tariff the market would have paid."
+    decision: "Count the saving as avoided expense, separate from any cash received."
+  - record: "Dump-yard gate records during the stoppage"
+    would_show: "Where the waste went and how much."
+    decision: "Size the interim budget and the fallback destination."
+trace_contrast: "A clearly labelled comparison, not the same project: Indore's plant had a planned municipal purchase of at least half its gas. A ground report nine months after opening said the plant was fuelling 146 city buses and selling the rest to the regional gas supplier, and a bus operator said an 8 km detour to refuel cancelled the Rs 5 per kg discount. We did not find settlement records for either buyer."
+trace_contrast_claims: [C429, C443, C440, C442]
+
+# Fictional stress test. All quantities reuse the calculator example; nothing here describes a real place.
+stress:
+  caption: "A fictional stress test that reuses the worked example. Every number is invented."
+  whose: "These are the operator's monthly operating costs and receipts: labour of ₹80,000 and other operating costs of ₹65,000, against service fees and compost sales."
+  excluded: "Excluded: building the plant and recovering that cost, loan repayments, replacing equipment, tax, the value of unsold stock, and the city's own costs outside this contract."
+  transform: "Composting changes the material. Of 90 accepted tonnes, 18 leave as saleable compost. Most of the other 72 tonnes is water lost as vapour and carbon released as the material breaks down; some may leave as screened residue. This illustration does not split the 72 tonnes, and none of it is counted as disposal or as emissions without a measurement."
+  absorb: "Who absorbs the ₹36,000: the operator's reserves, a higher fee from the market, a public payment, or the workers through unpaid time? Holding wages fixed in this example is a scenario assumption. A wage cut is a transfer of the loss to workers, not an efficiency gain."
+  invoices_vs_stock: "Unsold compost is stock: it earns nothing this month and may or may not sell later. An unpaid invoice is money owed: the sale happened, the cash has not arrived. They call for different remedies."
+  first_mile:
+    caption: "Optional: where the first-mile costs sit inside the same ₹1,45,000. Nothing is added; these lines are part of labour and other costs."
+    crew_hours_route: 220
+    crew_hours_sorting: 80
+    crew_rate: 120
+    vehicle_fuel: 18000
+    reject_trips: 4
+    reject_trip_cost: 1000
+    safe_handling: 3000
+  cash:
+    caption: "One delayed-payment scenario for the month in which the buyer takes everything."
+    opening: 20000
+    opening_date: "1 March"
+    events:
+      - [ "10 March", "Compost buyer pays for 18 tonnes", receipt, 72000 ]
+      - [ "15 March", "Other operating costs paid", payment, 65000 ]
+    payday: "31 March"
+    wages: 80000
+    invoice_date: "31 March"
+    invoice_amount: 90000
+    invoice_paid: "30 May"
+    capital_note: "Capital recovery is in neither figure: it is a third question, about whether the plant can be replaced when it wears out."
+
+# When something goes wrong. 'Proposed' terms are questions for a contract, not law and not observed practice.
+failures_caption: "Five failure states. Each cell is a proposed arrangement unless it is marked as rule text or as reported at Bowenpally."
+failures:
+  - state: "Contaminated load"
+    responsible: "Proposed: the generator separates at source; the operator records any rejection."
+    pays: "Proposed: the generator pays for sorting time or the rejected-load trip, at an agreed rate."
+    record: "Rejected-load log: date, weight, reason, photograph and destination."
+    contest: "The generator and the collection crew, in writing within an agreed period."
+    before_renewal: "A written contamination limit, and the share of loads rejected over the last season."
+    basis_note: "Rule text: wholesale markets that meet a threshold are bulk waste generators. The duties that follow are not set out here."
+    claim_ids: [C430]
+  - state: "Plant downtime"
+    responsible: "Proposed: the operator under contract; the market as owner of the plant."
+    pays: "Proposed: an interim service budget held by the contracting authority pays for the fallback destination."
+    record: "Operating-day log, downtime notices and receipts from the fallback destination."
+    contest: "The operator, the market committee and the workers."
+    before_renewal: "A named fallback destination and budget, and a review well before the contract expires."
+    basis_note: "Reported at Bowenpally: the contract lapsed in April 2025 and waste went to the dump yard."
+    claim_ids: [C438, C439]
+  - state: "Buyer takes less"
+    responsible: "Proposed: the operator carries stock and price risk unless the contract shares it."
+    pays: "Proposed: the operator's reserve, or a minimum purchase written into the sale contract."
+    record: "Delivery notes, invoices, payments received and the stock register."
+    contest: "The buyer and the operator, against the agreed product specification."
+    before_renewal: "A second buyer or a minimum purchase, and a limit on stock held."
+    basis_note: "Illustrated in the fictional stress test."
+    claim_ids: []
+  - state: "Delayed municipal payment"
+    responsible: "Proposed: the paying authority."
+    pays: "Proposed: interest on late payment or an agreed working-capital line; wages paid on the due date regardless."
+    record: "Invoice dates, payment dates and bank receipts."
+    contest: "The operator, through the dispute route in the contract."
+    before_renewal: "A payment period and a remedy for late payment, written in."
+    basis_note: "Reported at Bowenpally: the plant supervisor told one newspaper that delayed bill payments led the contractor not to renew. That is his account, not a verified cause."
+    claim_ids: [C439]
+  - state: "Unsafe load"
+    responsible: "Proposed: the operator and the crew supervisor."
+    pays: "Proposed: the generator pays for safe disposal; a crew member who refuses the load keeps their pay."
+    record: "Refusal log and incident register, with the reason recorded at the gate."
+    contest: "The worker or their representative, through a named grievance route."
+    before_renewal: "A written right to refuse without loss of pay, and a review of incidents."
+    basis_note: "Proposed only; we did not find a record of this at the cases above."
+    claim_ids: []
+renewal_terms_caption: "Five terms to settle before a service is renewed. All are proposed."
+renewal_terms:
+  - [ "Fallback destination", "Where waste goes on days the plant does not run, named in advance." ]
+  - [ "Interim service budget", "Who holds it, and how much it covers per day of downtime." ]
+  - [ "Renewal trigger", "A review set months before expiry, so the service does not lapse." ]
+  - [ "Remedy", "What each party can claim when a term is broken, and from whom." ]
+  - [ "Restart authority", "Who authorises the plant to restart after downtime, and on what checks." ]
+second_city: "A second city copying the arrangement would need its own record of the waste it generates and how clean it is, a fallback destination, a paying authority that can pay on time, a buyer or on-site use for the output, and workers' terms agreed before the first load. A plant alone does not carry the arrangement across."
+
+# How a buyer becomes a repeat customer
+buyer_caption: "Eight steps from a first sale to a second paid order, with who carries the risk at each step under a typical arrangement."
+buyer_steps:
+  - [ "Product specification", "Agreed in writing: moisture, contaminants and particle size.", "Buyer and operator together" ]
+  - [ "Quality test", "Who tests each lot, and who pays for the test.", "Operator" ]
+  - [ "Aggregation", "Lots from several generators combined, or orders from several buyers combined.", "Whoever holds the combined lot" ]
+  - [ "Seasonal demand", "Farm demand follows the crop; compost made between seasons waits.", "Operator, unless the buyer commits early" ]
+  - [ "Delivered price", "The price after transport. A discount can disappear in the trip to collect.", "Buyer, for distance; operator, for price" ]
+  - [ "Rejection", "A lot refused at delivery for failing the specification.", "Operator" ]
+  - [ "Settlement", "Payment against the invoice, within the agreed period.", "Operator, as creditor" ]
+  - [ "Second order", "The second paid delivery to the same buyer: the record that shows demand.", "Shared" ]
+buyer_claims: [C442]
+grant_question: "Does a grant cover a temporary setup cost, such as a weighbridge or a first quality test, or a permanent operating deficit? If the deficit is permanent, who pays after the grant ends?"
+
+# Workers: what to compare, and what a worker representative can verify
+worker_rows_caption: "What to compare for workers, over the same season a year before and a year after, in groups of at least ten people and without names."
+worker_rows:
+  - [ "Take-home earnings per total hour", "Pay after work expenses such as travel and equipment, divided by all hours, including unpaid waiting and sorting time.", "Pay slips against the agreed rate" ]
+  - [ "Payment delays", "Days between the work and the pay.", "Dates on pay slips or transfers" ]
+  - [ "Injury risk", "Injuries and near misses per thousand hours worked.", "The incident register" ]
+  - [ "Recyclables income", "Income from recyclables lost when wet waste goes to a new route.", "Members' own sales records" ]
+  - [ "Displaced jobs", "People who did this work before and do not now.", "Membership lists before and after" ]
+  - [ "Worker voice", "Seats and votes in the body that signs the contract.", "Minutes of meetings" ]
+worker_gender: "Show results by gender only where each group has at least ten people."
+worker_grievance: "A named grievance route, a time limit for a written answer, and protection for whoever raises it."
+
+# Methane: trace one service, no number without a baseline
+methane_trace_caption: "Seven things to trace for one service before any methane claim. At Bowenpally the government release says the waste earlier went to landfills, and during the 2025 stoppage it was reported going to the dump yard. Neither is a measured baseline."
+methane_trace_claims: [C425, C439]
+methane_trace:
+  - "Prior destination: where the same waste went before, with a record."
+  - "Additional diversion: only waste that would otherwise reach a dumpsite counts."
+  - "Rejects: where rejected loads go."
+  - "Downtime: where waste goes on days the plant does not run."
+  - "Residues: where screened residue and unsold stock go."
+  - "Treatment emissions: what the process itself releases."
+  - "Leaks: gas lost from digesters, pipes and storage."
+methane_separate: "Methane, avoided burning, the air in the surrounding area, and what people breathe are four separate questions. A result on one says nothing about the others."
+map_links_caption: "Related links on the systems map. They describe a general mechanism and a global modelled estimate; none of them shows a change in any market's air or anyone's health."
+map_links: [E58, E61, E62]
