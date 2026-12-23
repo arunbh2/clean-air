@@ -215,6 +215,13 @@ for _c in TH_REG["countries"]:
             _e["answer"] = front(os.path.join(_e["_prose"], "index.md"))[0].get("answer", "")
             THEMES.append(_e)
 TH_BY_COUNTRY = OrderedDict((c, [e for e in THEMES if e["country"] == c]) for c in TH_REG["countries"])
+# Entry to a market test on the Places page (OW-02): an edition with market_test, market_test_links and an overview_entry
+MT_ENTRIES = []
+for _e in THEMES:
+    if _e.get("market_test") and _e.get("market_test_links"):
+        _m = yaml.safe_load(open(os.path.join(_e["_dir"], _e["market_test"]), encoding="utf-8"))
+        if _m.get("overview_entry"):
+            MT_ENTRIES.append(dict(_m["overview_entry"], href=f"{_e['country']}/{_e['theme']}/markets.html#{_m['anchor']}"))
 TH_DOSSIER = {c: ("places/index.html" if c == "india" else f"places/{c}.html") for c in TH_REG["countries"]}   # India's evidence sits under Places and its settings pages
 env.globals.update(THEMES=THEMES, TH_REG=TH_REG, TH_BY_COUNTRY=TH_BY_COUNTRY, TH_DOSSIER=TH_DOSSIER)
 exec(open(os.path.join(HERE, "signals_data.py"), encoding="utf-8").read())   # Latest Signals records for contextual lists (discovery only)
@@ -288,7 +295,7 @@ def section_page(key, extra_template=None, **ctx):
 
 section_page("crisis")
 section_page("people", "people.html", groups=groups)
-section_page("places", "places.html", settings=settings)
+section_page("places", "places.html", settings=settings, mt_entries=MT_ENTRIES)
 section_page("what-works", "works.html", ints=ints)
 section_page("support", "support.html", portfolios=portfolios, I_BY=I_BY, exports=exports)
 

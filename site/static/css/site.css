@@ -346,6 +346,9 @@ section:target{background:none}
 .mt-fields input[aria-invalid="true"]{ border:2px solid var(--ca-accent-dark); }
 .mt-out{ margin-top:.5rem; }
 .mt-entry a, .mt-return a{ font-family:var(--sans); }
+.mt-renew{ border-top:1px solid var(--ca-rule); padding-top:var(--pad-1); margin:1rem 0; max-width:var(--measure); }
+.mt-alt{ margin:.2rem 0 .3rem; padding-left:1.1rem; }
+.mt-firstmile summary{ font-family:var(--sans); cursor:pointer; }
 @media print{
   .mt-calc{ display:none !important; }
   .mt-finding, .mt-steps li, .mt-checklist{ break-inside:avoid; }

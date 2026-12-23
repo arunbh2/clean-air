@@ -14,6 +14,17 @@ Rules (each has a failing fixture in --self-test):
   calculator    the shared formula reproduces the synthetic test vectors in Python and in the browser script (via node when present)
   pages         anchor, heading, illustrative label, worked example, entry and return links, script scoped to one page, static fallback,
                 Markdown mirror carries the static content and no calculator controls
+  OW-02 rules (renewal decision):
+  field sheet   the output question splits sale and on-site use as labelled alternatives; metering is never offered as proof of payment;
+                an avoided expense is kept apart from cash received; absence is worded as "we did not find ... in the sources reviewed"
+  stress        the fictional stress test reconciles mass (no transformed tonnes counted as disposal or emissions), the balances, the
+                difference and the break-even fees; first-mile costs sit inside labour and other costs (no double counting); per accepted
+                tonne is undefined at zero acceptance; cash on payday keeps receipts apart from invoices; a wage cut is never an efficiency gain
+  trace         each dated row has claims, a basis and what it cannot show; a later row from an outlet already used declares it; no row
+                infers continuous operation or a cause
+  failures      five failure states, each cell marked proposed, rule text or reported; rule text cites a legal-text claim
+  methane+      no emission quantity in the service trace with an unknown baseline; map links exist and carry the no-local-health caution
+  entry         the Places page (one choice from home) links to the market test
 Usage: python3 tools/check_market_test.py [--self-test]
 """
 import copy, csv, os, re, shutil, subprocess, sys, tempfile
@@ -159,6 +170,111 @@ def check_record(res, c, t, ed, mt):
     if not any("unpaid" in x.lower() for x in calc.get("cautions", [])): errs.append(f"unpaid work: {tag} calculator cautions omit the zero-labour warning")
     ex = dict(calc.get("example_a", {}), L=0)
     if not any("unpaid" in n.lower() for n in MT.compute(ex).get("notes", [])): errs.append("unpaid work: the formula gives no warning when labour is zero")
+    errs += check_ow2(res, tag, mt, claims, sources)
+    return errs
+
+
+METER = re.compile(r"(?i)\bmeter")
+PAYWORD = re.compile(r"(?i)\b(sale|sold|paid|invoice|payment)")
+ABSENCE = re.compile(r"(?i)\b(none of these records is public|no public answer|not public|nowhere public|not stated in any record)\b")
+CONTINUOUS = re.compile(r"(?i)\b(continuous(ly)?|ever since|throughout|has (run|operated) since|without (a )?(break|interruption))\b")
+CAUSE = re.compile(r"(?i)\b(because|caused by|due to|as a result of|led to)\b")
+WAGE_GAIN = re.compile(r"(?i)\b(wage|pay)\s*cuts?\b[^.]*\befficien")
+HEALTHY = re.compile(r"(?i)\b(protects? health|saves? lives|improves? (local )?air|reduces? (asthma|illness))\b")
+OUTCOME = re.compile(r"(?i)(\d+(\.\d+)?\s*(%|per cent)|\b(rose|fell|increased|decreased|doubled|halved) (by|to)\b)")
+
+
+def check_ow2(res, tag, mt, claims, sources):
+    errs = []
+    edges = {r["edge_id"] for r in rd(os.path.join(res, "systems-map", "edges.csv"))}
+    # field sheet
+    fs = mt.get("field_sheet", [])
+    alts = [q for q in fs if isinstance(q, dict)]
+    if not alts: errs.append(f"field sheet: {tag} no question splits sale and on-site use into labelled alternatives")
+    for q in fs:
+        parts = [q] if isinstance(q, str) else [q.get("question", "")] + [a.get("text", "") for a in q.get("alternatives", [])]
+        for x in parts:
+            if METER.search(x) and PAYWORD.search(x) and "cannot show" not in x:
+                errs.append(f"field sheet: {tag} metering is offered as proof of a sale or payment: {x[:70]}")
+    for q in alts:
+        labels = " ".join(a.get("label", "") for a in q.get("alternatives", [])).lower()
+        if not ("sold" in labels and "site" in labels): errs.append(f"field sheet: {tag} alternatives are not labelled for sale and on-site use")
+        if not re.search(r"(?i)avoided expense.*not cash", q.get("note", "")): errs.append(f"field sheet: {tag} does not separate an avoided expense from cash received")
+    for lbl in ("field_sheet_intro", "sequence_caption", "trace_not_found"):
+        if ABSENCE.search(str(mt.get(lbl, ""))): errs.append(f"absence: {tag} {lbl} claims records are nowhere public; say we did not find them in the sources reviewed")
+    for s in mt.get("sequence", []):
+        if ABSENCE.search(str(s.get("responsibility", ""))): errs.append(f"absence: {tag} step {s.get('step')} claims a record does not exist")
+    # stress test
+    st = mt.get("stress")
+    if st:
+        r = MT.load_stress_from(mt)
+        m, rc, fm, cash = r["mass"], r["recon"], r["fm"], r["cash"]
+        if round(m["accepted"] + m["rejected"], 6) != m["collected"]: errs.append(f"stress: {tag} accepted and rejected do not add up to collected")
+        if round(m["transformed"] + m["saleable"], 6) != m["accepted"]: errs.append(f"stress: {tag} transformed and saleable tonnes do not add up to accepted")
+        if not re.search(r"(?i)(not|none of it is) counted as disposal or as emissions", st.get("transform", "")): errs.append(f"stress: {tag} transformed tonnes are not kept apart from disposal and emissions")
+        if round(rc["diff"], 2) != round(m["unsold_b"] * mt["calculator"]["example_a"]["p"], 2): errs.append(f"stress: {tag} the difference between the cases is not the unsold compost")
+        if not fm["fits"]: errs.append(f"stress: {tag} first-mile costs exceed labour or other costs (double counting)")
+        if r["fm_zero"]["per_accepted"] is not None: errs.append(f"stress: {tag} first-mile cost per accepted tonne is defined at zero acceptance")
+        if cash["shortfall"] != max(0, cash["wages"] - cash["available"]): errs.append(f"stress: {tag} cash shortfall does not follow from cash available and wages")
+        if any(k == "receipt" and "invoice" in w.lower() for _, w, k, _ in st["cash"]["events"]): errs.append(f"stress: {tag} an invoice is counted as a cash receipt")
+        if not (rc["bal_a"] > 0 and cash["shortfall"] > 0): errs.append(f"stress: {tag} the delayed-payment scenario no longer shows a surplus with a cash shortfall")
+        a_txt = st.get("absorb", "")
+        if WAGE_GAIN.search(a_txt) and "not an efficiency gain" not in a_txt: errs.append(f"stress: {tag} a wage cut is presented as an efficiency gain")
+        if "scenario assumption" not in a_txt: errs.append(f"stress: {tag} holding wages fixed is not labelled a scenario assumption")
+        if not st.get("excluded"): errs.append(f"stress: {tag} does not say what the balance excludes")
+    # trace
+    seen_pub = []
+    for row in mt.get("trace", []):
+        for k in ("event", "what", "claim_ids", "basis", "cannot_show"):
+            if not row.get(k): errs.append(f"trace: {tag} row {row.get('event')} lacks {k}")
+        if row.get("basis") not in BASES: errs.append(f"trace: {tag} row {row.get('event')} basis unknown")
+        w = row.get("what", "")
+        if CONTINUOUS.search(w): errs.append(f"trace: {tag} row {row.get('event')} infers continuous operation")
+        if CAUSE.search(w): errs.append(f"trace: {tag} row {row.get('event')} states a cause beyond the source")
+        ids = set(row.get("claim_ids", []))
+        pubs = {sources.get(s, {}).get("publisher", "") for x in ids for s in claims.get(x, {}).get("source_ids", "").split(";") if s}
+        for pub, prev_ids in seen_pub:
+            if pub in pubs and not (ids & prev_ids) and not row.get("same_outlet"):
+                errs.append(f"trace: {tag} row {row.get('event')} uses {pub} again without declaring the same outlet")
+        seen_pub += [(p, ids) for p in pubs]
+    # failures
+    if mt.get("failures"):
+        states = {f.get("state") for f in mt["failures"]}
+        for need in ("Contaminated load", "Plant downtime", "Buyer takes less", "Delayed municipal payment", "Unsafe load"):
+            if need not in states: errs.append(f"failures: {tag} lacks the failure state '{need}'")
+        for f in mt["failures"]:
+            for k in ("responsible", "pays", "record", "contest", "before_renewal", "basis_note"):
+                if not f.get(k): errs.append(f"failures: {tag} {f.get('state')} lacks {k}")
+            for k in ("responsible", "pays"):
+                if not str(f.get(k, "")).startswith("Proposed"): errs.append(f"failures: {tag} {f.get('state')} {k} is not marked as proposed")
+            if f.get("basis_note", "").startswith("Rule text"):
+                if not any(claims.get(x, {}).get("source_ids", "") == "S210" for x in f.get("claim_ids", [])):
+                    errs.append(f"failures: {tag} {f.get('state')} states rule text without a legal-text claim")
+            if f.get("basis_note", "").startswith("Reported") and not f.get("claim_ids"):
+                errs.append(f"failures: {tag} {f.get('state')} reports an observation without a claim")
+        if len(mt.get("renewal_terms", [])) < 5: errs.append(f"failures: {tag} renewal terms incomplete")
+    # buyer path and grant
+    if mt.get("buyer_steps"):
+        names = [s[0] for s in mt["buyer_steps"]]
+        for need in ("Product specification", "Quality test", "Delivered price", "Settlement", "Second order"):
+            if need not in names: errs.append(f"buyer: {tag} lacks the step '{need}'")
+        if not re.search(r"(?i)temporary.*permanent.*after the grant ends", mt.get("grant_question", "")): errs.append(f"buyer: {tag} grant question does not separate setup cost from deficit")
+    # workers
+    for row in mt.get("worker_rows", []):
+        if OUTCOME.search(" ".join(row)): errs.append(f"workers: {tag} worker measure states an outcome: {row[0]}")
+    # methane trace and map links
+    if mt.get("methane_baseline") == "unknown":
+        for x in mt.get("methane_trace", []) + [mt.get("methane_trace_caption", ""), mt.get("methane_separate", "")]:
+            if EMISSION.search(x): errs.append(f"baseline: {tag} methane trace carries an emission quantity with an unknown baseline")
+    for e in mt.get("map_links", []):
+        if e not in edges: errs.append(f"methane+: {tag} map link {e} does not exist")
+    if mt.get("map_links") and "none of them shows" not in mt.get("map_links_caption", ""): errs.append(f"methane+: {tag} map links lack the no-local-health caution")
+    for lbl in ("map_links_caption", "methane_separate", "methane_trace_caption"):
+        if HEALTHY.search(str(mt.get(lbl, ""))): errs.append(f"methane+: {tag} {lbl} implies a local health or air outcome")
+    # profitability wording in new text
+    for lbl in ("trace_contrast", "second_city", "grant_question"):
+        mm = PROFIT.search(str(mt.get(lbl, "")))
+        if mm: errs.append(f"unpaid work: {tag} {lbl} calls a route '{mm.group(0)}'")
     return errs
 
 
@@ -222,6 +338,15 @@ def check_pages(dist, c, t, ed, mt):
         if f'markets.html#{anchor}' not in page("index.html"): errs.append("pages: index.html has no entry link to the market test")
         for k in mt.get("return_links", {}):
             if f'markets.html#{anchor}' not in page(k + ".html"): errs.append(f"pages: {k}.html has no return link to the market test")
+    if mt.get("overview_entry") and ed.get("market_test_links"):
+        home = open(os.path.join(dist, "index.html"), encoding="utf-8").read() if os.path.exists(os.path.join(dist, "index.html")) else None
+        pl = open(os.path.join(dist, "places", "index.html"), encoding="utf-8").read() if os.path.exists(os.path.join(dist, "places", "index.html")) else ""
+        if home is not None and 'href="places/index.html"' not in home: errs.append("entry: the home page no longer links to Places")
+        if f"{c}/{t}/markets.html#{anchor}" not in pl: errs.append("entry: the Places page has no link to the market test (two choices from home)")
+    if mt.get("trace") and 'id="mt-trace"' not in mk: errs.append("pages: markets.html lacks the dated trace")
+    if mt.get("stress"):
+        for want in ("36,000", "53,000"):
+            if want not in mk: errs.append(f"pages: the stress test lacks {want}")
     md = page("markets.md")
     if md:
         if mt["heading"] not in md or "field sheet" not in md.lower(): errs.append("pages: markets.md mirror lacks the market test or its field sheet")
@@ -316,6 +441,29 @@ def self_test():
     fault("return link missing on cases", edit_dist=lambda d: open(os.path.join(d, "cases.html"), "w").write(open(os.path.join(d, "cases.html")).read().replace("markets.html#market-test", "markets.html")), expect="cases.html has no return link")
     fault("no static fallback (controls not hidden)", edit_dist=lambda d: open(os.path.join(d, "markets.html"), "w").write(open(os.path.join(d, "markets.html")).read().replace('hidden="" id="mt-calc"', 'id="mt-calc"')), expect="static fallback")
     fault("calculator controls in the Markdown mirror", edit_dist=lambda d: open(os.path.join(d, "markets.md"), "a").write("\nTry your own numbers\n"), expect="mirror carries calculator")
+    # OW-02 faults
+    def fs4(m): return next(q for q in m["field_sheet"] if isinstance(q, dict))
+    fault("field sheet conflates metering with payment (old wording)", lambda m: m["field_sheet"].__setitem__(3, "Proof of a repeat paid sale, such as two settled invoices to the same buyer, or a metered record of on-site use."), expect="field sheet:")
+    fault("field sheet: meter reading offered as proof of sale", lambda m: fs4(m)["alternatives"][1].update(text="A meter log proves the electricity was sold."), expect="metering is offered")
+    fault("field sheet: avoided expense merged with cash", lambda m: fs4(m).update(note="A lower bill counts as income."), expect="avoided expense")
+    fault("absence worded as nowhere public", lambda m: m.update(field_sheet_intro="None of these records is public for the cases above."), expect="absence:")
+    fault("transformed tonnes counted as emissions", lambda m: m["stress"].update(transform="The other 72 tonnes are lost as methane."), expect="stress:")
+    fault("first-mile costs double counted", lambda m: m["stress"]["first_mile"].update(crew_rate=400), expect="double counting")
+    fault("invoice counted as a cash receipt", lambda m: m["stress"]["cash"]["events"].append(["31 March", "City invoice for service fees", "receipt", 90000]), expect="invoice is counted")
+    fault("delayed settlement no longer short (invoice paid early)", lambda m: m["stress"]["cash"].update(opening=200000), expect="surplus with a cash shortfall")
+    fault("wage cut called an efficiency gain", lambda m: m["stress"].update(absorb="A wage cut is an efficiency gain that closes the gap."), expect="efficiency gain")
+    fault("trace infers continuous operation", lambda m: m["trace"][2].update(what=m["trace"][2]["what"] + " It has run continuously since."), expect="continuous operation")
+    fault("trace states a cause beyond the source", lambda m: m["trace"][5].update(what="The plant stopped because the department paid late."), expect="states a cause")
+    fault("trace reuses an outlet without saying so", lambda m: m["trace"][6].pop("same_outlet"), expect="without declaring the same outlet")
+    fault("failure row presents a term as law", lambda m: m["failures"][0].update(responsible="The law makes the generator pay."), expect="not marked as proposed")
+    fault("failure row missing a state", lambda m: m["failures"].pop(3), expect="Delayed municipal payment")
+    fault("rule text without a legal-text claim", lambda m: m["failures"][0].update(claim_ids=[]), expect="legal-text claim")
+    fault("no baseline yields a number (service trace)", lambda m: m["methane_trace"].append("The market avoids 40 t CH4 a month."), expect="baseline:")
+    fault("map links imply local health", lambda m: m.update(map_links_caption="These links show the service protects health."), expect="methane+:")
+    fault("map link to a missing edge", lambda m: m["map_links"].append("E999"), expect="does not exist")
+    fault("worker measure states an outcome", lambda m: m["worker_rows"][0].__setitem__(1, "Earnings rose by 20 per cent."), expect="workers:")
+    fault("grant question merges setup and deficit", lambda m: m.update(grant_question="Can a grant fund the plant?"), expect="grant question")
+    fault("Places entry missing", edit_dist=lambda d: open(os.path.join(os.path.dirname(os.path.dirname(d)), "index.html"), "w").write("<p>Places</p>"), expect="entry:")
     print(f"self-test: {sum(ok_all)}/{len(ok_all)} injected faults caught")
     return 0 if all(ok_all) else 1
 
