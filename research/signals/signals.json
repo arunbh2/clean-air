@@ -208,7 +208,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-16T06:00:54Z",
    "discovered_at": "2026-12-16T13:29:29Z",
-   "last_checked_at": "2026-12-22T20:26:40Z",
+   "last_checked_at": "2026-12-23T08:49:41Z",
    "countries": [
     "bangladesh"
    ],
@@ -292,7 +292,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-19T21:00:44Z",
    "discovered_at": "2026-12-20T08:13:52Z",
-   "last_checked_at": "2026-12-22T20:26:40Z",
+   "last_checked_at": "2026-12-23T08:49:41Z",
    "countries": [
     "india"
    ],
@@ -1089,7 +1089,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-21T08:57:41Z",
-   "last_checked_at": "2026-12-22T20:26:40Z",
+   "last_checked_at": "2026-12-23T08:49:41Z",
    "countries": [
     "indonesia"
    ],
@@ -1246,6 +1246,53 @@
    "inclusion_reason": "included: air-pollution term in title (\\bsmog); title names Thailand",
    "content_flags": [],
    "feed_run_id": "run-20261211T181350Z"
+  },
+  {
+   "signal_id": "sig-217822f7a6bc",
+   "source_registry_id": "kathmandu-post",
+   "also_listed_by": [],
+   "canonical_url": "https://kathmandupost.com/health/2026/12/23/could-air-pollution-be-adding-to-nepal-s-dementia-burden",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "Could air pollution be adding to Nepal’s dementia burden?",
+   "language": "en",
+   "publisher": "The Kathmandu Post",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2026-12-23",
+   "published_date_precision": "day",
+   "date_basis": "article address",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2026-12-23T08:49:41Z",
+   "last_checked_at": "2026-12-23T08:49:41Z",
+   "countries": [
+    "nepal"
+   ],
+   "country_basis": "title names Nepal",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "health"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "health-readiness"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (air pollut); title names Nepal",
+   "content_flags": [],
+   "feed_run_id": "run-20261223T084941Z"
   },
   {
    "signal_id": "sig-21ac48a5c25f",
@@ -2975,7 +3022,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-22T07:04:34Z",
    "discovered_at": "2026-12-22T08:57:26Z",
-   "last_checked_at": "2026-12-22T20:26:40Z",
+   "last_checked_at": "2026-12-23T08:49:41Z",
    "countries": [
     "india"
    ],
@@ -3276,7 +3323,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-16T12:01:35Z",
    "discovered_at": "2026-12-16T13:29:29Z",
-   "last_checked_at": "2026-12-22T20:26:40Z",
+   "last_checked_at": "2026-12-23T08:49:41Z",
    "countries": [
     "thailand"
    ],
@@ -3668,7 +3715,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-16T12:03:10Z",
    "discovered_at": "2026-12-16T13:29:29Z",
-   "last_checked_at": "2026-12-22T20:26:40Z",
+   "last_checked_at": "2026-12-23T08:49:41Z",
    "countries": [
     "india"
    ],
@@ -4165,7 +4212,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-21T10:03:08Z",
    "discovered_at": "2026-12-21T22:05:37Z",
-   "last_checked_at": "2026-12-22T20:26:40Z",
+   "last_checked_at": "2026-12-23T08:49:41Z",
    "countries": [
     "india"
    ],
@@ -4334,7 +4381,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-22",
    "discovered_at": "2026-12-22T20:26:40Z",
-   "last_checked_at": "2026-12-22T20:26:40Z",
+   "last_checked_at": "2026-12-23T08:49:41Z",
    "countries": [
     "india"
    ],
@@ -4479,7 +4526,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-18T08:19:36Z",
-   "last_checked_at": "2026-12-22T20:26:40Z",
+   "last_checked_at": "2026-12-23T08:49:41Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -4571,7 +4618,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-10T16:53:45Z",
-   "last_checked_at": "2026-12-22T20:26:40Z",
+   "last_checked_at": "2026-12-23T08:49:41Z",
    "countries": [
     "india"
    ],
@@ -4591,6 +4638,58 @@
    "inclusion_reason": "included: air-pollution term in title (ground-level ozone|ozone pollution); title names India",
    "content_flags": [],
    "feed_run_id": "run-20261210T165345Z"
+  },
+  {
+   "signal_id": "sig-783f12f669a5",
+   "source_registry_id": "europepmc",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.21203/rs.3.rs-12159500/v1",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.21203/rs.3.rs-12159500/v1",
+   "title_original": "Particulate Matter Pollution in a Coastal Industrial City and its Impact on Human Health based on Generalized Additive Model Analysis",
+   "language": "en",
+   "publisher": "Research Square",
+   "journal": "Research Square",
+   "publication_type_in_source": "Preprint",
+   "source_type": "preprint",
+   "provenance_kind": "preprint",
+   "is_preprint": true,
+   "published_at": "2026-12-22",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-23",
+   "discovered_at": "2026-12-23T08:49:41Z",
+   "last_checked_at": "2026-12-23T08:49:41Z",
+   "countries": [
+    "india"
+   ],
+   "country_basis": "summary names India",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "exposure",
+    "health",
+    "kilns-industry"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "continuous-emissions-monitoring",
+    "health-readiness",
+    "industrial-boiler-transition",
+    "kiln-transition"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (particulate); summary names India",
+   "content_flags": [],
+   "feed_run_id": "run-20261223T084941Z"
   },
   {
    "signal_id": "sig-7a63201d2aef",
@@ -5323,7 +5422,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-22T20:26:40Z",
+   "last_checked_at": "2026-12-23T08:49:41Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -5948,7 +6047,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-14T17:28:54Z",
-   "last_checked_at": "2026-12-22T20:26:40Z",
+   "last_checked_at": "2026-12-23T08:49:41Z",
    "countries": [],
    "country_basis": "",
    "cross_border_region": false,
@@ -6429,7 +6528,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-22T20:26:40Z",
+   "last_checked_at": "2026-12-23T08:49:41Z",
    "countries": [
     "india"
    ],
@@ -7314,7 +7413,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-18",
    "discovered_at": "2026-12-18T08:19:36Z",
-   "last_checked_at": "2026-12-22T20:26:40Z",
+   "last_checked_at": "2026-12-23T08:49:41Z",
    "countries": [
     "bangladesh"
    ],
@@ -7661,7 +7760,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-17T01:59:45Z",
    "discovered_at": "2026-12-17T08:29:06Z",
-   "last_checked_at": "2026-12-22T20:26:40Z",
+   "last_checked_at": "2026-12-23T08:49:41Z",
    "countries": [
     "india",
     "pakistan"
