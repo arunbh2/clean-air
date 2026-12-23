@@ -1,0 +1,87 @@
+# Edge evidence uses (CA-02C.2): what each citation on a systems-map link establishes.
+# Namespace: edge_evidence. The decision vocabulary (research/decisions/vocabulary.yml) types what a record measures for a
+# decision; its concepts do not fit links between map nodes, so these terms are kept separate and never mixed with it.
+# Read by research/analysis/edge_evidence.py. Every use is one row of edge-evidence.csv, keyed by (edge_id, claim_id).
+namespace: edge_evidence
+version: "1.0"
+reviewed: "2026-12-23"
+roles:
+  observed-link:
+    label: Direct observation of the link
+    definition: The record measured or documented both ends of this link together, in a stated place and period.
+    note: An observation shows that the link occurred or co-occurred. It does not by itself show cause; the design says how far it goes.
+  modelled-link:
+    label: Modelled estimate of the link
+    definition: A model, inventory or attribution method estimates the link or its size.
+    note: A model supports a modelled statement. Global models never establish a local change. Emission inventory shares are shares of emissions, not of the air.
+  mechanism:
+    label: Mechanism
+    definition: The record explains how one node acts on the other.
+    note: A mechanism supports a mechanism link. It cannot establish size, an observed local change or a programme effect.
+  context:
+    label: Context
+    definition: Background that helps a reader place the link, such as a rule, a definition or a planned study.
+    note: Context never establishes the link.
+  node-only:
+    label: About one node only
+    definition: The record describes one end of the link, not the connection between the two ends.
+    note: A claim about a node alone does not establish the link.
+  unassessed:
+    label: Not yet assessed
+    definition: No one has yet decided what this record establishes for this link.
+    note: Not assessed is not evidence against the link.
+support:
+  supports: The record, within its stated scope, is consistent with the link as written.
+  qualifies: The record narrows the link (place, period, group or size) or points to another explanation.
+  conflicts: The record is evidence against the link as written. A conflict triggers review even where another record supports the link.
+  unresolved: Not yet decided, or, for a context or node-only record, bearing on neither direction (the limit says which).
+assessment:
+  pending: Not assessed. Role unassessed, support unresolved, no review event or fingerprints.
+  draft: Prepared for the editor by a delegated assistant or contributor. Never an editorial decision and never counted as sufficient.
+  editorial: The editor's decision for this use. The only state that can count towards sufficiency.
+designs:
+  - source-apportionment   # measured samples attributed to sources (receptor or dispersion modelling)
+  - emission-inventory     # emissions estimated from activity data and emission factors
+  - dispersion-model
+  - global-model
+  - health-impact-model
+  - cross-sectional
+  - cohort
+  - randomised-trial
+  - survey
+  - document-review        # orders, circulars or official records reviewed
+  - single-case
+  - rule-text
+  - official-statement
+  - news-report
+  - assessment-report
+  - planned-study
+# Fit to the exact assertion: which roles can count towards a Strong or Moderate rating, by relation kind.
+# A modelled-link counts for a causal link only through source apportionment of measured samples, or when the link's own
+# mechanism text says it is modelled. One located passage is a screening minimum, never proof that the rating is right.
+fit:
+  causal: [observed-link, modelled-link:source-apportionment, modelled-link:explicit]
+  associative: [observed-link, modelled-link:explicit]
+  mechanism: [mechanism, observed-link]
+  reasoned_hypothesis: []
+# The material assertion of a link: a change to any of these fields flags every assessed use of the link for reassessment.
+# Rating wording, uncertainty, key flags and the list of other claims are not part of it.
+edge_assertion_fields: [from, to, mechanism, direction, relation_kind, geography]
+# Places inside a link's stated geography, used only to judge whether a use's place falls within the link (sufficiency).
+# A use's own place must still appear in its claim's geography (structural check), so this map never relabels a record.
+within:
+  Jashore: Bangladesh
+  Dhaka: Bangladesh
+  Sakhipur: Bangladesh
+  Faridpur: Bangladesh
+  Rural Bihar: Bihar
+  Bihar: India
+  Delhi: Delhi-NCR
+  Ghaziabad: Delhi-NCR
+  Delhi-NCR: India
+  Mumbai: India
+  Chennai: India
+  Jharkhand: India
+  Punjab: India
+  Lahore: Pakistan
+  Jakarta: Indonesia

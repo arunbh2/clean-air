@@ -1,0 +1,125 @@
+edge_id,claim_id,role,design,support,place,period,shows,limit,source_ids,locator,review_event,claim_fp,edge_fp,assessment,assessed_by,assessed
+E01,C028,unassessed,,unresolved,,,,,,,,,,pending,,
+E01,C029,unassessed,,unresolved,,,,,,,,,,pending,,
+E01,C133,unassessed,,unresolved,,,,,,,,,,pending,,
+E01,C149,unassessed,,unresolved,,,,,,,,,,pending,,
+E01,C235,unassessed,,unresolved,,,,,,,,,,pending,,
+E02,C014,unassessed,,unresolved,,,,,,,,,,pending,,
+E02,C025,unassessed,,unresolved,,,,,,,,,,pending,,
+E02,C065,unassessed,,unresolved,,,,,,,,,,pending,,
+E03,C148,modelled-link,source-apportionment,supports,Dhaka,c.2008-2012,Receptor modelling of measured samples attributes about 40 per cent of fine particles north of Dhaka to kiln clusters in the firing season.,Hot spots north of the city in the October-March season; the source says the results cannot be generalised to the whole city.,S105,"Summary page, source apportionment paragraphs",,58cfae4b49e8,489fc507fb9c,draft,"AI assistant (Claude), delegated by the editor; draft for editorial decision",2026-12-23
+E03,C059,context,news-report,qualifies,Bihar,2026,A news report says a Bihar sensor study lists brick kilns among sources that may add to rural pollution.,A hedged listing reported second hand; it gives no share and measures no link between kilns and air quality.,S030,Paragraphs on the AMRIT study,,d78d1c5029a8,489fc507fb9c,draft,"AI assistant (Claude), delegated by the editor; draft for editorial decision",2026-12-23
+E03,C238,unassessed,,unresolved,,,,,,,,,,pending,,
+E04,C066,unassessed,,unresolved,,,,,,,,,,pending,,
+E04,C105,unassessed,,unresolved,,,,,,,,,,pending,,
+E04,C062,unassessed,,unresolved,,,,,,,,,,pending,,
+E04,C234,unassessed,,unresolved,,,,,,,,,,pending,,
+E05,C226,unassessed,,unresolved,,,,,,,,,,pending,,
+E05,C224,unassessed,,unresolved,,,,,,,,,,pending,,
+E05,C059,unassessed,,unresolved,,,,,,,,,,pending,,
+E05,C233,unassessed,,unresolved,,,,,,,,,,pending,,
+E06,C149,modelled-link,emission-inventory,supports,Lahore,2020-21,Lahore's 2023 inventory attributes about 29 per cent of estimated PM2.5 emissions to waste burning.,"A share of estimated emissions, not of the air people breathe; it shows no measured change in concentrations.",S106,Paragraph on the 2023 Lahore emissions inventory,,015baf4aff5a,d75f4ae86936,draft,"AI assistant (Claude), delegated by the editor; draft for editorial decision",2026-12-23
+E06,C179,context,planned-study,qualifies,Dhaka,2026-2027,A funded project is installing monitors around two Dhaka landfills to measure how much burning adds to city air.,A planned measurement with no results yet; the project page says the data do not yet exist.,S126,"Awardee page, project summary",,3202d0231641,d75f4ae86936,draft,"AI assistant (Claude), delegated by the editor; draft for editorial decision",2026-12-23
+E07,C190,unassessed,,unresolved,,,,,,,,,,pending,,
+E07,C025,unassessed,,unresolved,,,,,,,,,,pending,,
+E08,C027,unassessed,,unresolved,,,,,,,,,,pending,,
+E08,C025,unassessed,,unresolved,,,,,,,,,,pending,,
+E09,C223,mechanism,dispersion-model,supports,Delhi-NCR,2016-17 campaigns,Lower winter wind speed and a lower boundary layer reduce dispersion and raise concentrations near the ground.,Explained with dispersion modelling that underestimated observed levels (modelled to observed 0.82-0.87); it does not give the size of the weather effect.,S009,"Dispersion modelling chapter, p. 12 of 27 (PDF p. 15)",,9b6863b80fda,eefbb2f9afa0,draft,"AI assistant (Claude), delegated by the editor; draft for editorial decision",2026-12-23
+E10,C125,unassessed,,unresolved,,,,,,,,,,pending,,
+E10,C029,unassessed,,unresolved,,,,,,,,,,pending,,
+E10,C231,unassessed,,unresolved,,,,,,,,,,pending,,
+E11,C031,unassessed,,unresolved,,,,,,,,,,pending,,
+E11,C032,unassessed,,unresolved,,,,,,,,,,pending,,
+E11,C099,unassessed,,unresolved,,,,,,,,,,pending,,
+E12,C048,unassessed,,unresolved,,,,,,,,,,pending,,
+E12,C099,unassessed,,unresolved,,,,,,,,,,pending,,
+E13,C145,unassessed,,unresolved,,,,,,,,,,pending,,
+E13,C096,unassessed,,unresolved,,,,,,,,,,pending,,
+E14,C075,unassessed,,unresolved,,,,,,,,,,pending,,
+E15,C019,unassessed,,unresolved,,,,,,,,,,pending,,
+E15,C053,unassessed,,unresolved,,,,,,,,,,pending,,
+E15,C016,unassessed,,unresolved,,,,,,,,,,pending,,
+E16,C082,unassessed,,unresolved,,,,,,,,,,pending,,
+E16,C152,unassessed,,unresolved,,,,,,,,,,pending,,
+E16,C151,unassessed,,unresolved,,,,,,,,,,pending,,
+E17,C031,unassessed,,unresolved,,,,,,,,,,pending,,
+E17,C099,unassessed,,unresolved,,,,,,,,,,pending,,
+E17,C151,unassessed,,unresolved,,,,,,,,,,pending,,
+E18,C068,unassessed,,unresolved,,,,,,,,,,pending,,
+E19,C016,unassessed,,unresolved,,,,,,,,,,pending,,
+E19,C097,unassessed,,unresolved,,,,,,,,,,pending,,
+E20,C049,unassessed,,unresolved,,,,,,,,,,pending,,
+E20,C096,unassessed,,unresolved,,,,,,,,,,pending,,
+E21,C050,unassessed,,unresolved,,,,,,,,,,pending,,
+E21,C051,unassessed,,unresolved,,,,,,,,,,pending,,
+E22,C052,observed-link,cross-sectional,supports,India,exposure year 2017,"In national survey data, children in places with more fine particles had more acute respiratory infection and anaemia.",A cross-sectional association with estimated exposure; it does not show cause or any change after air improved.,S025,Abstract,,2f54e89dffae,562ef47d758f,draft,"AI assistant (Claude), delegated by the editor; draft for editorial decision",2026-12-23
+E23,C045,unassessed,,unresolved,,,,,,,,,,pending,,
+E24,C047,unassessed,,unresolved,,,,,,,,,,pending,,
+E27,C038,mechanism,rule-text,supports,Delhi-NCR,2021-2025,GRAP restricts construction as the index rises and bans it above 450 at Stage 4.,The rule as written; how often severe readings were followed by these orders is not counted here.,S018,Paragraph on the four GRAP stages,,3a16c59b4121,34e7d2d77982,draft,"AI assistant (Claude), delegated by the editor; draft for editorial decision",2026-12-23
+E27,C054,observed-link,document-review,supports,Delhi-NCR,2021-2025,"A review of Education Directorate circulars found school closures ordered under GRAP Stages III and IV, in some years for up to 15 days.",Shows one restriction applied after severe readings; how often other restrictions followed is not counted.,S027,"Body, paragraphs on GRAP stages and Directorate of Education circulars",,a39d2e6a4a30,34e7d2d77982,draft,"AI assistant (Claude), delegated by the editor; draft for editorial decision",2026-12-23
+E28,C039,unassessed,,unresolved,,,,,,,,,,pending,,
+E28,C040,unassessed,,unresolved,,,,,,,,,,pending,,
+E28,C089,unassessed,,unresolved,,,,,,,,,,pending,,
+E28,C086,unassessed,,unresolved,,,,,,,,,,pending,,
+E29,C041,unassessed,,unresolved,,,,,,,,,,pending,,
+E29,C042,unassessed,,unresolved,,,,,,,,,,pending,,
+E29,C043,unassessed,,unresolved,,,,,,,,,,pending,,
+E30,C101,unassessed,,unresolved,,,,,,,,,,pending,,
+E30,C102,unassessed,,unresolved,,,,,,,,,,pending,,
+E31,C054,observed-link,document-review,supports,Delhi-NCR,2021-2025,"Education Directorate circulars show primary classes stopped under GRAP Stages III and IV, sometimes for up to 15 days with less than a day's notice.",A review of circulars by an independent research group; the number of school days lost across all schools is not given.,S027,"Body, paragraphs on GRAP stages and Directorate of Education circulars",,a39d2e6a4a30,95fa4f7f841c,draft,"AI assistant (Claude), delegated by the editor; draft for editorial decision",2026-12-23
+E31,C055,context,survey,unresolved,Delhi,2025,Students interviewed in one school preferred attending school to online classes during closures.,Background on what closure costs pupils; it says nothing about whether the rules close schools.,S027,"Body, interview findings",,878767a495cb,95fa4f7f841c,draft,"AI assistant (Claude), delegated by the editor; draft for editorial decision",2026-12-23
+E32,C038,unassessed,,unresolved,,,,,,,,,,pending,,
+E33,C046,unassessed,,unresolved,,,,,,,,,,pending,,
+E34,C046,unassessed,,unresolved,,,,,,,,,,pending,,
+E34,C048,unassessed,,unresolved,,,,,,,,,,pending,,
+E34,C083,unassessed,,unresolved,,,,,,,,,,pending,,
+E34,C086,unassessed,,unresolved,,,,,,,,,,pending,,
+E35,C036,unassessed,,unresolved,,,,,,,,,,pending,,
+E35,C037,unassessed,,unresolved,,,,,,,,,,pending,,
+E39,C033,unassessed,,unresolved,,,,,,,,,,pending,,
+E39,C060,unassessed,,unresolved,,,,,,,,,,pending,,
+E39,C058,unassessed,,unresolved,,,,,,,,,,pending,,
+E39,C035,unassessed,,unresolved,,,,,,,,,,pending,,
+E40,C033,unassessed,,unresolved,,,,,,,,,,pending,,
+E42,C066,unassessed,,unresolved,,,,,,,,,,pending,,
+E42,C028,unassessed,,unresolved,,,,,,,,,,pending,,
+E43,C191,observed-link,single-case,supports,Jashore,2020,"In November 2020 the High Court declared a Jashore kiln's operations illegal and ordered it shut, on a petition by an environmental lawyers' association.","One case, decided on licensing and environmental clearance; whether the kiln closed, and how often polluting kilns face such orders, is not shown.",S168,Paragraphs 1-2,,89124a357d06,4e2ac0e2f754,draft,"AI assistant (Claude), delegated by the editor; draft for editorial decision",2026-12-23
+E43,C059,context,news-report,qualifies,Bihar,2022-2026,Bihar's 2022 notification required kilns to convert to zigzag technology; the kiln owners' association says most have.,A rule and an industry statement; it shows no court or regulator action against a particular polluting kiln.,S030,Paragraphs on the March 2022 notification,,d78d1c5029a8,4e2ac0e2f754,draft,"AI assistant (Claude), delegated by the editor; draft for editorial decision",2026-12-23
+E44,C069,unassessed,,unresolved,,,,,,,,,,pending,,
+E44,C070,unassessed,,unresolved,,,,,,,,,,pending,,
+E44,C244,unassessed,,unresolved,,,,,,,,,,pending,,
+E45,C069,unassessed,,unresolved,,,,,,,,,,pending,,
+E45,C070,unassessed,,unresolved,,,,,,,,,,pending,,
+E45,C059,unassessed,,unresolved,,,,,,,,,,pending,,
+E45,C245,unassessed,,unresolved,,,,,,,,,,pending,,
+E46,C070,unassessed,,unresolved,,,,,,,,,,pending,,
+E46,C071,unassessed,,unresolved,,,,,,,,,,pending,,
+E46,C072,unassessed,,unresolved,,,,,,,,,,pending,,
+E47,C125,mechanism,dispersion-model,supports,South Asia,2022,Regional modelling finds that fine particles at any South Asian location come from upwind sources over several hundred kilometres.,"How pollution travels is modelled; that city-only action falls short is the report's conclusion, not an observed comparison of cities.",S076,"Publication page, report summary",,88c0d4996744,c2f7b4ed2927,draft,"AI assistant (Claude), delegated by the editor; draft for editorial decision",2026-12-23
+E47,C225,context,official-statement,unresolved,India,2026,The World Bank defines an airshed as a region sharing a flow of air that can extend beyond city and state boundaries.,"A definition; background only, it neither shows nor tests the link.",S075,"Publication page, airshed paragraph",,4824df7e86b3,c2f7b4ed2927,draft,"AI assistant (Claude), delegated by the editor; draft for editorial decision",2026-12-23
+E48,C067,unassessed,,unresolved,,,,,,,,,,pending,,
+E49,C067,unassessed,,unresolved,,,,,,,,,,pending,,
+E49,C136,unassessed,,unresolved,,,,,,,,,,pending,,
+E52,C083,unassessed,,unresolved,,,,,,,,,,pending,,
+E53,C074,unassessed,,unresolved,,,,,,,,,,pending,,
+E53,C075,unassessed,,unresolved,,,,,,,,,,pending,,
+E54,C237,unassessed,,unresolved,,,,,,,,,,pending,,
+E54,C238,unassessed,,unresolved,,,,,,,,,,pending,,
+E55,C236,unassessed,,unresolved,,,,,,,,,,pending,,
+E55,C237,unassessed,,unresolved,,,,,,,,,,pending,,
+E56,C237,unassessed,,unresolved,,,,,,,,,,pending,,
+E57,C237,unassessed,,unresolved,,,,,,,,,,pending,,
+E58,C270,unassessed,,unresolved,,,,,,,,,,pending,,
+E58,C290,modelled-link,emission-inventory,supports,Global,"2020 estimates, published 2021",Landfills and wastewater together make up about a fifth of human-caused methane emissions worldwide.,A global inventory share for landfills and wastewater combined; it does not describe how organic waste decays and measures no site in Bangladesh.,S192,"Executive summary, The opportunity (PDF p. 9)",,802a0e3aabb4,666ba8b88d1f,draft,"AI assistant (Claude), delegated by the editor; draft for editorial decision",2026-12-23
+E59,C281,unassessed,,unresolved,,,,,,,,,,pending,,
+E59,C284,unassessed,,unresolved,,,,,,,,,,pending,,
+E60,C283,context,news-report,qualifies,Dhaka,2026,An editorial reports that officials attribute fires at Matuail to methane trapped in the waste mounds.,"An attribution reported in an editorial, not a measurement of methane or of what started the fires.",S187,Paragraph on the Matuail landfill,,9bb673f391bf,987d1453c281,draft,"AI assistant (Claude), delegated by the editor; draft for editorial decision",2026-12-23
+E60,C281,context,news-report,qualifies,Dhaka,April 2025,"Reporters found fires at many spots of two Dhaka landfills; workers said waste is burned to cut its volume, while the city corporations blamed methane.",Points to deliberate burning as another cause; the share of fires from methane is unknown.,S186,Site visit section; city corporations' response,,4889609cd288,987d1453c281,draft,"AI assistant (Claude), delegated by the editor; draft for editorial decision",2026-12-23
+E61,C288,mechanism,assessment-report,supports,Global,2021 assessment,"When methane is oxidised in sunlight with nitrogen oxides present, ozone forms; the assessment describes this chemistry.","Ozone responds to global methane levels, so this does not trace any city's or landfill's methane to local ozone.",S192,Key findings (PDF p. 11); Section 1.1 (PDF p. 22),,ecd59db3f402,72c03951714f,draft,"AI assistant (Claude), delegated by the editor; draft for editorial decision",2026-12-23
+E62,C289,modelled-link,health-impact-model,supports,Global,2030 scenario,"A global model estimates that a 45 per cent methane cut would avoid about 775,000 asthma-related hospital visits a year through lower ozone.",A modelled global estimate built on exposure-response results from studies the site has not read; it shows no observed change in any place.,S192,Executive summary (PDF p. 8); Section 3.4 (PDF p. 40),,0376dc189409,81534b87d124,draft,"AI assistant (Claude), delegated by the editor; draft for editorial decision",2026-12-23
+E63,C303,node-only,news-report,qualifies,Bangladesh,2019-2020,"Ten organic fertilisers lost registration for adulteration and poor quality, yet one stayed on sale.",About product quality at one end of the link; buyers' demand and dumping are not measured.,S200,Paragraphs 1-3,,b171736a4c4f,faf2176dbfa9,draft,"AI assistant (Claude), delegated by the editor; draft for editorial decision",2026-12-23
+E63,C310,context,document-review,qualifies,India,2016-2018,In India most fertiliser companies fell short of targets for marketing city compost despite a per-tonne support payment.,"India, not Bangladesh; a marketing shortfall, not a measure of waste dumped for lack of buyers.",S207,Section: Lack of marketing networks,,659ac34dda00,faf2176dbfa9,draft,"AI assistant (Claude), delegated by the editor; draft for editorial decision",2026-12-23
+E63,C304,node-only,news-report,qualifies,Jashore,2018-2023,Jashore's plant could not run at capacity because it did not receive enough waste.,"Points to feedstock supply, not weak compost demand, as the cause of this stoppage.",S212,Paragraph on the first lessee,,a6c2aa81b1c5,faf2176dbfa9,draft,"AI assistant (Claude), delegated by the editor; draft for editorial decision",2026-12-23
+E64,C298,unassessed,,unresolved,,,,,,,,,,pending,,
+E64,C305,node-only,news-report,qualifies,Jashore,2026,Jashore's plant can sort only 10 to 15 per cent of its daily waste without a segregation machine.,About sorting capacity only; compost quality and buyers' decisions are not measured.,S213,Quote from the plant in-charge,,568d25bf60e8,236e633fc66d,draft,"AI assistant (Claude), delegated by the editor; draft for editorial decision",2026-12-23
+E64,C303,node-only,news-report,qualifies,Bangladesh,2019-2020,"Adulterated organic fertilisers lost registration, a quality problem buyers may meet.",Not tied to feedstock contamination; buyers' decisions are not measured.,S200,Paragraphs 1-3,,b171736a4c4f,236e633fc66d,draft,"AI assistant (Claude), delegated by the editor; draft for editorial decision",2026-12-23
