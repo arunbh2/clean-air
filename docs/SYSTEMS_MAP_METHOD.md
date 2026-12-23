@@ -17,6 +17,7 @@ Six layers kept apart: sources (A), atmosphere (B), exposure (C), health (D), li
 | `levers.csv` | `lever_id` = intervention `int_id` | mode, target edges, what could change, risks, what to measure, what is unproven. **No rating column**: effectiveness comes from `interventions.csv`. |
 | `institutions.csv`, `lever-roles.csv` | institution, (lever, role, institution) | generic institutional functions per lever (sets standard, pays, delivers, operates, evaluates, represents) |
 | `journeys/*.md` | `id` | composite label, population, ordered steps (edge ID, what happens, who bears it) |
+| `edge-evidence.csv`, `edge-evidence-terms.yml`, `edge-evidence-backlog.csv` | (edge_id, claim_id) | what each citation establishes for its link: role, design, support, place, period, shows, limit, review event, fingerprints, assessment (see `docs/edge-evidence.md`) |
 | `questions.csv` | `question_id` | the brief's reader questions with answer and links (edge, loop, lever, journey) |
 | `ledger.csv` | `candidate_id` | accepted, contested, rejected and queued candidate loops and edges, with reasons |
 
@@ -31,6 +32,7 @@ Unique IDs; no dangling references (systems, nodes, edges, claims, interventions
 - **An edge:** add claims first (and run `research/analysis/passages.py`; new claims need a located passage), then a row in `edges.csv` with a reason for the rating. A link with no claim is a `reasoned_hypothesis` rated "No adequate evidence found" or "Limited/mixed".
 - **A loop:** list existing edge IDs in order so that each starts where the last ended and the last returns to the first. Rate the loop as a whole "No adequate evidence found" unless a study tested the cycle end to end. Record rejected candidates in `ledger.csv`.
 - **A lever:** use an existing intervention ID (assess it in `interventions.csv` first), list target edges, risks, measures and what is unproven, and add roles in `lever-roles.csv`. Organisations and funding appear automatically from the atlas when an activity record lists the intervention.
+- **A citation on a link:** add a pending row to `edge-evidence.csv` for every new (edge, claim) pair; assess it as described in `docs/edge-evidence.md`.
 - Run `python3 tools/check_all.py`.
 
 ## Limits

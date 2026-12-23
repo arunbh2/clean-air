@@ -55,7 +55,7 @@ Each decision binding to a reviewed claim records `review_event`, the event that
 
 Decisions that do not cite that claim are not held. Builds never update `review_event` or `fingerprint`.
 
-A future typed relationship can cite its supporting review the same way, by event ID.
+Systems-map link citations cite their review the same way, by event ID (`docs/edge-evidence.md`): a later event flags the use for reassessment and never repoints it.
 
 ## Append-only in CI
 
