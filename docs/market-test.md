@@ -14,7 +14,8 @@ paid work, attract a repeat buyer and plausibly reduce methane. It is a section 
 | `site/static/js/market-test.js` | Optional calculator (progressive enhancement; no network, no storage) |
 | `tools/check_market_test.py` | Validator and fault-injection self-test (in `tools/check_all.py`) |
 
-Evidence: claims C324-C336 and C425-C432 (sources S217-S224, S286-S290, S210 for the 2026 rules), review events RV0106-RV0110.
+Evidence: claims C324-C336, C425-C432 and C434-C446 (sources S217-S224, S286-S294, S210 for the 2026 rules), review events RV0106-RV0110.
+C434-C446 (OW-02) carry automated `passage_found` states; no review event was needed.
 Bangladesh's Faridpur record (C433, a narrower reading of the CSE page S198) appears only under "Regional contrast". G25 (Dhaka landfill methane) is not used.
 
 ## Rules the checker enforces
@@ -31,6 +32,30 @@ Bangladesh's Faridpur record (C433, a narrower reading of the CSE page S198) app
 - The built page keeps the anchor, the illustrative label, the static worked example, the entry and return links, the script on one page only,
   and a Markdown mirror without calculator controls.
 
+## The renewal decision (OW-02)
+
+The same section now asks what decides a renewal when a plant stops or a buyer takes half. All of it is in `market-test.yml`:
+
+| Key | Shows |
+|---|---|
+| `overview_entry` | A short entry on the Places page (`places/index.html`), one choice from the home page |
+| `renewal` | The question at the top of the section, with links to the parts below |
+| `trace`, `trace_records`, `trace_contrast` | Bowenpally date by date: event date and publication date apart, the basis and what each row cannot show; the records that would change the decision; Indore as a labelled comparison |
+| `stress` | The fictional stress test: where the 100 tonnes go, the operator's month, the ₹36,000 difference, an optional first-mile breakdown inside existing costs, and cash on payday with a delayed payment |
+| `failures`, `renewal_terms`, `second_city` | Five failure states with responsibility, payment, record, contest and conditions for renewal, each marked proposed, rule text or reported |
+| `buyer_steps`, `grant_question` | Eight steps from a first sale to a second paid order, with who carries the risk |
+| `worker_rows`, `worker_gender`, `worker_grievance` | What to compare for workers and what a representative can check; no outcomes |
+| `methane_trace`, `methane_separate`, `map_links` | Seven things to trace for one service, no number without a baseline, and map links with a caution |
+
+The field sheet's fourth question has two labelled alternatives, sale and on-site use (correction CR020). The loader
+(`market_test.stress`, `first_mile`, `cash_day`, `trace_sources`) computes every figure the page shows; nothing is typed into the template.
+
+Additional checker rules (in `--self-test`, 21 more injected faults): metering offered as proof of payment, avoided expense merged with
+cash, absence worded as "not public", transformed tonnes counted as emissions, first-mile double counting, an invoice counted as cash, the
+delayed-payment shortfall lost, a wage cut called an efficiency gain, continuous operation or a cause inferred in the trace, an outlet reused
+without saying so, a proposed term written as law, a missing failure state, rule text without a legal-text claim, a methane number with no
+baseline, map links implying local health, a missing map edge, a worker outcome stated, the grant question merged, and a missing Places entry.
+
 ## Rolling back one part
 
 Each key in `research/themes/india/organic-waste/edition.yml` can be removed on its own; the evidence records stay.
@@ -40,6 +65,7 @@ Each key in `research/themes/india/organic-waste/edition.yml` can be removed on 
 | `market_test_calculator` | The script and controls go; the formula and the static worked example stay |
 | `market_test_links` | The entry link on the overview and the return links on cases, people and measurement go |
 | `market_test` | The whole section and its JSON download go (remove the two keys above too) |
+| any OW-02 key in `market-test.yml` | That part goes; the template skips a missing key. Removing `overview_entry` removes the Places entry |
 
 ## Adding a finding
 
