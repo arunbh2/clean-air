@@ -208,7 +208,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-16T06:00:54Z",
    "discovered_at": "2026-12-16T13:29:29Z",
-   "last_checked_at": "2026-12-23T19:58:33Z",
+   "last_checked_at": "2026-12-24T08:54:02Z",
    "countries": [
     "bangladesh"
    ],
@@ -292,7 +292,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-19T21:00:44Z",
    "discovered_at": "2026-12-20T08:13:52Z",
-   "last_checked_at": "2026-12-23T19:58:33Z",
+   "last_checked_at": "2026-12-24T08:54:02Z",
    "countries": [
     "india"
    ],
@@ -1089,7 +1089,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-21T08:57:41Z",
-   "last_checked_at": "2026-12-23T19:58:33Z",
+   "last_checked_at": "2026-12-24T08:54:02Z",
    "countries": [
     "indonesia"
    ],
@@ -1269,7 +1269,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-23T08:49:41Z",
-   "last_checked_at": "2026-12-23T19:58:33Z",
+   "last_checked_at": "2026-12-24T08:54:02Z",
    "countries": [
     "nepal"
    ],
@@ -1488,6 +1488,57 @@
    "inclusion_reason": "included: air-pollution term in title (air pollut); title names Bangladesh",
    "content_flags": [],
    "feed_run_id": "run-20261209T004356Z"
+  },
+  {
+   "signal_id": "sig-24649e34ce40",
+   "source_registry_id": "europepmc",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.21203/rs.3.rs-11826765/v1",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.21203/rs.3.rs-11826765/v1",
+   "title_original": "Two Decades of Winter Smog over Lahore, Pakistan (2005–2025): Satellite and Reanalysis Evidence on Nitrogen Dioxide, Black Carbon and Carbon Monoxide, with Implications for Public and Mental Health",
+   "language": "en",
+   "publisher": "Research Square",
+   "journal": "Research Square",
+   "publication_type_in_source": "Preprint",
+   "source_type": "preprint",
+   "provenance_kind": "preprint",
+   "is_preprint": true,
+   "published_at": "2026-12-23",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-24",
+   "discovered_at": "2026-12-24T08:54:02Z",
+   "last_checked_at": "2026-12-24T08:54:02Z",
+   "countries": [
+    "pakistan"
+   ],
+   "country_basis": "title names Pakistan",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "exposure",
+    "health",
+    "monitoring"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "community-led-monitoring",
+    "health-readiness",
+    "low-cost-sensors-action"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (\\bsmog); title names Pakistan",
+   "content_flags": [],
+   "feed_run_id": "run-20261224T085402Z"
   },
   {
    "signal_id": "sig-246b1604b463",
@@ -3022,7 +3073,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-22T07:04:34Z",
    "discovered_at": "2026-12-22T08:57:26Z",
-   "last_checked_at": "2026-12-23T19:58:33Z",
+   "last_checked_at": "2026-12-24T08:54:02Z",
    "countries": [
     "india"
    ],
@@ -3323,7 +3374,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-16T12:01:35Z",
    "discovered_at": "2026-12-16T13:29:29Z",
-   "last_checked_at": "2026-12-23T19:58:33Z",
+   "last_checked_at": "2026-12-24T08:54:02Z",
    "countries": [
     "thailand"
    ],
@@ -3715,7 +3766,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-16T12:03:10Z",
    "discovered_at": "2026-12-16T13:29:29Z",
-   "last_checked_at": "2026-12-23T19:58:33Z",
+   "last_checked_at": "2026-12-24T08:54:02Z",
    "countries": [
     "india"
    ],
@@ -4212,7 +4263,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-21T10:03:08Z",
    "discovered_at": "2026-12-21T22:05:37Z",
-   "last_checked_at": "2026-12-23T19:58:33Z",
+   "last_checked_at": "2026-12-24T08:54:02Z",
    "countries": [
     "india"
    ],
@@ -4443,7 +4494,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-22",
    "discovered_at": "2026-12-22T20:26:40Z",
-   "last_checked_at": "2026-12-23T19:58:33Z",
+   "last_checked_at": "2026-12-24T08:54:02Z",
    "countries": [
     "india"
    ],
@@ -4588,7 +4639,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-18T08:19:36Z",
-   "last_checked_at": "2026-12-23T19:58:33Z",
+   "last_checked_at": "2026-12-24T08:54:02Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -4680,7 +4731,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-10T16:53:45Z",
-   "last_checked_at": "2026-12-23T19:58:33Z",
+   "last_checked_at": "2026-12-24T08:54:02Z",
    "countries": [
     "india"
    ],
@@ -4723,7 +4774,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-23",
    "discovered_at": "2026-12-23T08:49:41Z",
-   "last_checked_at": "2026-12-23T19:58:33Z",
+   "last_checked_at": "2026-12-24T08:54:02Z",
    "countries": [
     "india"
    ],
@@ -4912,7 +4963,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-23T10:02:31Z",
    "discovered_at": "2026-12-23T19:58:33Z",
-   "last_checked_at": "2026-12-23T19:58:33Z",
+   "last_checked_at": "2026-12-24T08:54:02Z",
    "countries": [
     "india"
    ],
@@ -5533,7 +5584,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-23T19:58:33Z",
+   "last_checked_at": "2026-12-24T08:54:02Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -5562,6 +5613,51 @@
    "inclusion_reason": "included: air-pollution term in title (air pollut); names a region in scope (south[- ]east asia)",
    "content_flags": [],
    "feed_run_id": "run-20261123T114338Z"
+  },
+  {
+   "signal_id": "sig-9ad6d91cca57",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.5194/isprs-archives-l-m-2-2026-59-2026",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.5194/isprs-archives-l-m-2-2026-59-2026",
+   "title_original": "Comparison of Machine Learning Algorithms in Modelling Air Quality Using Multi-Variables Datasets in East Java, Indonesia",
+   "language": "en",
+   "publisher": "Copernicus GmbH",
+   "journal": "The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences",
+   "publication_type_in_source": "journal-article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2026-12-23",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-23T21:02:53Z",
+   "discovered_at": "2026-12-24T08:54:02Z",
+   "last_checked_at": "2026-12-24T08:54:02Z",
+   "countries": [
+    "indonesia"
+   ],
+   "country_basis": "title names Indonesia",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "exposure"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (air quality); title names Indonesia",
+   "content_flags": [],
+   "feed_run_id": "run-20261224T085402Z"
   },
   {
    "signal_id": "sig-9b08ae3f362e",
@@ -6158,7 +6254,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-14T17:28:54Z",
-   "last_checked_at": "2026-12-23T19:58:33Z",
+   "last_checked_at": "2026-12-24T08:54:02Z",
    "countries": [],
    "country_basis": "",
    "cross_border_region": false,
@@ -6639,7 +6735,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-23T19:58:33Z",
+   "last_checked_at": "2026-12-24T08:54:02Z",
    "countries": [
     "india"
    ],
@@ -7524,7 +7620,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-18",
    "discovered_at": "2026-12-18T08:19:36Z",
-   "last_checked_at": "2026-12-23T19:58:33Z",
+   "last_checked_at": "2026-12-24T08:54:02Z",
    "countries": [
     "bangladesh"
    ],
@@ -7871,7 +7967,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-17T01:59:45Z",
    "discovered_at": "2026-12-17T08:29:06Z",
-   "last_checked_at": "2026-12-23T19:58:33Z",
+   "last_checked_at": "2026-12-24T08:54:02Z",
    "countries": [
     "india",
     "pakistan"
@@ -7969,7 +8065,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-23T13:58:30Z",
    "discovered_at": "2026-12-23T19:58:33Z",
-   "last_checked_at": "2026-12-23T19:58:33Z",
+   "last_checked_at": "2026-12-24T08:54:02Z",
    "countries": [
     "india"
    ],
