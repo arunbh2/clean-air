@@ -292,7 +292,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-19T21:00:44Z",
    "discovered_at": "2026-12-20T08:13:52Z",
-   "last_checked_at": "2026-12-24T19:59:58Z",
+   "last_checked_at": "2026-12-25T09:02:50Z",
    "countries": [
     "india"
    ],
@@ -1089,7 +1089,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-21T08:57:41Z",
-   "last_checked_at": "2026-12-24T19:59:58Z",
+   "last_checked_at": "2026-12-25T09:02:50Z",
    "countries": [
     "indonesia"
    ],
@@ -1511,7 +1511,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-24",
    "discovered_at": "2026-12-24T08:54:02Z",
-   "last_checked_at": "2026-12-24T19:59:58Z",
+   "last_checked_at": "2026-12-25T09:02:50Z",
    "countries": [
     "pakistan"
    ],
@@ -3073,7 +3073,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-22T07:04:34Z",
    "discovered_at": "2026-12-22T08:57:26Z",
-   "last_checked_at": "2026-12-24T19:59:58Z",
+   "last_checked_at": "2026-12-25T09:02:50Z",
    "countries": [
     "india"
    ],
@@ -4263,7 +4263,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-21T10:03:08Z",
    "discovered_at": "2026-12-21T22:05:37Z",
-   "last_checked_at": "2026-12-24T19:59:58Z",
+   "last_checked_at": "2026-12-25T09:02:50Z",
    "countries": [
     "india"
    ],
@@ -4494,7 +4494,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-22",
    "discovered_at": "2026-12-22T20:26:40Z",
-   "last_checked_at": "2026-12-24T19:59:58Z",
+   "last_checked_at": "2026-12-25T09:02:50Z",
    "countries": [
     "india"
    ],
@@ -4639,7 +4639,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-18T08:19:36Z",
-   "last_checked_at": "2026-12-24T19:59:58Z",
+   "last_checked_at": "2026-12-25T09:02:50Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -4731,7 +4731,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-10T16:53:45Z",
-   "last_checked_at": "2026-12-24T19:59:58Z",
+   "last_checked_at": "2026-12-25T09:02:50Z",
    "countries": [
     "india"
    ],
@@ -4774,7 +4774,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-23",
    "discovered_at": "2026-12-23T08:49:41Z",
-   "last_checked_at": "2026-12-24T19:59:58Z",
+   "last_checked_at": "2026-12-25T09:02:50Z",
    "countries": [
     "india"
    ],
@@ -4963,7 +4963,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-23T10:02:31Z",
    "discovered_at": "2026-12-23T19:58:33Z",
-   "last_checked_at": "2026-12-24T19:59:58Z",
+   "last_checked_at": "2026-12-25T09:02:50Z",
    "countries": [
     "india"
    ],
@@ -5186,6 +5186,51 @@
    "inclusion_reason": "included: air-pollution term in title (wildfires?|forest fires?|land fires?|fire-free farming|fire crackdown|karhutla); title names Indonesia",
    "content_flags": [],
    "feed_run_id": "run-20261205T104508Z"
+  },
+  {
+   "signal_id": "sig-8739cfdca2d6",
+   "source_registry_id": "bangkok-post",
+   "also_listed_by": [],
+   "canonical_url": "https://www.bangkokpost.com/thailand/general/3378527/bangkok-suffers-highest-smog-level-as-harmful-dust-blankets-half-of-thailand",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "Bangkok suffers highest smog level as harmful dust blankets half of Thailand",
+   "language": "en",
+   "publisher": "Bangkok Post",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2026-12-25T05:02:00Z",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2026-12-25T09:02:50Z",
+   "last_checked_at": "2026-12-25T09:02:50Z",
+   "countries": [
+    "thailand"
+   ],
+   "country_basis": "title names Thailand",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "dust-construction"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (\\bsmog); title names Thailand",
+   "content_flags": [],
+   "feed_run_id": "run-20261225T090250Z"
   },
   {
    "signal_id": "sig-8d2fd5951d67",
@@ -5584,7 +5629,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-24T19:59:58Z",
+   "last_checked_at": "2026-12-25T09:02:50Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -5636,7 +5681,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-23T21:02:53Z",
    "discovered_at": "2026-12-24T08:54:02Z",
-   "last_checked_at": "2026-12-24T19:59:58Z",
+   "last_checked_at": "2026-12-25T09:02:50Z",
    "countries": [
     "indonesia"
    ],
@@ -6735,7 +6780,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-24T19:59:58Z",
+   "last_checked_at": "2026-12-25T09:02:50Z",
    "countries": [
     "india"
    ],
@@ -7242,6 +7287,51 @@
    "feed_run_id": "run-20261126T105609Z"
   },
   {
+   "signal_id": "sig-cc644ddef794",
+   "source_registry_id": "vnexpress",
+   "also_listed_by": [],
+   "canonical_url": "https://e.vnexpress.net/news/news/environment/thailand-plans-artificial-rain-operations-to-tackle-pm2-5-pollution-5158786.html",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "Thailand plans artificial rain operations to tackle PM2.5 pollution",
+   "language": "en",
+   "publisher": "VnExpress",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2026-12-25T00:39:51Z",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2026-12-25T09:02:50Z",
+   "last_checked_at": "2026-12-25T09:02:50Z",
+   "countries": [
+    "thailand"
+   ],
+   "country_basis": "title names Thailand",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "exposure"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (pm ?2\\.5); title names Thailand",
+   "content_flags": [],
+   "feed_run_id": "run-20261225T090250Z"
+  },
+  {
    "signal_id": "sig-cef453e0c231",
    "source_registry_id": "crossref",
    "also_listed_by": [],
@@ -7620,7 +7710,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-18",
    "discovered_at": "2026-12-18T08:19:36Z",
-   "last_checked_at": "2026-12-24T19:59:58Z",
+   "last_checked_at": "2026-12-25T09:02:50Z",
    "countries": [
     "bangladesh"
    ],
