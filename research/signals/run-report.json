@@ -1,6 +1,6 @@
 {
- "run_id": "run-20261225T195119Z",
- "started_at": "2026-12-25T19:51:19Z",
+ "run_id": "run-20261226T084109Z",
+ "started_at": "2026-12-26T08:41:09Z",
  "sources": [
   {
    "source": "europepmc",
@@ -10,26 +10,26 @@
    "items": 24,
    "included": 3,
    "excluded": 21,
-   "request": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22air+pollution%22+OR+%22air+quality%22+OR+%22PM2.5%22+OR+%22particulate+matter%22+OR+%22black+carbon%22+OR+%22crop+residue+burning%22+OR+%22brick+kiln%22+OR+%22household+air+pollution%22%29+AND+%28India+OR+Delhi+OR+Bangladesh+OR+Dhaka+OR+Nepal+OR+Kathmandu+OR+Pakistan+OR+Lahore+OR+Bhutan+OR+%22Sri+Lanka%22+OR+Indonesia+OR+Thailand+OR+Vietnam+OR+%22Viet+Nam%22+OR+Philippines+OR+Cambodia+OR+Laos+OR+Malaysia+OR+Singapore+OR+Myanmar+OR+%22South+Asia%22+OR+%22Southeast+Asia%22+OR+%22Indo-Gangetic%22%29+AND+FIRST_PDATE%3A%5B2026-12-18+TO+2026-12-25%5D&format=json&resultType=core&pageSize=100&sort=FIRST_PDATE_D+desc"
+   "request": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22air+pollution%22+OR+%22air+quality%22+OR+%22PM2.5%22+OR+%22particulate+matter%22+OR+%22black+carbon%22+OR+%22crop+residue+burning%22+OR+%22brick+kiln%22+OR+%22household+air+pollution%22%29+AND+%28India+OR+Delhi+OR+Bangladesh+OR+Dhaka+OR+Nepal+OR+Kathmandu+OR+Pakistan+OR+Lahore+OR+Bhutan+OR+%22Sri+Lanka%22+OR+Indonesia+OR+Thailand+OR+Vietnam+OR+%22Viet+Nam%22+OR+Philippines+OR+Cambodia+OR+Laos+OR+Malaysia+OR+Singapore+OR+Myanmar+OR+%22South+Asia%22+OR+%22Southeast+Asia%22+OR+%22Indo-Gangetic%22%29+AND+FIRST_PDATE%3A%5B2026-12-18+TO+2026-12-26%5D&format=json&resultType=core&pageSize=100&sort=FIRST_PDATE_D+desc"
   },
   {
    "source": "crossref",
    "endpoint": "https://api.crossref.org/works",
    "result": "ok",
    "http_status": 200,
-   "items": 79,
+   "items": 81,
    "included": 5,
-   "excluded": 74,
-   "request": "https://api.crossref.org/works?query.bibliographic=air+pollution+PM2.5+India+Bangladesh+Nepal+Pakistan+Indonesia+Thailand+Vietnam+Philippines&filter=from-pub-date%3A2026-12-18%2Cuntil-pub-date%3A2026-12-25%2Ctype%3Ajournal-article%2Ctype%3Aposted-content&rows=100&sort=published&order=desc"
+   "excluded": 76,
+   "request": "https://api.crossref.org/works?query.bibliographic=air+pollution+PM2.5+India+Bangladesh+Nepal+Pakistan+Indonesia+Thailand+Vietnam+Philippines&filter=from-pub-date%3A2026-12-18%2Cuntil-pub-date%3A2026-12-26%2Ctype%3Ajournal-article%2Ctype%3Aposted-content&rows=100&sort=published&order=desc"
   },
   {
    "source": "who-news",
    "endpoint": "https://www.who.int/rss-feeds/news-english.xml",
-   "result": "unchanged (HTTP 304)",
-   "http_status": 304,
-   "items": 0,
+   "result": "ok",
+   "http_status": 200,
+   "items": 83,
    "included": 0,
-   "excluded": 0,
+   "excluded": 83,
    "request": "https://www.who.int/rss-feeds/news-english.xml"
   },
   {
@@ -85,8 +85,8 @@
   {
    "source": "urbanemissions",
    "endpoint": "https://urbanemissions.info/feed/",
-   "result": "unchanged (HTTP 304)",
-   "http_status": 304,
+   "result": "failed: timeout: <urlopen error timed out>",
+   "http_status": null,
    "items": 0,
    "included": 0,
    "excluded": 0,
@@ -105,11 +105,11 @@
   {
    "source": "mongabay-global",
    "endpoint": "https://news.mongabay.com/feed/",
-   "result": "ok",
-   "http_status": 200,
-   "items": 32,
+   "result": "unchanged (HTTP 304)",
+   "http_status": 304,
+   "items": 0,
    "included": 0,
-   "excluded": 32,
+   "excluded": 0,
    "request": "https://news.mongabay.com/feed/"
   },
   {
@@ -167,9 +167,9 @@
    "endpoint": "https://www.dawn.com/feeds/home",
    "result": "ok",
    "http_status": 200,
-   "items": 29,
+   "items": 25,
    "included": 0,
-   "excluded": 29,
+   "excluded": 25,
    "request": "https://www.dawn.com/feeds/home"
   },
   {
@@ -178,8 +178,8 @@
    "result": "ok",
    "http_status": 200,
    "items": 50,
-   "included": 0,
-   "excluded": 50,
+   "included": 1,
+   "excluded": 49,
    "request": "https://www.straitstimes.com/news/asia/rss.xml"
   },
   {
@@ -198,8 +198,8 @@
    "result": "ok",
    "http_status": 200,
    "items": 10,
-   "included": 1,
-   "excluded": 9,
+   "included": 0,
+   "excluded": 10,
    "request": "https://www.bangkokpost.com/rss/data/topstories.xml"
   }
  ],
@@ -311,6 +311,11 @@
   },
   {
    "source": "crossref",
+   "title": "No-Poach Agreements and Workers' Right to Compensation for Lost Employment Opportunities: A Comparative Study of Vietnam and India",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "crossref",
    "title": "Genes, Environment, and Disease Susceptibility: Air Pollution and the Epigenetic Landscape After Particulate Matter Exposure",
    "reason": "excluded: no country, city or regional term in scope"
   },
@@ -367,6 +372,11 @@
   {
    "source": "crossref",
    "title": "Country-specific dietary, physical activity, and sedentary behavioral profiles and their associations with suicidal ideation and loneliness among adolescents i…",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "crossref",
+   "title": "The Juridical Dilemma of Imposing the Death Penalty on Human Trafficking Victims: An Analysis of the Implementation of Indonesia–Philippines Mutual Legal Assis…",
    "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
   },
   {
@@ -680,6 +690,421 @@
    "reason": "excluded: the title names a place outside South and Southeast Asia"
   },
   {
+   "source": "who-news",
+   "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "COVID-19 disrupting mental health services in most countries, WHO survey",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "Global partnership to make available 120 million affordable, quality COVID-19 rapid tests for low- and middle-income countries",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "Managing the COVID-19 infodemic: Promoting healthy behaviours and mitigating the harm from misinformation and disinformation",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "WHO’s three messages for UNGA75",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "COVID-19 could reverse decades of progress toward eliminating preventable child deaths, agencies warn",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "In WHO global pulse survey, 90% of countries report disruptions to essential health services since COVID-19 pandemic",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "172 countries and multiple candidate vaccines engaged in COVID-19 vaccine Global Access Facility",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "Global polio eradication initiative applauds WHO African region for wild polio-free certification",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "World Humanitarian Day 2020: A tribute to aid workers on the front lines",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "Plane carrying WHO trauma and surgical supplies arrives in Beirut, Lebanon",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "COVID-19 Emergency Committee highlights need for response efforts over long term",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "WHO statement on heated tobacco products and the US FDA decision regarding IQOS",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "World Hepatitis Day: fast-tracking the elimination of hepatitis B among mothers and children",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "New COVID-19 Law Lab to provide vital legal information and support for the global COVID-19 response",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "WHO Director-General pays tribute to Spain’s sacrifices and leadership to confront COVID-19",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "More than 150 countries engaged in COVID-19 vaccine global access facility",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "WHO and UNICEF warn of a decline in vaccinations during COVID-19",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "As more go hungry and malnutrition persists, achieving Zero Hunger by 2030 in doubt, UN report warns",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "Independent evaluation of global COVID-19 response announced",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "UN Public Service Day",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "WHO experts to travel to China",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "WHO: access to HIV medicines severely impacted by COVID-19 as AIDS response stalls",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "WHO discontinues hydroxychloroquine and lopinavir/ritonavir treatment arms for COVID-19",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "Listings of WHO’s response to COVID-19",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "ACT-Accelerator update",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "IOC joins forces with WHO and the United Nations to fight COVID-19",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "The World Health Organization reminds public to remain vigilant through Mr Bean’s Essential COVID-19 Checklist",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "Countries failing to prevent violence against children, agencies warn",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "WHO welcomes preliminary results about dexamethasone use in treating critically ill COVID-19 patients",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "A cluster of COVID-19 in Beijing, People’s Republic of China",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "World Food Safety Day 2020: UN experts in Facebook live event on 5 June 2020",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "Statement from Dr Mike Ryan, Executive Director, WHO Health Emergencies Programme at the Yemen High-level Pledging Conference",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "Stop tobacco industry exploitation of children and young people",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "The World Health Organization, UN Foundation and Illumination partner on health messages",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "Countries failing to stop harmful marketing of breast-milk substitutes, warn WHO and UNICEF",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "At least 80 million children under one at risk of diseases such as diphtheria, measles and polio as COVID-19 disrupts routine vaccination efforts, warn Gavi, W…",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "Smithsonian Science Education Center With Support of the World Health Organization Launches New COVID-19 Guide for Youth",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "WHO and UNHCR join forces to improve health services for refugees, displaced and stateless people",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "WHO and Costa Rica preview technology pooling initiative to ensure access to COVID-19 health products for all",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "WHO: People living longer and healthier lives but COVID-19 threatens to throw progress off track",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "WHO statement: Tobacco use and COVID-19",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "WHO Statement on false allegations in Der Spiegel",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "Billions worldwide living with herpes",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "WHO reports fivefold increase in cyber attacks, urges vigilance",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "Hard fought gains in immunization coverage at risk without critical health services, warns WHO",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "UN agencies issue urgent call to fund the global emergency supply system to fight COVID-19",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "WHO guidance helps detect iron deficiency and protect brain development",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "ITU-WHO Joint Statement: Unleashing information technology to defeat COVID-19",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "Joint statement by WTO Director-General Roberto Azevêdo and WHO Director-General Tedros Adhanom Ghebreyesus",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "Children’s story book released to help children and young people cope with COVID-19",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "Joint Leaders' statement - Violence against children: A hidden crisis of the COVID-19 pandemic",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "WHO and partners call for urgent investment in nurses",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "WHO and Global Citizen announce: 'One World: Together at home' Global Special to support healthcare workers in the fight against the COVID-19 pandemic",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "#BeActive for the UN International Day of Sport for Development and Peace",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "IPA, WHO and UNICEF launch Read the World on International Children’s Book Day to support children and young people in isolation",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "WHO releases guidelines to help countries maintain essential health services during the COVID-19 pandemic",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "Iraq needs $325 million for emergency health care, says World Health Organization",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "WHO Director-General calls on G20 to Fight, Unite, and Ignite against COVID-19",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "Statue commemorates smallpox eradication",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "Ensuring continuity of TB services during the COVID-19 pandemic",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "Hope for 11 million children facing death from illnesses",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "Key step forward on International Health Rules",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "SARS outbreak contained worldwide",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "Update 31 - Coronavirus never before seen in humans is the cause of SARS",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "End in sight, but flare-ups likely in the Ebola outbreak in the Democratic Republic of the Congo",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "Shortage of personal protective equipment endangering health workers worldwide",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "Global leaders intensify commitment to prevent leading childhood killer - measles",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "International spread of disease threatens public health security",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "WHO calls on malaria-endemic countries to strengthen monitoring of antimalarial drug efficacy",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "Landmark agreement improves global preparedness for influenza pandemics",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "Dead and injured following attacks on Ebola responders in the Democratic Republic of the Congo",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "Health in all policies: the case of air pollution, urban health and sustainability",
+   "reason": "excluded: no country, city or regional term in scope"
+  },
+  {
+   "source": "who-news",
+   "title": "Major milestone for WHO-supported Ebola vaccine",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "Universal Health Coverage Passes Key Global Milestone",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "Multilateral agencies launch a joint plan to boost global health goals",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "Call for action to reduce the harmful use of alcohol",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "Tropical Data: a WHO-led initiative to help national programmes collect and do more with their data",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "WHO launches new report on the global tobacco epidemic",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "World hunger is still not going down after three years and obesity is still growing – UN report",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "WHO highlights devastating global impact of drowning",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "WHO updates personal protective equipment guidelines for Ebola response",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "who-news",
+   "title": "WHO recommends 29 ways to stop surgical infections and avoid superbugs",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
    "source": "hei",
    "title": "New resource: TRACER research program factsheet",
    "reason": "excluded: no country, city or regional term in scope"
@@ -718,166 +1143,6 @@
    "source": "hei",
    "title": "HEI Energy publishes two investigators' reports",
    "reason": "excluded: no country, city or regional term in scope"
-  },
-  {
-   "source": "mongabay-global",
-   "title": "Australian state to phase out native forest logging by 2030 as market, ecological risks align",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "mongabay-global",
-   "title": "Latest mining waste spill in Zambia raises concerns over environmental oversight",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "mongabay-global",
-   "title": "In 2026, tigers grab headlines among big cats in Nepal",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "mongabay-global",
-   "title": "Congo’s endangered gorillas get a ray of hope",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "mongabay-global",
-   "title": "‘Strange laughter’: Zanzibar’s small, furry elephant cousin could fall silent",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "mongabay-global",
-   "title": "As manatees reappear across the Caribbean, conservationists push for regional cooperation",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "mongabay-global",
-   "title": "Indigenous hunters in Canada help scientists detect caribou disease, likely worsened by climate change",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "mongabay-global",
-   "title": "Giant dung beetles help chimpanzees regenerate rainforests",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "mongabay-global",
-   "title": "What wildlife rangers know about hungry elephants could reshape coexistence in Sri Lanka",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "mongabay-global",
-   "title": "Magenta orchid discovery highlights rich biodiversity in Tanzanian mountains",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "mongabay-global",
-   "title": "From shark meat to turtle eggs, stories that helped make a difference",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "mongabay-global",
-   "title": "Five extreme weather events in 2026 where climate change played a central role",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "mongabay-global",
-   "title": "Sri Lanka seizure highlights growing trade in unprotected insects and invertebrates",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "mongabay-global",
-   "title": "New spider species in Thailand camouflages itself with a thick coat of soil",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "mongabay-global",
-   "title": "Botanists discover a new tree species and reclassify another in China",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "mongabay-global",
-   "title": "Columbia River headwaters offer connected lands for wildlife, even as climate warms",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "mongabay-global",
-   "title": "Human-made noise changes 80% of species studied, analysis finds",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "mongabay-global",
-   "title": "These two traits spark demand for Australian reptiles in global pet trade, researchers find",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "mongabay-global",
-   "title": "Getting up close and personal with Tasmania’s tallest trees",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "mongabay-global",
-   "title": "Young people take on the challenges of protecting the natural world in 2026",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "mongabay-global",
-   "title": "Mass sea turtle deaths in the Philippines reach 247 as authorities search for causes",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "mongabay-global",
-   "title": "First ‘state of the Arctic’ report published without NOAA support paints grim picture",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "mongabay-global",
-   "title": "Bezos Earth Fund’s Cristián Samper on the promise — and limits — of conservation philanthropy",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "mongabay-global",
-   "title": "A trip through a wolf’s gut helps blueberries grow",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "mongabay-global",
-   "title": "This ancient plant is saving Mali’s herds",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "mongabay-global",
-   "title": "Former shark hunters turn frontline guardians in eastern Indonesia: Interview with Rafid Shidqi",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "mongabay-global",
-   "title": "Dove population in Bangladesh grows after air rifle ban, but hunting and conflict continue",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "mongabay-global",
-   "title": "The hazy supply chain behind Chiang Mai’s smoke season",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "mongabay-global",
-   "title": "Clearing peatlands in West Kalimantan expose loophole in pulp and paper giant APP’s sustainability pledge",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "mongabay-global",
-   "title": "Landslide kills at least 23 in Peru as El Niño brings heavy rains",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "mongabay-global",
-   "title": "Volunteer fire brigades face hurdles and funding gaps as Brazil’s Amazon burns",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "mongabay-global",
-   "title": "What’s in a name? For little-known kelp forests, the chance at protection",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
   },
   {
    "source": "eco-business",
@@ -971,6 +1236,21 @@
   },
   {
    "source": "the-hindu-environment",
+   "title": "Despite nest protection, trawlers and unused TEDs endanger olive ridleys off Andhra Pradesh coast",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "the-hindu-environment",
+   "title": "Coastal communities turn guardians of olive ridley nests in Andhra Pradesh",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "the-hindu-environment",
+   "title": "El Niño 2026: How a warming Pacific triggered climate disruptions across the world",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "the-hindu-environment",
    "title": "New species discovered in India in 2026 | Green Humour by Rohan Chakravarty",
    "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
   },
@@ -987,6 +1267,11 @@
   {
    "source": "the-hindu-environment",
    "title": "A tiger’s escape offers lessons in preparedness",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "the-hindu-environment",
+   "title": "Which are India’s earthworms? Lack of DNA data leaves them unmapped",
    "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
   },
   {
@@ -1245,26 +1530,6 @@
    "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
   },
   {
-   "source": "the-hindu-environment",
-   "title": "Supersized El Niño to persist into 2027, prolonging extreme weather risk: WMO",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "the-hindu-environment",
-   "title": "Make the maker pay: why India needs a medicine take-back law",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "the-hindu-environment",
-   "title": "Warmer winter in the offing on the back of El Nino: IMD",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "the-hindu-environment",
-   "title": "'Horrifying' heat: November record so far above normal, it hit levels not expected until 2030s",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
    "source": "daily-star-environment",
    "title": "Crores spent, yet cities struggle to breathe",
    "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
@@ -1313,6 +1578,76 @@
    "source": "daily-star-environment",
    "title": "CEPZ treatment plant: Repeated fines fail to curb industrial wastewater pollution",
    "reason": "excluded: matches 'sediment|wastewater|groundwater|seawater|river water|aquatic'"
+  },
+  {
+   "source": "kathmandu-post",
+   "title": "Three Category A players fetch maximum Rs750,000 at Xtreme NFL auction",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "kathmandu-post",
+   "title": "PM Shah, Rabi Lamichhane and senior officials in Chitwan",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "kathmandu-post",
+   "title": "National Sports Council declares NOC general assembly illegal",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "kathmandu-post",
+   "title": "Commercial banks emerge as investors shift away from hydropower stocks",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "kathmandu-post",
+   "title": "IPO logjam keeps Rs71 billion out of the market",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "kathmandu-post",
+   "title": "Even gods must die when the dance ends",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "kathmandu-post",
+   "title": "When love wore a traditional Newar mask",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "kathmandu-post",
+   "title": "History under scrutiny in ‘Rana: Kaal, Karta ra Kitab’",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "kathmandu-post",
+   "title": "Things to do in Kathmandu Valley next week",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "kathmandu-post",
+   "title": "Can Fapla become a game-changer for far-western Nepal?",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "kathmandu-post",
+   "title": "Government pushes for early end to special session, opposition resists",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "kathmandu-post",
+   "title": "Nepal plans legal framework for citizens abroad to vote in elections",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "kathmandu-post",
+   "title": "Infra minister’s threats fail to get stalled projects moving",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
+  },
+  {
+   "source": "kathmandu-post",
+   "title": "China agrees to expand development programme in Nepal’s northern districts",
+   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
   },
   {
    "source": "kathmandu-post",
@@ -1367,341 +1702,6 @@
   {
    "source": "kathmandu-post",
    "title": "PM Shah visits Hetauda, heads to Chitwan",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "South Korea says suspected AI hack exposes data of 860,000 travellers",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "Sugarcane farmers padlock Siraha sugar mill over purchase price",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "Families claim remains of Bhotekoshi flood victims after DNA identification",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "Wider Postal Highway brings more traffic, road crashes to Bardiya",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "Xtreme NFL auction to put ten clubs’ recruitment plans to the test",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "Smoking is fuelling heart attacks among young Nepalis",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "Kuala Lumpur exhibition examines the far-reaching impact of Nepal’s labour migration",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "Rahul begins pro career with Surya Nepal Central Open title",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "No uniformity in unpackaged milk prices, rates vary from dairy to dairy",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "Gokarneshwar Municipality to build hostel for children orphaned by floods",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "Five-party alliance averts Madhesh assembly dissolution. Saroj Kumar Yadav named new chief minister",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "Indian police’s high-handedness in Nepal raises serious questions",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "Nepal, India propose January talks to open two-way Bhairahawa air route",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "Nepal’s press watchdog fields YouTube complaints under a print-era law",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "At Fire and Ice Pizzeria, the best thing isn’t the pizza",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "Gorkhapatra suspends four journalists for misidentifying living reporters as dead soldiers",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "Saroj Kumar Yadav appointed Madhesh chief minister with support of 76 lawmakers",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "Why Sebon needs to speed up IPO approvals",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "What happens when AI learns patriarchy",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "How Eisenkot is Netanyahu 2.0",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "Jealousy List: Stories about Nepal I wish we’d published in 2026",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "Shah, Modi discuss Nepal-India ties in telephone conversation",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "Rohit Paudel named ambassador for Under-19 Women’s T20 World Cup",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "Draft media bill proposes jail terms and fines for prohibited content",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "Christmas truce takes effect in war-weary Ukraine",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "JSP-Nepal leader Saroj Kumar Yadav to stake claim to form Madhesh government",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "Malaysia arrests diplomat over fees collected from Nepali workers",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "kathmandu-post",
-   "title": "Flood-hit pipeline leaves thousands in Bidur without regular water supply",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dawn",
-   "title": "On Quaid’s 150th birth anniversary, rulers pledge to demonstrate practical commitment to his ideals",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dawn",
-   "title": "President, PM praise Christian community's contributions to Pakistan's development in Christmas messages",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dawn",
-   "title": "Govt withdraws Al Jazeera's operating permission over regulatory non-compliance",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dawn",
-   "title": "ECP hands disputed village to Rawalpindi, tells Islamabad to correct its maps",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dawn",
-   "title": "138 officials served notices over social media activity",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dawn",
-   "title": "King Charles III says new technology must not 'eclipse' our humanity",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dawn",
-   "title": "Bangladesh ex-PM Hasina to return home via land border on Monday: party",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dawn",
-   "title": "Police arrest suspect in Karachi's PECHS triple murder case",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dawn",
-   "title": "'Pink for girls and blue for boys': Punjab CM Maryam says students to get Apple laptops",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dawn",
-   "title": "12 suspects arrested, case registered in connection with suicide attack in Khyber",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dawn",
-   "title": "'Amazing opportunity': Shorter PSL season, family time lure Mitchell Marsh away from IPL",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dawn",
-   "title": "Communications minister expresses concern over disruptions caused by dense fog on motorways",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dawn",
-   "title": "China vows to retaliate against US chip export controls",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dawn",
-   "title": "Several people injured in strikes on Ukraine's Zaporizhzhia, authorities say",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dawn",
-   "title": "Astronauts conduct 6-hour spacewalk in bid to repair critical space station cooling system",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dawn",
-   "title": "Shield investors from red tape, PM orders",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dawn",
-   "title": "IMF call to lower income tax threshold questioned",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dawn",
-   "title": "Special coin issued on Quaid’s 150th birthday",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dawn",
-   "title": "Karachi braces for colder nights as mercury may dip to single digit",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dawn",
-   "title": "Three Discos’ bids by May",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dawn",
-   "title": "Iraqis return to deserted Saddam hometown after years away",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dawn",
-   "title": "Jinnah at 150",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dawn",
-   "title": "Jinnah still steers Pakistan’s foreign policy",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dawn",
-   "title": "In pictures: Churches across Pakistan mark Christmas with special services",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dawn",
-   "title": "Dark web content: Lahore man gets death for killing stepson after torture, rape",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dawn",
-   "title": "Twin infants thrown out of apartment window in Paris",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dawn",
-   "title": "US judge temporarily blocks Trump’s effort to deport Somali refugees",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dawn",
-   "title": "The real Jinnah: Separating fact from fiction in the Quaid's enduring legacy",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "dawn",
-   "title": "SECP names 82 illegal investment schemes",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "straits-times-asia",
-   "title": "Pakistan shuts Al Jazeera office after network’s coverage of militant attack",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "straits-times-asia",
-   "title": "At least five workers killed in coal mine explosion in India's Meghalaya, local media reported",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "straits-times-asia",
-   "title": "Indonesia to close its popular Mount Rinjani hiking trails for three months from Jan 1",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "straits-times-asia",
-   "title": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "straits-times-asia",
-   "title": "Ousted Bangladesh PM Sheikh Hasina plans to return on Dec 28 despite risks",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "straits-times-asia",
-   "title": "Probe finds Japan defence chief failed to seek info on officer’s death",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "straits-times-asia",
-   "title": "Malaysian PM Anwar says he advised King to accept Ahmad Zahid’s resignation as DPM",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "straits-times-asia",
-   "title": "Japan department stores’ tax-free sales in November fall 17%",
-   "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
-  },
-  {
-   "source": "straits-times-asia",
-   "title": "Japan residents sue GLP to halt data centre project, first suit against developer",
    "reason": "excluded: no air-pollution term in the title (and fewer than two in the summary)"
   }
  ],
@@ -1775,29 +1775,24 @@
    "title": "Thailand plans artificial rain operations to tackle PM2.5 pollution",
    "decision": "merged",
    "reason": "same signal ID"
-  },
-  {
-   "title": "Bangkok suffers highest smog level as harmful dust blankets half of Thailand",
-   "decision": "merged",
-   "reason": "same signal ID"
   }
  ],
- "finished_at": "2026-12-25T19:52:01Z",
+ "finished_at": "2026-12-26T08:42:43Z",
  "totals": {
-  "fetched": 424,
+  "fetched": 473,
   "included": 15,
-  "excluded": 409,
-  "new": 0,
+  "excluded": 458,
+  "new": 1,
   "updated": 0,
-  "duplicates": 15,
+  "duplicates": 14,
   "url_changed": 0,
   "skipped_old": 0,
   "held_for_review": 0
  },
- "records_in_store": 175,
- "sources_ok": 19,
+ "records_in_store": 176,
+ "sources_ok": 18,
  "sources_attempted": 20,
  "schema_errors": [],
  "outcome": "partial",
- "review_queue": 175
+ "review_queue": 176
 }
