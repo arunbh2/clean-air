@@ -908,6 +908,62 @@
    "feed_run_id": "run-20261123T114338Z"
   },
   {
+   "signal_id": "sig-1a43b7ec1c11",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.71254/zy2x2q34",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.71254/zy2x2q34",
+   "title_original": "ASSESSING AIR QUALITY AT HAU GIANG INDUSTRIAL ZONE USING CONTINUOUS MONITORING DATA",
+   "language": "en",
+   "publisher": "Electronic Journal of Agriculture and Environment",
+   "journal": "Vietnam Journal of Agriculture and Environment",
+   "publication_type_in_source": "journal-article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2026-12-28",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-22T12:03:54Z",
+   "discovered_at": "2026-12-28T09:51:04Z",
+   "last_checked_at": "2026-12-28T09:51:04Z",
+   "countries": [
+    "vietnam"
+   ],
+   "country_basis": "summary names Vietnam",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "exposure",
+    "governance",
+    "kilns-industry",
+    "monitoring"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "airshed-management-plans",
+    "community-led-monitoring",
+    "continuous-emissions-monitoring",
+    "independent-evaluation",
+    "industrial-boiler-transition",
+    "kiln-transition",
+    "low-cost-sensors-action"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (air quality); summary names Vietnam",
+   "content_flags": [],
+   "feed_run_id": "run-20261228T095104Z"
+  },
+  {
    "signal_id": "sig-1b0fe8bf88a6",
    "source_registry_id": "mongabay-global",
    "also_listed_by": [],
@@ -1089,7 +1145,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-21T08:57:41Z",
-   "last_checked_at": "2026-12-27T18:53:29Z",
+   "last_checked_at": "2026-12-28T09:51:04Z",
    "countries": [
     "indonesia"
    ],
@@ -1558,7 +1614,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-24",
    "discovered_at": "2026-12-24T08:54:02Z",
-   "last_checked_at": "2026-12-27T18:53:29Z",
+   "last_checked_at": "2026-12-28T09:51:04Z",
    "countries": [
     "pakistan"
    ],
@@ -3120,7 +3176,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-22T07:04:34Z",
    "discovered_at": "2026-12-22T08:57:26Z",
-   "last_checked_at": "2026-12-27T18:53:29Z",
+   "last_checked_at": "2026-12-28T09:51:04Z",
    "countries": [
     "india"
    ],
@@ -4386,6 +4442,56 @@
    "feed_run_id": "run-20261221T220537Z"
   },
   {
+   "signal_id": "sig-6900d9519d35",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.63064/khtnmt.2026.932",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.63064/khtnmt.2026.932",
+   "title_original": "APPLICATION OF THE METI-LIS MODEL FOR ASSESSING AIR POLLUTION IMPACTS OF THE NEOTEK VIETNAM INDUSTRIAL PLANT PROJECT - HAM KIEM II INDUSTRIAL PARK, LAM DONG",
+   "language": "en",
+   "publisher": "Hanoi University of Natural Resources and Environment",
+   "journal": "Tạp chí khoa học Tài nguyên và Môi trường",
+   "publication_type_in_source": "journal-article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2026-12-28",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-28T05:01:02Z",
+   "discovered_at": "2026-12-28T09:51:04Z",
+   "last_checked_at": "2026-12-28T09:51:04Z",
+   "countries": [
+    "vietnam"
+   ],
+   "country_basis": "title names Vietnam",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "dust-construction",
+    "kilns-industry"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "continuous-emissions-monitoring",
+    "industrial-boiler-transition",
+    "kiln-transition"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (air pollut); title names Vietnam",
+   "content_flags": [],
+   "feed_run_id": "run-20261228T095104Z"
+  },
+  {
    "signal_id": "sig-6914a26f6f68",
    "source_registry_id": "dawn",
    "also_listed_by": [],
@@ -4584,7 +4690,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-22",
    "discovered_at": "2026-12-22T20:26:40Z",
-   "last_checked_at": "2026-12-27T18:53:29Z",
+   "last_checked_at": "2026-12-28T09:51:04Z",
    "countries": [
     "india"
    ],
@@ -4729,7 +4835,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-18T08:19:36Z",
-   "last_checked_at": "2026-12-27T18:53:29Z",
+   "last_checked_at": "2026-12-28T09:51:04Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -4821,7 +4927,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-10T16:53:45Z",
-   "last_checked_at": "2026-12-27T18:53:29Z",
+   "last_checked_at": "2026-12-28T09:51:04Z",
    "countries": [
     "india"
    ],
@@ -4864,7 +4970,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-23",
    "discovered_at": "2026-12-23T08:49:41Z",
-   "last_checked_at": "2026-12-27T18:53:29Z",
+   "last_checked_at": "2026-12-28T09:51:04Z",
    "countries": [
     "india"
    ],
@@ -5053,7 +5159,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-23T10:02:31Z",
    "discovered_at": "2026-12-23T19:58:33Z",
-   "last_checked_at": "2026-12-27T18:53:29Z",
+   "last_checked_at": "2026-12-28T09:51:04Z",
    "countries": [
     "india"
    ],
@@ -5719,7 +5825,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-27T18:53:29Z",
+   "last_checked_at": "2026-12-28T09:51:04Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -5771,7 +5877,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-23T21:02:53Z",
    "discovered_at": "2026-12-24T08:54:02Z",
-   "last_checked_at": "2026-12-27T18:53:29Z",
+   "last_checked_at": "2026-12-28T09:51:04Z",
    "countries": [
     "indonesia"
    ],
@@ -6870,7 +6976,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-27T18:53:29Z",
+   "last_checked_at": "2026-12-28T09:51:04Z",
    "countries": [
     "india"
    ],
@@ -7063,7 +7169,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-27T18:53:29Z",
-   "last_checked_at": "2026-12-27T18:53:29Z",
+   "last_checked_at": "2026-12-28T09:51:04Z",
    "countries": [
     "thailand"
    ],
@@ -7448,7 +7554,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-25T09:02:50Z",
-   "last_checked_at": "2026-12-27T18:53:29Z",
+   "last_checked_at": "2026-12-28T09:51:04Z",
    "countries": [
     "thailand"
    ],
