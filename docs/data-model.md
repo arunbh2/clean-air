@@ -12,6 +12,8 @@ One canonical record in `research/`. Everything public is generated from it by `
 | `data/review-events.csv` | `event_id` | append-only history of passage reviews (one row per review event, bound to the claim text read; explicit `supersedes`). Rules in `docs/review-history.md`; changes only through `tools/review_events.py` |
 | `data/passage-reviews.csv` | `claim_id` | generated view: the effective review per claim (located, partial, not_located) with notes. Same columns as before; never edited by hand |
 | `data/verification.csv`, `data/source-checks.csv` | claim / source | earlier figure-level verification and reachability (kept) |
+| `data/review-provenance.yml` | kind id | the six kinds of review provenance (automated passage match, AI-assisted reading, earlier reading with reviewer not recorded, documented editorial review, independent technical review, independent evaluation of an intervention), what each shows and does not show; versioned, adopted 23 December 2026 |
+| `data/documented-reviews.csv` | `review_id` (DRnnnn) | documented editorial reviews and independent technical reviews only: kind, record, scope, reviewer role (never a name), dates, documentation. Empty until a real review is documented; never backdated and never an upgrade of an existing reading (`tools/check_review_provenance.py`) |
 | `data/corrections.csv` | `correction_id` (CRnnn) | what changed, earlier wording, reason, date |
 | `data/changelog.csv` | `change_id` | dated public changes (feed) |
 | `data/organisations.csv`, `projects.csv`, `organisation-project-roles.csv`, `funding-flows.csv`, `programmes.csv`, `funders.csv` | org / J / role / FL / P / funder | the organisations and funding atlas |
@@ -38,8 +40,8 @@ One canonical record in `research/`. Everything public is generated from it by `
 | State | Meaning | Counts in this build |
 |---|---|---|
 | `passage_found` | either an automated window of up to three sentences in an accessible copy holds every figure in the claim and at least 35% of its content words (50% when the claim has no figures), or a reviewer located the passage (recorded in `data/passage-reviews.csv`) | 201 (142 automated, 40 reviewer-located, 19 main passage located with remaining figures found elsewhere in the same source) |
-| `needs_manual_review` | the passage check did not confirm it, but an earlier human review recorded "supported"; a person has to locate the passage | 18 (each with a reviewer note saying what is missing) |
-| `source_accessible_passage_not_found` | text read, no supporting passage, no earlier human support | 0 |
+| `needs_manual_review` | the passage check did not confirm it, but an earlier reading recorded "supported" (who prepared it was not recorded); the passage has to be located again | 18 (each with a reviewer note saying what is missing) |
+| `source_accessible_passage_not_found` | text read, no supporting passage, no earlier reading recorded support | 0 |
 | `not_accessible` | no text could be obtained automatically (not the same as a dead link) | 3 |
 
 Gate: any claim after C222 that is marked `read` must be `passage_found`, or the validator fails. Claims C001 to C222 are reported as they stand, so the 18 awaiting review are visible on the claim register, in packs and in `claims.json`. **Limitation:** the matcher works on extracted text; passages from tables can read as a jumble (for example C001), and a match on figures plus wording is strong evidence of support, not proof of correct interpretation.

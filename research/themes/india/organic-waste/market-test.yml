@@ -91,7 +91,7 @@ findings:
     claim_ids: [C332, C333, C334, C335, C331]
     basis: organisation-reported
     scope: "A worker-owned cooperative with a city contract from 2008."
-    shows: "Members earn from customer fees and from selling recyclables; collectors serving slum households also receive a per-household payment from the city."
+    shows: "Members earn from customer fees and from selling recyclables. Collectors also receive a per-household payment from the city for homes in low-income settlements, a category the World Resources Institute reports under the city's administrative term 'slum households'."
     limit: "The figures come from different years and count different things: more than 2,100 members and 360,000 homes; more than 3,000 women workers and 600,000 homes in 2018; about 80 per cent of citizens. They are not combined here. No source read reports a payment specifically for wet waste."
     next_question: "Who pays for the time spent separating wet waste, and who keeps the income from recyclables?"
     decision: "How a service contract can pay for separation without cutting recyclables income."
@@ -164,7 +164,7 @@ contrast:
     basis: case-page
     scope: "Faecal sludge co-composting in a Bangladeshi town, a different material and a different country."
     shows: "The compost from the plant is sold to farmers."
-    limit: "Not evidence about Indian market vegetable waste. Repeat purchases, prices, workers' earnings and air effects are not reported in the sources read."
+    limit: "Not evidence about Indian market vegetable waste. Repeat purchases, prices, workers' earnings and air effects are not reported in the sources read. The case page gives no publication date, so when the sale was reported is not known."
     next_question: "Does any Indian market stream have a comparable record of sales to farmers?"
     decision: "None for India; shown only to separate one sale from repeat demand."
 
@@ -279,7 +279,7 @@ methane_steps:
   - "Check additionality: waste already going to another suitable use earns no avoided-landfill credit."
   - "Record the waste composition, and where rejected loads and residues go."
   - "Count emissions from treatment itself, gas leaks, and days the plant does not run."
-  - "Keep annual and lifetime figures apart, and never multiply one month's tonnage by an arbitrary factor."
+  - "Keep annual and lifetime figures apart; one month's tonnage multiplied by an arbitrary factor is not an annual figure."
   - "Use a recognised method for the scope, such as a first-order decay model or a scenario tool."
 methane_metric_note: "Report methane in tonnes of methane, and separately as CO2-equivalent with the time horizon and factor stated. The factor differs by time horizon: for non-fossil methane the IPCC gives 27.0 over 100 years and 79.7 over 20 years."
 methane_metric_claims: [C432]
@@ -366,19 +366,19 @@ trace_not_found: "We looked for the operating tender and its award, a signed ser
 trace_records:
   - record: "The operating contract and the new award"
     would_show: "Who carries downtime, the payment period and the remedy."
-    decision: "Renew only if the contract names a fallback destination and a payment period."
+    decision: "The renewal test: does the contract name a fallback destination and a payment period?"
   - record: "The department's payment record for the contractor's bills"
     would_show: "Whether bills were paid late, and by how much."
-    decision: "If payment was late, fix the payment terms before blaming the plant."
+    decision: "If payment was late, the payment terms are the first thing to examine, before the plant."
   - record: "The operating-day log since March 2026"
     would_show: "Whether the restart lasted."
-    decision: "Renew on a record of operating days, not on one statement."
+    decision: "A log of operating days, rather than one statement, shows whether the restart has lasted."
   - record: "Monthly electricity bills before and after"
     would_show: "The avoided expense, at the tariff the market would have paid."
-    decision: "Count the saving as avoided expense, separate from any cash received."
+    decision: "The saving is an avoided expense, counted separately from any cash received."
   - record: "Dump-yard gate records during the stoppage"
     would_show: "Where the waste went and how much."
-    decision: "Size the interim budget and the fallback destination."
+    decision: "The basis for sizing the interim budget and the fallback destination."
 trace_contrast: "A clearly labelled comparison, not the same project: Indore's plant had a planned municipal purchase of at least half its gas. A ground report nine months after opening said the plant was fuelling 146 city buses and selling the rest to the regional gas supplier, and a bus operator said an 8 km detour to refuel cancelled the Rs 5 per kg discount. We did not find settlement records for either buyer."
 trace_contrast_claims: [C429, C443, C440, C442]
 

@@ -18,6 +18,8 @@ STEPS = [
     ("Rating change propagates to the page", T("site", "qa", "rating_change_test.py")),
     ("Editorial voice on generated copy", T("tools", "check_voice.py")),
     ("Voice checker fails on bad fixture", T("tools", "check_voice.py") + ["--self-test"]),
+    ("Review provenance: six kinds, documented reviews only, no backdating or upgrades", T("tools", "check_review_provenance.py")),
+    ("Review provenance checks fail on injected faults", T("tools", "check_review_provenance.py") + ["--self-test"]),
     ("Design guardrails (stripes, cards, type, colours, contrast, budget)", T("tools", "check_design.py")),
     ("Design checkers fail on bad fixtures", T("tools", "check_design.py") + ["--self-test"]),
     ("Internal links, anchors, URL shape, first answers", T("tools", "check_links.py")),

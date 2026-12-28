@@ -11,7 +11,7 @@ Add `--browser` to include the Playwright and axe suite (needs `site/qa` depende
 ## Add one claim
 
 1. Append a row to `research/data/sources.csv` (next Snnn) if the source is new. Its publication date has to be on or before 22 November 2026.
-2. Append a row to `research/data/claims.csv` (next Cnnn) with the locator, place and period. Write the claim in the site's voice (`docs/editorial-voice.md`).
+2. Append a row to `research/data/claims.csv` (next Cnnn) with the locator, place and period. Write the claim in the site's voice (`docs/editorial-voice.md`, section 11 checklist); rewording an existing claim follows section 10 of that handbook.
 3. Run `python3 research/analysis/passages.py`. If the state is not `passage_found`, mark the claim `provisional` or fix the claim or source. The validator refuses a new `read` claim without a located passage.
 4. Cite it as `[Cnnn]` in any Markdown or CSV text.
 5. `python3 tools/check_all.py`.

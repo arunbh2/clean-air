@@ -113,8 +113,15 @@ evidence map must change the site.
 
 ### 7. Three-audience governance (`docs/three-audiences-governance-brief.md`)
 Every change serves the human reader, the maintainer and the AI agent from **one canonical record** in `research/`.
-- **Voice** (`docs/editorial-voice.md`): no "should"/"must" in the site's own voice, no blame wording, no em dashes in
-  site-authored prose, no rankings, no hype; legal duties reported as "the rule requires". Enforced by `tools/check_voice.py`.
+- **Voice** (`docs/editorial-voice.md`, the single publishing standard; shares Common Shade's editorial philosophy): no "should"/"must"
+  or orders in the site's own voice, no blame or suspicion wording, no em dashes in site-authored prose, no rankings, no hype, British
+  spelling, rights-based language (persons with disabilities, older persons, waste pickers); legal duties reported as "the rule requires";
+  court findings and rankings only with their source. Never say who reviewed a record or present an automated match as a verification.
+  Six kinds of review provenance stay apart (`research/data/review-provenance.yml`); a human or independent review is claimed only by citing a
+  documented review in `research/data/documented-reviews.csv` (no backdating, no upgrading existing records; `tools/check_review_provenance.py`).
+  Applies to every page, record, systems-map statement, decision pathway, country and thematic edition, calculator, signal and machine-readable
+  output, now and in future. Enforced by `tools/check_voice.py` with the versioned rules in `tools/voice-rules.json` (self-test: `--self-test`);
+  narrow exceptions in `tools/voice-exceptions.csv`, review dispositions in `tools/voice-dispositions.csv`.
 - **Design** (`docs/design-guardrails.md`, `tools/design-tokens.json`): tokens only, four container families, no left
   stripes, shadows or gradients, minimum 12px text, zoom-safe at 320px with 200% text. Enforced by `tools/check_design.py` and `site/qa/qa.js`.
 - **Evidence** (`docs/data-model.md`): every claim has a passage-level state in `research/data/claim-passages.csv`

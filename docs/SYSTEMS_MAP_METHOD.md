@@ -1,6 +1,6 @@
 # Systems map method (maintainer edition)
 
-The public method is `research/site-content/systems-map-method.md`, rendered at `/systems-map/method.html`. This file adds the schema and maintenance steps.
+The public method is `research/site-content/systems-map-method.md`, rendered at `/systems-map/method.html`. This file adds the schema and maintenance steps. Every node, edge, loop, lever, journey and evidence-use statement follows the publishing standard in `docs/editorial-voice.md`; an AI-prepared evidence-use draft stays a draft until the editor decides.
 
 ## Model
 

@@ -40,7 +40,7 @@ The brief listed seven selection categories. "A smaller city with limited monito
 
 **Pollution profile.** Annual PM10 of 160–167 µg/m³ at two official stations in 2023–24, against a 60 µg/m³ standard. PM2.5 was not reported at those stations [C062]. Black carbon above 200 µg/m³ was measured near plants in a short 2013 campaign [C064].
 
-**What it shows beyond Delhi.** Where polluters are identifiable and formal, accountability can run through regulation and litigation. Residents' allegations of respiratory harm and heavy-metal contamination are before the National Green Tribunal. Official district health data recorded few lung-disease cases at local centres, which points to weak surveillance rather than absence of harm [C063].
+**What it shows beyond Delhi.** Where polluters are identifiable and formal, accountability can run through regulation and litigation. Residents' accounts of respiratory harm and heavy-metal contamination are before the National Green Tribunal, which has not decided the case. Official district health data recorded few lung-disease cases at local centres, which points to weak surveillance rather than absence of harm [C063].
 
 **Limits.** No independent community health study was found.
 
@@ -72,7 +72,7 @@ The brief listed seven selection categories. "A smaller city with limited monito
 
 **What it shows beyond Delhi.** Cleaner technology can cut emissions while leaving bondage and on-site exposure untouched. No study of workers' outcomes after conversion was found.
 
-**Limits.** Labour evidence comes partly from older advocacy surveys, and regimes vary by state.
+**Limits.** Labour evidence comes partly from older advocacy surveys, and labour arrangements vary by state.
 
 ## Reading across settings
 

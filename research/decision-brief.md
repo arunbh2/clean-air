@@ -20,10 +20,12 @@ People who work outdoors, live in informal housing, or depend on daily earnings 
 The strongest opportunities for a foundation are therefore not new pieces of clean-air hardware. They are three things:
 
 1. making existing protections reach the people they were written for;
-2. backing a proven, low-cost school programme;
+2. backing a low-cost school programme already tested in a randomised trial;
 3. paying for independent evidence before public money is spent on visible but unproven measures.
 
-## Why this matters for vulnerable communities
+<span id="why-this-matters-for-vulnerable-communities"></span>
+
+## Why this matters for the people most exposed
 
 - **The burden is large and Indian evidence now confirms it.** GBD 2019 attributes 1.67 million deaths in 2019 to air pollution [C016]. Studies using Indian death records find mortality rising with PM2.5 even below the national daily limit [C053][C019].
 - **The standard is not safety.** India's annual limit for fine particles is eight times WHO's guideline [C004].
@@ -67,7 +69,7 @@ Both combine strong evidence of harm with institutions that can carry the work a
 - **School air-pollution education.** In a two-year randomised trial across 180 Delhi classes, it improved protective behaviour and reduced reported breathing difficulty [C074]. *Operator:* school systems.
 - **Independent evaluation of public clean-air spending.** The smog-tower evaluation showed what evidence can stop [C077]. Unproven measures are still expanding [C081].
 
-**Test first (classes B–C)**
+**Further testing needed (classes B–C)**
 
 - income continuity for vendors and platform workers through the new social security fund [C103];
 - classroom purifiers, redesigned to avoid the behavioural offset seen in the trial [C075];
@@ -108,7 +110,7 @@ Classroom purifiers clean the air, but in the Delhi trial children's outcomes la
 
 ## Decisions for a foundation
 
-1. **Protection of income, or protection of lungs, or both?** The evidence is strongest that restriction-driven income loss is avoidable and that existing law can address it. Exposure protection for workers is needed but less proven.
+1. **Protection of income, or protection of lungs, or both?** The evidence is strongest that restriction-driven income loss is avoidable and that existing law can address it. Workers' need for exposure protection is documented, but the evidence that protection programmes improve outcomes is weaker.
 2. **Build new things, or make existing institutions deliver?** Welfare boards, school systems, shelter agencies and health departments already carry legal duties. Grants that strengthen their delivery can outlast themselves. Grants that create parallel assets usually cannot.
 3. **How fast to move beyond Delhi-NCR?** The priority groups are anchored where duties, data and partners exist. The same groups live in Patna, Lucknow and Mumbai, and the largest unseen burden lies in under-monitored districts. A second city can be chosen once the first season's results show what transfers.
 

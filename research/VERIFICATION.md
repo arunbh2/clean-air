@@ -1,4 +1,4 @@
-# Phase 2: source verification
+# Source verification
 
 Verification record
 
@@ -24,7 +24,7 @@ Verification record
 
 | Claim | Problem found | Action |
 |---|---|---|
-| C100 | Phase 1 wording (gig workers lose incentives and face penalties for logging off) was **not supported** by the cited source | Rewritten from a Deccan Herald report (21 Dec 2025) of the gig workers' association's demands and a parliamentary committee's recommendations. Report text in sections 03 and 04 and the community matrix corrected |
+| C100 | The first draft's wording (gig workers lose incentives and face penalties for logging off) was **not supported** by the cited source | Rewritten from a Deccan Herald report (21 Dec 2025) of the gig workers' association's demands and a parliamentary committee's recommendations. Report text in sections 03 and 04 and the community matrix corrected |
 | C087 | The 2017 start date for health surveillance came only from search snippets | Rewritten from the Health Ministry advisory letter of 18 Nov 2024, now readable. Date removed. Sections 02 and 07 corrected |
 | C108 | Coverage figures were rounded, and a waste-picker figure had no retrievable source | Exact figures (85,819 profiled; 76,736 PPE kits) used. Waste-picker figure dropped |
 | C079 | The 2021 "80% reduction" claim had no source attached | Sourced to Deccan Herald, 1 Oct 2021 |
@@ -34,7 +34,7 @@ Verification record
 
 ## Upgrades
 
-Five claims marked provisional in Phase 1 rested on sources that were readable in Phase 2. After reading, they were confirmed and upgraded:
+Five claims marked provisional in the first research pass rested on sources that were readable in the full source check. After reading, they were confirmed and upgraded:
 
 - C057: conference-abstract status of the Odisha IQ result confirmed;
 - C064: abstract confirms black carbon above 200 µg/m³ near the plants;
@@ -44,7 +44,7 @@ Five claims marked provisional in Phase 1 rested on sources that were readable i
 
 ## Limits of this verification
 
-- **Figures, not meaning.** Finding a figure in a source shows the number is there. It does not prove the claim reads it correctly. Every numeric claim was written while reading the source in Phase 1. Phase 2 confirms the figures and that the sources are still online.
+- **Figures, not meaning.** Finding a figure in a source shows the number is there. It does not prove the claim reads it correctly. Every numeric claim was written while reading the source in the first research pass. The full source check confirms the figures and that the sources are still online.
 - **Abstract-only sources** (several health studies and the HAPIN trial) were checked against their abstracts. Their methods were not re-examined.
 - **Qualitative claims** were checked by keyword overlap and a read of the claim wording against the source. That is a weaker test than figure matching.
 - **Pages change.** News sites and official portals can change or move. Each check records the date it was made.

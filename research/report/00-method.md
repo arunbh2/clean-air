@@ -74,7 +74,7 @@ The Indian Air Quality Index (AQI), pollutant concentrations, exposure duration 
 - Several important documents were read only as abstracts or summaries. Examples are the full Delhi schools trial paper (not yet published when read) and the HAPIN trial papers.
 - Hindi and other local-language sources were searched only lightly. This is a known gap.
 - Organisational reporting is used for what organisations say they do. It is not used to establish outcomes.
-- Phase 2 of this work will re-fetch every cited URL and flag anything unreachable or unsupported.
+- Every cited URL was then re-fetched in a full source check, and anything unreachable or unsupported was flagged; the results are in the verification record.
 
 ## Quality check
 

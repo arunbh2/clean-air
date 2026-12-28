@@ -1,5 +1,7 @@
 # Latest Signals: maintenance
 
+Review notes ("why it may matter"), summaries and feed entries follow the publishing standard in `docs/editorial-voice.md`; `tools/check_voice.py` reads them in every build. A note never says who reviewed the signal.
+
 ## Commands
 
 ```

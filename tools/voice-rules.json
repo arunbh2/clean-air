@@ -1,0 +1,684 @@
+{
+ "about": "Clean Air editorial rules as data: the single machine-readable configuration read by tools/check_voice.py. docs/editorial-voice.md is the handbook that explains each rule in words. Every rule has a stable id, a layer (A all authored surfaces, B pages and editorial data, C knowledge records, D language and dignity), a severity and fixtures. Severities: hold = the build fails until the text is reworded or a narrow exception is recorded in tools/voice-exceptions.csv; review = the build fails until an editor records a disposition for that exact occurrence in tools/voice-dispositions.csv; cue = listed in the audit report for the periodic review, never blocks. Change a rule only with its examples, and run python3 tools/check_voice.py --self-test.",
+ "version": "2.2.0",
+ "adopted": "CA-VOICE-01 editorial standard (December 2026)",
+ "lineage": "Shares its editorial philosophy with Common Shade (arunbh2/beattheheat-asia data/schema/tone.json, tools/check-voice.js, scripts/editorial-lint.mjs, read at revision 9273cd0a560b). Clean Air keeps its own Python build, evidence standards and identity; intentional differences are listed in docs/editorial-voice.md.",
+ "min_html_pages": 500,
+ "required_outputs": [
+  "index.html",
+  "404.html",
+  "llms.txt",
+  "llms-full.txt",
+  "for-ai.json",
+  "for-ai.txt",
+  "feed.xml",
+  "sitemap.json",
+  "signals/index.html",
+  "signals/feed.xml",
+  "evidence/claims.html",
+  "about/corrections.html",
+  "systems-map/index.html"
+ ],
+ "fixed_strings": [
+  {
+   "text": "Clean Air — home",
+   "where": "aria-label of the header home link (a.brand)",
+   "reason": "Accessible name fixed by CLAUDE.md rule 5; the em dash in it is an owner-approved exception scoped to that attribute only."
+  }
+ ],
+ "rules": [
+  {
+   "id": "A-EMDASH",
+   "family": "em-dash",
+   "layer": "A",
+   "severity": "hold",
+   "rationale": "Em dashes are not used in site-authored prose; a full stop, comma, colon or brackets reads more plainly. Entities and the horizontal bar count too.",
+   "pattern": "[—―]|&mdash;|&#8212;|&#x2014;|(?<=\\w) -- (?=\\w)",
+   "raw": true,
+   "examples": {
+    "fail": [
+     "The plan — approved in 2019 — covers 132 cities.",
+     "Approved &mdash; not disbursed."
+    ],
+    "pass": [
+     "The plan, approved in 2019, covers 132 cities.",
+     "Delhi–NCR"
+    ]
+   }
+  },
+  {
+   "id": "A-CHATTER",
+   "family": "production-chatter",
+   "layer": "A",
+   "severity": "hold",
+   "rationale": "Reader prose carries no production chatter: no internal phase references, build notes, owner-decision labels, reviewer identities or placeholders. Methods, dates, provenance and corrections stay visible in plain words.",
+   "pattern": "\\b(?:Phase [123] (?:verification|re-?check(?:ed|s)?|re-?fetch(?:ed|es)?|confirms?|of this work|wording|work|to confirm|to the figures|will)|Phase [123][:;]|owner decision|AI reviewer|delegated by the editor|TODO|FIXME|TBD|lorem ipsum|(?:CA|OW)-\\d{2}[A-Z]?(?:\\.\\d)?)\\b",
+   "case_sensitive": true,
+   "examples": {
+    "fail": [
+     "Phase 2 will re-fetch every source.",
+     "Pending owner decision."
+    ],
+    "pass": [
+     "The project's second phase began in 2023.",
+     "Checked against the source on 2026-12-23."
+    ]
+   }
+  },
+  {
+   "id": "A-DIRECTIVE",
+   "family": "prescriptive",
+   "layer": "A",
+   "severity": "hold",
+   "rationale": "The site does not instruct readers, cities or funders. Report a legal duty as a fact with its source (the rule requires); turn a loaded question into the decision it serves.",
+   "pattern": "\\b(?:should(?:n't)?|must(?:n't)?|ought to|it is (?:essential|vital|crucial|imperative|critical) (?:that|to)|we urge|we call on|we demand|have no choice|act now|urgent call|stop funding|the only (?:way forward|answer|solution))\\b",
+   "examples": {
+    "fail": [
+     "Cities should renew the contract.",
+     "Should a city renew its organic waste service?",
+     "It is essential that funders act.",
+     "We urge the board to act."
+    ],
+    "pass": [
+     "The rule requires employers to provide masks.",
+     "What would help a city decide whether to renew its organic waste service?"
+    ]
+   }
+  },
+  {
+   "id": "A-REVIEW-CLAIM",
+   "family": "review-provenance",
+   "layer": "A",
+   "severity": "hold",
+   "rationale": "Public text never claims that a person or an independent body reviewed or verified a record unless that review is documented. Six kinds of provenance are kept apart (research/data/review-provenance.yml): an automated passage match, an AI-assisted reading, an earlier reading whose reviewer was not recorded, a documented editorial review, an independent technical review, and an independent evaluation of an intervention (a source). A sentence that claims a human or independent review passes only if it cites a review_id registered in research/data/documented-reviews.csv with a kind that supports the claim. Public text never names the reviewer.",
+   "pattern": "\\b(?:human[- ]review(?:ed|s)?|human[- ]verified|manually (?:verified|checked|reviewed)|checked by (?:a person|people|a human|humans|hand)|reviewed by (?:a person|people|a human|humans|our (?:team|editors?|experts?)|the editor|an editor|editors|experts?|an expert|(?:an )?independent \\w+(?: \\w+)?)|verified by (?:a person|people|a human|humans|our team|the editor|an editor|editors|experts?|an expert|(?:an )?independent \\w+(?: \\w+)?)|fact[- ]checked(?: by)?|independently (?:verified|confirmed|checked|reviewed|validated)|(?:documented |independent )(?:editorial |technical |expert |peer )?review(?:ed)? (?:confirm\\w*|found|recorded|verified)|peer[- ]reviewed by Clean Air|editor[- ](?:reviewed|verified|approved))\\b",
+   "unless": [
+    "\\b(?:not|no|never|without|nor|none)\\b\\s+(?:\\w+\\s+){0,4}(?:human|manually|reviewed|verified|fact|independent|checked|documented)",
+    "\\bindependently confirmed receipt\\b"
+   ],
+   "examples": {
+    "fail": [
+     "An earlier human review recorded the claim as supported.",
+     "Each signal is reviewed by our team before it appears.",
+     "This figure was manually verified.",
+     "The figures were independently verified.",
+     "An independent technical review confirmed the estimate.",
+     "An independent technical review confirmed the estimate (DR0999).",
+     "The passage was checked by a person before publication.",
+     "The figures were independently verified (DR9002)."
+    ],
+    "pass": [
+     "An earlier reading of the source recorded the claim as supported.",
+     "Reviewed by Clean Air.",
+     "The figure was not independently verified.",
+     "No claim has yet had a documented editorial review.",
+     "An independent technical review confirmed the estimate (DR9001).",
+     "A documented editorial review of the passage recorded it as supported (DR9002).",
+     "Independently confirmed receipt: receipt checked against payment records by someone other than the payer.",
+     "Philanthropy funds an independent review of two grants."
+    ]
+   },
+   "unless_documented": {
+    "id": "\\bDR\\d{4}\\b",
+    "kinds": [
+     "documented-human-editorial-review",
+     "independent-technical-review"
+    ],
+    "independent_kinds": [
+     "independent-technical-review"
+    ]
+   }
+  },
+  {
+   "id": "A-REVIEW-EVAL",
+   "family": "review-provenance",
+   "layer": "A",
+   "severity": "hold",
+   "rationale": "A review of a record (a passage match, a reading, an editorial or a technical review) describes the record, not the intervention. It never establishes that a programme or measure works; only an evaluation, cited as a source, can show an effect.",
+   "pattern": "\\b(?:(?:our|this|the|an?|Clean Air's|the site's|editorial|technical|passage|documented)\\s+(?:editorial\\s+|technical\\s+|passage\\s+|documented\\s+)?(?:review|reading|check|verification)s?\\s+(?:shows?|showed|confirms?|confirmed|establish(?:es|ed)|demonstrates?|demonstrated|proves?|proved)\\s+(?:that\\s+)?(?:the\\s+|this\\s+|it\\s+)?(?:intervention|programme|program|response|measure|project|scheme|pilot|approach)?\\s*(?:works|worked|is effective|was effective|improves|improved|reduces|reduced)|verified (?:as )?(?:effective|working|successful)|(?:review|verification) of (?:its|the programme's|the intervention's) (?:effectiveness|impact|success))\\b",
+   "examples": {
+    "fail": [
+     "Our editorial review confirms the programme works.",
+     "The technical review showed that the intervention is effective.",
+     "The scheme was verified as effective."
+    ],
+    "pass": [
+     "An independent evaluation in Delhi found the purifiers cut classroom fine particles [C075].",
+     "A documented editorial review recorded the passage as supported (DR9002).",
+     "The review recorded the claim as supported."
+    ]
+   }
+  },
+  {
+   "id": "A-SUSPICION",
+   "family": "suspicion",
+   "layer": "A",
+   "severity": "hold",
+   "rationale": "Words that plant wrongdoing, even in a denial ('no fraud was alleged'). Describe what the records show and do not show instead. A documented court or audit finding is reported with its institution, duty, period and finding, and held for editorial judgement through a narrow exception if its own words are needed.",
+   "terms": [
+    "mis-selling",
+    "mis-sold",
+    "misselling",
+    "misuse",
+    "misused",
+    "misconduct",
+    "allegation",
+    "allegations",
+    "alleged",
+    "allegedly",
+    "improper",
+    "improperly",
+    "wrongdoing",
+    "fraud",
+    "fraudulent",
+    "malpractice",
+    "compliance failure",
+    "compliance failures",
+    "siphoned",
+    "embezzled"
+   ],
+   "examples": {
+    "fail": [
+     "No fraud was found in the scheme.",
+     "The funds were allegedly diverted."
+    ],
+    "pass": [
+     "The records reviewed do not show whether the payment reached workers."
+    ]
+   }
+  },
+  {
+   "id": "A-ACCUSE",
+   "family": "blame",
+   "layer": "A",
+   "severity": "hold",
+   "rationale": "Accusatory labels assign intent. Name the record and the gap: 'had not issued', 'the plan reviewed does not specify', 'not located in the sources reviewed'.",
+   "pattern": "\\b(?:failed|failure to act|misleading|non-compliant|bad actors?|culprits?|shameful|scandal(?:ous)?|villains?|blame[ds]?|blaming|negligen(?:t|ce)|incompeten(?:t|ce)|disgrace(?:ful)?|turned a blind eye|cover(?:ed)?[- ]up|whitewash(?:ed)?|greedy|predatory|exploitative|propaganda|refused to|ignored by|buried the)\\b",
+   "unless": [
+    "\\bfailed (?:test|tests|sample|samples|batch|unit|units|engines?|filters?|vehicles?)\\b"
+   ],
+   "examples": {
+    "fail": [
+     "The city failed to pay the operator.",
+     "Officials refused to publish the data.",
+     "Residents blame the kilns.",
+     "Officials were negligent over the city's air."
+    ],
+    "pass": [
+     "The city had not paid the operator by May 2025, according to the supervisor quoted by Siasat.",
+     "Twelve per cent of vehicles failed tests at the centre.",
+     "In 2021 a Jakarta court found state officials negligent over the city's air."
+    ]
+   },
+   "unless_clause": [
+    {
+     "hit": "negligen(?:t|ce)",
+     "clause": "\\b(?:courts?|tribunal|ruling|judgment|judges?)\\b[^.;]{0,120}\\bnegligen(?:t|ce)\\b",
+     "why": "A court's finding of negligence, reported in the same clause as the court or ruling that made it, is a documented legal finding, not the site's own accusation."
+    }
+   ]
+  },
+  {
+   "id": "A-PROMO",
+   "family": "hype",
+   "layer": "A",
+   "severity": "hold",
+   "rationale": "Promotional superlatives are sales copy, not evidence.",
+   "pattern": "\\b(?:game[- ]chang\\w*|groundbreaking|ground-breaking|holistic|revolutionary|cutting[- ]edge|world[- ]class|unprecedented|transformative|silver bullet|best[- ]in[- ]class|state[- ]of[- ]the[- ]art|unparalleled|unrivalled|pioneering|landmark|flagship)\\b",
+   "examples": {
+    "fail": [
+     "A groundbreaking programme.",
+     "The flagship scheme."
+    ],
+    "pass": [
+     "The scheme covers 132 cities."
+    ]
+   }
+  },
+  {
+   "id": "A-RANKING",
+   "family": "ranking",
+   "layer": "A",
+   "severity": "hold",
+   "rationale": "No league tables of places, organisations, people, languages or technologies. Comparable data may be shown with units, dates, coverage and limits. Evidence labels describe evidence, not merit.",
+   "pattern": "\\b(?:league tables?|top[- ](?:\\d+|ten|five|three)\\b|(?:the )?(?:best|worst|leading)\\s+(?:ngos?|organisations?|cities|city|countries|country|companies|company|funders?|technolog(?:y|ies)|governments?|states?|performers?|languages?)|ranked (?:first|last|best|worst|top|bottom)|ranking of|best in|worst in|lagging behind|laggards?|leading the way|front[- ]runners?|star performers?|(?:the )?(?:best|worst|cleanest|dirtiest|most polluted|least polluted)\\s+(?:[\\w-]+\\s+){0,2}(?:in|of) (?:the world|asia|south asia|the region|the country)|world'?s (?:most polluted|least polluted|worst|best|dirtiest|cleanest))\\b",
+   "examples": {
+    "fail": [
+     "The best NGOs in Delhi.",
+     "Nepal is lagging behind.",
+     "Delhi has the worst air in the world this winter.",
+     "Kathmandu became the world's most polluted city."
+    ],
+    "pass": [
+     "Annual mean PM2.5 in 2023, by city, from the same monitoring network.",
+     "The World Bank describes the region as the world's most polluted airshed."
+    ]
+   },
+   "unless_clause": [
+    {
+     "hit": ".*",
+     "clause": "\\b(?:describes?|described|according to|on [A-Z][\\w-]+'s (?:satellite|estimates?|data|index)|ranked #\\d+)\\b",
+     "why": "A ranking reported as a named body's description or estimate, in the same sentence, is attributed reporting; the site never ranks in its own voice."
+    }
+   ]
+  },
+  {
+   "id": "B-HARSH",
+   "family": "harsh",
+   "layer": "B",
+   "severity": "hold",
+   "rationale": "Verbs and adjectives that impugn intent or scold (Common Shade 'harsh'). Report the documented delay, gap or finding with its source.",
+   "pattern": "\\b(?:(?:governments?|ministr(?:y|ies)|states?|authorit(?:y|ies)|officials?|agenc(?:y|ies)|departments?|councils?|municipal(?:ity|ities)?|corporations?|regulators?|banks?|lenders?|investors?|compan(?:y|ies)|employers?|funders?|donors?|cities|city|planners?|politicians?|leaders?|institutions?|policymakers|policy-makers|we|you) (?:has |have |had )?(?:failed|ignored|neglected|abandoned|overlooked)|(?:fail|fails|failing|failure) to (?:act|protect|implement|enforce|deliver|respond|prepare|plan|invest|fund|address|consider|recogni[sz]e|include|reach|help|pay)|ignor(?:es|ed|ing)|neglect(?:ed|s|ful)?|toothless|lip service|grossly|woefully|unacceptable|abysmal|dismal|inexcusable|callous|reckless|blind to|sitting on|broken promises?|abandoned by)\\b",
+   "unless": [
+    "\\bneglected (?:tropical )?diseases?\\b",
+    "\\bignoring (?:missing|incomplete|zero)\\b",
+    "\\bgit-ignored\\b"
+   ],
+   "examples": {
+    "fail": [
+     "The ministry ignored the workers.",
+     "Regulators fail to enforce the rule."
+    ],
+    "pass": [
+     "The plan reviewed does not specify how waste workers would be paid."
+    ]
+   }
+  },
+  {
+   "id": "B-ADVOCACY",
+   "family": "advocacy",
+   "layer": "B",
+   "severity": "hold",
+   "rationale": "Calls to action and deontic substitutes for should/must (Common Shade 'advocacy').",
+   "pattern": "\\b(?:(?:governments?|ministr(?:y|ies)|states?|authorit(?:y|ies)|officials?|agenc(?:y|ies)|cities|city|funders?|donors?|investors?|companies|employers?|policymakers|policy-makers|we|you|india|nepal|bangladesh|indonesia) (?:needs?|need) to|(?:needs?|need) to (?:act|stop|start|invest|fund|prioriti[sz]e|step up|scale up)|have to act|imperative|it is (?:critical|essential|vital|crucial) that|critical that)\\b",
+   "examples": {
+    "fail": [
+     "Funders need to step up.",
+     "India needs to act."
+    ],
+    "pass": [
+     "The operator needs two invoices to show a repeat sale."
+    ]
+   }
+  },
+  {
+   "id": "B-LOADED",
+   "family": "loaded",
+   "layer": "B",
+   "severity": "hold",
+   "rationale": "Campaign metaphors and presupposition (Common Shade 'loaded', extended to air pollution and waste).",
+   "pattern": "\\b(?:deadly trap|death trap|war on|battle against|fight against (?:air )?pollution|fight against smog|crisis demands|ticking time ?bomb|time bomb|merely|clearly proves?|proves that|silent killer|invisible killer|onslaught|assault on|catastrophic failure|scourge|doomed|gas chamber|airpocalypse|toxic cocktail|choking (?:the )?city|killer (?:smog|air)|poison(?:ing)? the air|waste mafia|garbage mafia)\\b",
+   "examples": {
+    "fail": [
+     "The silent killer in every kitchen.",
+     "Delhi is a gas chamber."
+    ],
+    "pass": [
+     "Household air pollution from solid fuels."
+    ]
+   }
+  },
+  {
+   "id": "B-CERTAINTY",
+   "family": "unattributed-certainty",
+   "layer": "B",
+   "severity": "review",
+   "rationale": "Strong certainty, causal or superlative assertions need a specific supporting record and scope in the same sentence: a claim or source link (C123, S045) or 'according to' a named institution. A year, a generic authority or an author name alone is not enough. A negated or conditional statement is not an assertion.",
+   "pattern": "\\b(?:proves?|proven|clearly shows?|undeniabl[ey]|undoubtedly|without (?:a )?doubt|is the (?:main|biggest|leading|single largest|primary|dominant) (?:cause|source|driver)|always works|never works|the most effective|the best way|guarantees? (?:that|safety|protection|results|success)|obviously|definitively|conclusively)\\b",
+   "attribution": "\\b[CS]\\d{3}\\b|according to (?:the )?[A-Z][\\w&'-]+(?: [A-Z][\\w&'-]+)*|according to [A-Z]{2,}",
+   "negation": "\\b(?:not|no|never|cannot|can't|does not|do not|did not|neither|nor|without|is not|are not|isn't|aren't|whether|unless|if)\\b",
+   "examples": {
+    "fail": [
+     "Clean cookstoves are the most effective way to cut exposure."
+    ],
+    "pass": [
+     "The trial found the most effective arm was free fuel (C036).",
+     "No study shows that the plan always works."
+    ]
+   }
+  },
+  {
+   "id": "C-POLITICAL",
+   "family": "political",
+   "layer": "C",
+   "severity": "hold",
+   "rationale": "Political characterisation of governments, parties or elections. Name the institution and the measure. 'Regime' stays available for technical operating regimes (flow, wind, tariff, regulatory, operating) and 'lies' for location ('lies within').",
+   "pattern": "\\b(?:junta|dictator(?:ship)?|authoritarian|coup|crackdown|corrupt(?:ion)?|ruling party|opposition party|election campaign|vote bank|populist|(?:told|telling|spread|spreading) lies|lied (?:to|about)|lying (?:to|about)|lies (?:about|to the))\\b|(?<!operating )(?<!flow )(?<!wind )(?<!tariff )(?<!regulatory )(?<!tax )(?<!trade )(?<!subsidy )(?<!fire )(?<!combustion )(?<!temperature )(?<!monsoon )(?<!labour )(?<!labor )(?<!work )(?<!employment )(?<!land )(?<!water )(?<!emission )(?<!emissions )(?<!policy )(?<!inspection )(?<!compliance )(?<!licensing )(?<!pricing )(?<!treatment )(?<!dosing )(?<!testing )\\bregimes?\\b",
+   "unless": [],
+   "examples": {
+    "fail": [
+     "The regime cracked down on protest.",
+     "Officials lied about the data."
+    ],
+    "pass": [
+     "The plant lies within the municipal limits.",
+     "The tariff regime sets a fixed price.",
+     "The range within which the true value probably lies.",
+     "Kiln labour regimes vary by state.",
+     "The plant has been lying inoperative for three years."
+    ]
+   }
+  },
+  {
+   "id": "C-PERSON-NAME",
+   "family": "names",
+   "layer": "C",
+   "severity": "review",
+   "rationale": "Site-authored narrative names institutions, not individuals. An honorific or title followed by a capitalised name is a likely individual; record a disposition (an office held, a bibliographic author, a protected source record) or reword. Institutional names stay.",
+   "pattern": "\\b(?:Dr\\.?|Mr\\.?|Mrs\\.?|Ms\\.?|Prof\\.?|Professor|Sir|Shri|Smt\\.?|Datuk|Tan Sri)\\s+[A-Z][a-z]+|\\b(?:Minister|Governor|Mayor|Commissioner|Secretary|Chairman|Chairperson)\\s+(?!of\\b|for\\b|and\\b|in\\b|at\\b)[A-Z][a-z]+\\s+[A-Z][a-z]+",
+   "case_sensitive": true,
+   "examples": {
+    "fail": [
+     "Dr Sharma said the plant was idle."
+    ],
+    "pass": [
+     "The Minister of Environment announced the plan.",
+     "The municipal commissioner approved the tender."
+    ]
+   }
+  },
+  {
+   "id": "C-JUDGEMENT-NEAR-ACTOR",
+   "family": "record-cue",
+   "layer": "C",
+   "severity": "cue",
+   "rationale": "Appendix record cues, narrowed so ordinary words are not flagged: an evaluative word in the same sentence as a public actor. Listed for the periodic review; never blocks. 'Government' alone is not a judgement; 'model failure' and 'equipment failure' are technical.",
+   "pattern": "\\b(?:failure|fails|inadequate|insufficient|weak|poorly|neglect)\\b",
+   "near": "\\b(?:government|minister|ministry|municipal|corporation|board|authority|department|agency|city|state|council|regulator|official|politic\\w*|election)\\b",
+   "unless": [
+    "\\b(?:model|equipment|engine|filter|heart|respiratory|kidney|renal|organ|crop|monsoon|sensor|power|grid|market) failures?\\b",
+    "\\binsufficient (?:data|evidence|information|sample|power|records|coverage|detail)\\b",
+    "\\bweak (?:evidence|signal|correlation|association|winds?)\\b",
+    "\\bpoorly (?:ventilated|insulated|understood|measured|documented|studied)\\b"
+   ],
+   "examples": {
+    "fail": [
+     "The city's enforcement is weak."
+    ],
+    "pass": [
+     "Respiratory failure was the recorded cause.",
+     "Data are insufficient to estimate the effect."
+    ]
+   }
+  },
+  {
+   "id": "C-ALARM",
+   "family": "record-cue",
+   "layer": "C",
+   "severity": "cue",
+   "rationale": "Appendix cues for alarm words. Listed for the periodic review: keep where a source uses the word for a defined event, otherwise describe the measurement.",
+   "pattern": "\\b(?:crisis|catastrophe|catastrophic|deadliest)\\b",
+   "examples": {
+    "fail": [
+     "An air crisis."
+    ],
+    "pass": [
+     "PM2.5 above 250 micrograms per cubic metre for six days."
+    ]
+   }
+  },
+  {
+   "id": "D-PERSON-LABEL",
+   "family": "dignity",
+   "layer": "D",
+   "severity": "hold",
+   "rationale": "Rights-based, specific language: persons with disabilities, persons who use wheelchairs, persons who are deaf or blind, older persons, residents of informal settlements, waste pickers. Collective labels reduce people to a condition. A protected quotation keeps a person's own self-description; a statutory category keeps its legal name through a narrow exception.",
+   "pattern": "\\b(?:the disabled|disabled (?:people|persons|workers|residents|children|women|men)|handicapped|wheelchair[- ]bound|confined to (?:a )?wheelchairs?|wheelchair users?|deaf people|blind people|the deaf|the blind|the elderly|elderly (?:people|persons|residents|population)|the vulnerable|the poor|the needy|slums?|slum[- ]dwellers?|illegal (?:migrants?|immigrants?)|rag ?pickers?|ragpicking|scavengers|beggars|victims|suffer(?:s|ing)? from (?:a )?disabilit(?:y|ies)|mentally (?:ill|retarded)|the homeless)\\b",
+   "unless": [
+    "\\bslum (?:Free|Rehabilitation|Redevelopment|Areas \\(Improvement|Upgrading) ",
+    "\\bSlum (?:Free|Rehabilitation|Redevelopment|Areas|Upgrading|Development)\\b"
+   ],
+   "examples": {
+    "fail": [
+     "Services for the elderly and the disabled.",
+     "Rag pickers sort the waste."
+    ],
+    "pass": [
+     "Older persons and persons with disabilities.",
+     "Waste pickers sort the waste.",
+     "residents of informal settlements"
+    ]
+   }
+  },
+  {
+   "id": "D-PREFERRED-FORM",
+   "family": "dignity",
+   "layer": "D",
+   "severity": "hold",
+   "rationale": "The editorial standard uses the rights-based forms 'persons with disabilities' and 'older persons'. Official programme names and quotations keep their own wording.",
+   "pattern": "\\b(?:people with disabilit(?:y|ies)|older people)\\b",
+   "suggest": {
+    "people with disabilities": "persons with disabilities",
+    "older people": "older persons"
+   },
+   "examples": {
+    "fail": [
+     "Older people and people with disabilities."
+    ],
+    "pass": [
+     "Older persons and persons with disabilities."
+    ]
+   }
+  },
+  {
+   "id": "D-PERSON-CUE",
+   "family": "dignity",
+   "layer": "D",
+   "severity": "review",
+   "rationale": "Labels that are often, not always, reductive. Record a disposition: keep where the source defines the group (for example a statutory category or a study population), otherwise prefer the brief's forms.",
+   "pattern": "\\b(?:vulnerable (?:groups?|populations?|people|communities)|elderly|the marginali[sz]ed|low-income people)\\b",
+   "examples": {
+    "fail": [
+     "vulnerable groups"
+    ],
+    "pass": [
+     "children under five, older persons and outdoor workers"
+    ]
+   }
+  },
+  {
+   "id": "D-SPELLING",
+   "family": "british-spelling",
+   "layer": "D",
+   "severity": "hold",
+   "rationale": "British English in editorial prose. Official names, source titles, quotations, code, identifiers and URLs keep their own spelling (protected_names below; cite, q, blockquote and verbatim are already skipped).",
+   "pairs": {
+    "programs": "programmes",
+    "program": "programme",
+    "organization": "organisation",
+    "organizations": "organisations",
+    "organizational": "organisational",
+    "organize": "organise",
+    "organized": "organised",
+    "organizing": "organising",
+    "organizer": "organiser",
+    "organizers": "organisers",
+    "labor": "labour",
+    "behavior": "behaviour",
+    "behaviors": "behaviours",
+    "behavioral": "behavioural",
+    "center": "centre",
+    "centers": "centres",
+    "centered": "centred",
+    "neighbor": "neighbour",
+    "neighbors": "neighbours",
+    "neighborhood": "neighbourhood",
+    "neighborhoods": "neighbourhoods",
+    "neighboring": "neighbouring",
+    "modeling": "modelling",
+    "modeled": "modelled",
+    "modeler": "modeller",
+    "prioritize": "prioritise",
+    "prioritized": "prioritised",
+    "prioritizing": "prioritising",
+    "prioritization": "prioritisation",
+    "color": "colour",
+    "colors": "colours",
+    "favor": "favour",
+    "favorable": "favourable",
+    "analyze": "analyse",
+    "analyzed": "analysed",
+    "analyzing": "analysing",
+    "recognize": "recognise",
+    "recognized": "recognised",
+    "recognizes": "recognises",
+    "utilize": "use",
+    "utilized": "used",
+    "utilization": "use",
+    "mobilize": "mobilise",
+    "mobilized": "mobilised",
+    "minimize": "minimise",
+    "minimized": "minimised",
+    "maximize": "maximise",
+    "standardize": "standardise",
+    "standardized": "standardised",
+    "characterize": "characterise",
+    "characterized": "characterised",
+    "emphasize": "emphasise",
+    "summarize": "summarise",
+    "summarized": "summarised",
+    "categorize": "categorise",
+    "categorized": "categorised",
+    "authorize": "authorise",
+    "authorized": "authorised",
+    "authorization": "authorisation",
+    "optimize": "optimise",
+    "optimized": "optimised",
+    "subsidize": "subsidise",
+    "subsidized": "subsidised",
+    "realize": "realise",
+    "realized": "realised",
+    "criticize": "criticise",
+    "criticized": "criticised",
+    "harmonize": "harmonise",
+    "monetize": "monetise",
+    "decentralized": "decentralised",
+    "centralized": "centralised",
+    "urbanization": "urbanisation",
+    "industrialized": "industrialised",
+    "mechanized": "mechanised",
+    "mechanization": "mechanisation",
+    "fertilizer": "fertiliser",
+    "fertilizers": "fertilisers",
+    "defense": "defence",
+    "catalog": "catalogue",
+    "fulfill": "fulfil",
+    "enrollment": "enrolment",
+    "gray": "grey",
+    "kilometer": "kilometre",
+    "kilometers": "kilometres",
+    "liter": "litre",
+    "liters": "litres",
+    "cubic meter": "cubic metre",
+    "cubic meters": "cubic metres",
+    "micrograms per cubic meter": "micrograms per cubic metre",
+    "per meter": "per metre",
+    "meters away": "metres away",
+    "traveled": "travelled",
+    "traveling": "travelling",
+    "canceled": "cancelled",
+    "labeled": "labelled",
+    "labeling": "labelling",
+    "fueled": "fuelled",
+    "fueling": "fuelling",
+    "aging": "ageing",
+    "willful": "wilful",
+    "license holders": "licence holders",
+    "a license": "a licence",
+    "the license": "the licence"
+   },
+   "protected_names": [
+    "World Health Organization",
+    "International Labour Organization",
+    "International Labor Organization",
+    "Food and Agriculture Organization",
+    "World Meteorological Organization",
+    "Asian Disaster Preparedness Center",
+    "Center for Science and Environment",
+    "Centre for Science and Environment",
+    "Center for Research on Energy and Clean Air",
+    "Center for Study of Science, Technology and Policy",
+    "Health Effects Institute",
+    "Natural Resources Defense Council",
+    "Environmental Defense Fund",
+    "United Nations Environment Programme",
+    "United Nations Development Programme",
+    "World Food Programme",
+    "National Clean Air Programme",
+    "Clean Air Program",
+    "Program for",
+    "Programme for",
+    "Research Center",
+    "Medical Center",
+    "Data Center",
+    "Climate Center",
+    "Policy Center",
+    "computer program",
+    "program code",
+    "Organization for",
+    "Labor Organization",
+    "Labor Department",
+    "Department of Labor",
+    "Labor Statistics",
+    "Behavioral Insights",
+    "Neighborhood Watch",
+    "Gray-",
+    "Color-",
+    "Defense Fund",
+    "Defense Council",
+    "Center for Living and Learning",
+    "Center for Atmospheric Pollution Studies",
+    "Clean Blue Skies Program",
+    "National Emergencies Operation Center",
+    "Fertilizer (Management) Act",
+    "Resilient Asia Program",
+    "Emission Inventory Improvement Program",
+    "Ministry of Chemicals and Fertilizers",
+    "Department of Fertilizers",
+    "Clean Air Management Program",
+    "Industrial Development Organization",
+    "Uttar Pradesh Clean Air Management Program",
+    "Center for Atmospheric Pollution",
+    "Operation Center"
+   ],
+   "examples": {
+    "fail": [
+     "The program prioritizes neighborhood labor."
+    ],
+    "pass": [
+     "The programme prioritises neighbourhood labour.",
+     "World Health Organization",
+     "a computer program"
+    ]
+   }
+  },
+  {
+   "id": "D-UNREVIEWED-LANGUAGE",
+   "family": "translation",
+   "layer": "D",
+   "severity": "review",
+   "rationale": "Editorial prose is published in English only until a speaker of the language has reviewed a translation and publication is authorised. Text in another script, or an element marked with another language, is allowed only for original titles, names, quotations and source evidence (cite, q, blockquote, verbatim or lang-marked spans with a recorded disposition). No language detector is relied on.",
+   "pattern": "[ঀ-৿ऀ-ॿ஀-௿ఀ-౿඀-෿؀-ۿ฀-๿]{2,}",
+   "examples": {
+    "fail": [
+     "বায়ু দূষণ কমানোর উপায়"
+    ],
+    "pass": [
+     "Air pollution in Dhaka"
+    ]
+   }
+  }
+ ],
+ "changes": [
+  {
+   "version": "2.1.0",
+   "date": "2026-12-23",
+   "summary": "CA-VOICE-01 rule set: four layers, review-provenance rule A-REVIEW-CLAIM, attributed-ranking and court-finding clauses."
+  },
+  {
+   "version": "2.2.0",
+   "date": "2026-12-23",
+   "summary": "Owner decisions: A-REVIEW-CLAIM recognises documented reviews registered in research/data/documented-reviews.csv (six provenance kinds in research/data/review-provenance.yml) and catches more unsupported human or independent verification wording; new rule A-REVIEW-EVAL keeps a review of a record apart from evidence that an intervention works."
+  }
+ ]
+}

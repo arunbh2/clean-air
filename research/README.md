@@ -21,7 +21,7 @@ These files are the single source of truth for the Clean Air site. Pages are gen
 | `data/organisation-project-roles.csv` | Who did what on each project or funding record, with an exact role and source |
 | `data/funding-flows.csv` | Funder → recipient → project links; amounts only from primary records |
 | `data/org-candidates.csv` | Leads reviewed but not published, and coverage gaps, with reasons |
-| `data/interventions.csv` | (F) Intervention and infrastructure matrix with fund now / test first / not recommended |
+| `data/interventions.csv` | (F) Intervention and infrastructure matrix with fund now / further testing needed / not recommended (recommendation codes; the site shows "Test first" as "Further testing needed") |
 | `data/evidence-map.csv` | Two-dimension evidence ratings with written judgements |
 | `data/evidence-gaps.csv` | (G) Evidence-gap register with proportionate next studies |
 | `data/portfolios.csv` | (H) Four portfolio concepts, structured fields |

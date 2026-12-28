@@ -84,7 +84,7 @@ PROVENANCE = {"primary-study": "primary data or research study", "evaluation": "
               "organisational-report": "organisation or funder report (self-reported)", "programme-description": "organisation or funder report (self-reported)",
               "journalism": "media account", "modelled-estimate": "modelled estimate", "community-research": "community research",
               "derived": "site inference (derived from other claims)", "testimony": "testimony or court record", "reference": "reference work"}
-STATE_LABEL = {"passage_found": "Supporting passage located", "needs_manual_review": "Passage not yet re-located; earlier review said supported",
+STATE_LABEL = {"passage_found": "Supporting passage located", "needs_manual_review": "Passage not yet re-located; an earlier reading said supported",
                "source_accessible_passage_not_found": "Source read; supporting passage not found", "not_accessible": "Source could not be checked automatically"}
 CORR_BY_CLAIM = {}
 for r in corrections: CORR_BY_CLAIM.setdefault(r["record_id"], []).append(r)
@@ -195,10 +195,21 @@ def badge(v):
     if not v or v in PLACEHOLDERS: return f'<span class="muted">{html.escape(v)}</span>' if v else ""
     return f'<span class="badge {rating_class(v)}">{html.escape(v)}</span>'
 
-def rec_badge(v):
-    return f'<span class="badge {slug(v)}">{html.escape(v)}</span>' if v else ""
+# Display labels for recommendation codes (owner decision O-V2, 23 December 2026). The code stays in the data,
+# filters and exports; only the words shown to readers change. Class A keeps its label until the owner decides.
+REC_LABEL = {"Test first": "Further testing needed"}
 
-env.globals.update(BASE_URL=BASE_URL, BUILT=BUILT, ARROW=ARROW, badge=badge, rec_badge=rec_badge, CUTOFF=CUTOFF, CUTOFF_ISO=CUTOFF_ISO, sections=sections, NAV=NAV)
+
+def rec_label(v):
+    return REC_LABEL.get(v, v)
+
+
+def rec_badge(v):
+    return f'<span class="badge {slug(v)}">{html.escape(rec_label(v))}</span>' if v else ""
+
+DOC_REVIEWS = len({r["record_id"] for r in csv.DictReader(open(os.path.join(RES, "data", "documented-reviews.csv"), encoding="utf-8")) if r.get("record_type") == "claim"})
+env.globals.update(DOC_REVIEWS=DOC_REVIEWS)
+env.globals.update(BASE_URL=BASE_URL, BUILT=BUILT, ARROW=ARROW, badge=badge, rec_badge=rec_badge, rec_label=rec_label, CUTOFF=CUTOFF, CUTOFF_ISO=CUTOFF_ISO, sections=sections, NAV=NAV)
 env.filters["md"] = lambda t, rel: md_inline(t, rel)
 env.filters["claims"] = lambda ids, rel: claim_links(ids, rel)
 env.filters["slug"] = slug
@@ -396,7 +407,7 @@ for _e in TAXONOMY["entries"]:
 _QUALS = {q["id"]: q for q in (yaml.safe_load(open(os.path.join(RES, "decisions", "vocabulary.yml"), encoding="utf-8")) or {}).get("qualifiers") or []}
 env.filters["lower_first"] = lambda s: (s[:1].lower() + s[1:]) if s else s
 render("crisis/glossary.html", "glossary.html", "Glossary", "Plain-language meanings of the terms used on this site, the kinds of record a decision can cite, and worked comparisons of what each record can show.", "crisis",
-       home_c + [("The crisis", "crisis/index.html")], T=TAXONOMY, LETTERS=sorted(_letters.items(), key=lambda x: (x[0] == "#", x[0])),
+       home_c + [(sections["crisis"]["label"], "crisis/index.html")], T=TAXONOMY, LETTERS=sorted(_letters.items(), key=lambda x: (x[0] == "#", x[0])),
        QUALIFIERS=_QUALS, glossify=False, glossify_within="comparisons-region")
 # journeys
 for story in sorted(os.listdir(os.path.join(RES, "site-content", "stories"))):

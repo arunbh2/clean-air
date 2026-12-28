@@ -41,7 +41,7 @@ def int_entry(iid):
     i = I_BY[iid]
     return {"int_id": iid, "name": i["intervention"], "class": i.get("intervention_class", ""), "evidence_problem_exists": i["evidence_problem"],
             "evidence_intervention_works": i["evidence_intervention"], "reason": i["evidence_reason"], "recommendation": i["recommendation"],
-            "url": f"{BASE_URL}what-works/{iid}.html"}
+            "recommendation_label": rec_label(i["recommendation"]), "url": f"{BASE_URL}what-works/{iid}.html"}
 
 
 def org_entry(oid):
@@ -204,7 +204,7 @@ CLASS_LABEL = {"exposure": "exposure-reducing", "emissions": "emission-reducing"
 for cl in sorted({i.get("intervention_class", "") for i in ints if i.get("intervention_class")}):
     its = [i for i in ints if i.get("intervention_class") == cl]
     ans = f"The site assesses {len(its)} {CLASS_LABEL.get(cl, cl)} responses. Each has two separate ratings: whether the problem exists, and whether the response improves outcomes.\n\n" + \
-          "\n".join(f"- **{i['intervention']}**: {i['evidence_intervention']} that it improves outcomes; recommendation: {i['recommendation']}." for i in its)
+          "\n".join(f"- **{i['intervention']}**: {i['evidence_intervention']} that it improves outcomes; recommendation: {rec_label(i['recommendation'])}." for i in its)
     cids = [c for i in its for c in split(i["claim_ids"])]
     packs.append(make_pack("interventions", cl, f"{CLASS_LABEL.get(cl, cl).capitalize()} responses", f"Do {CLASS_LABEL.get(cl, cl)} responses to air pollution work?",
                            ans, cids, [i["int_id"] for i in its], orgs_for_ints([i["int_id"] for i in its]),

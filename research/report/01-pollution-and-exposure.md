@@ -20,7 +20,7 @@ India's AQI turns readings for eight pollutants into one number from 0 to 500, i
 
 Three design choices limit what the AQI can tell anyone about exposure:
 
-- **The cap.** The index stops at 500. CPCB argues that values above it stay "Severe" and that extending the scale would not change the health advice. The same cap means the index cannot distinguish a bad day from a catastrophic one [C010].
+- **The cap.** The index stops at 500. CPCB argues that values above it stay "Severe" and that extending the scale would not change the health advice. The same cap means the index cannot distinguish a severe day from a far worse one [C010].
 - **The data exclusion.** In November 2026, CPCB acknowledged that hourly particulate readings above 999 µg/m³ are excluded from AQI calculation. The 2015 validation method assumed instruments calibrated to 0–1,000 µg/m³. During extreme episodes those hours appear as gaps and drop out of the 24-hour average [C008]. Reports at the time said 45 of Delhi's 59 stations had missing hourly readings for at least one pollutant. Ministry sources described an internal review with no external expert group yet formed [C009].
 - **Averaging.** A 24-hour average describes a place over a day, not a person over a shift.
 
@@ -34,7 +34,7 @@ As of March 2026, the national network had 1,646 manual and real-time stations i
 - CSE's 2026 State of India's Environment report is reported to estimate that only about 15% of Indians live within 10 km of a continuous monitor [C034]. This figure is provisional pending a reading of the original report.
 - In Bihar, the lead investigator of a rural sensor network estimates roughly one regulatory monitor for every 3.5–4 million people [C060]. That network found rural air breaching the national standard on nearly 90% of days [C058].
 
-**An unmonitored district is not a low-exposure district** [C035]. Funding decisions that follow the monitors will follow the metros.
+**An unmonitored district is not a low-exposure district** [C035]. Funding allocated by monitor coverage would favour the large cities, where most monitors are.
 
 ## Overall levels and trends
 
