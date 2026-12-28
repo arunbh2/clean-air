@@ -6,7 +6,7 @@ summary: "Why one city cannot clean the air on its own, what neighbours can do t
 
 ## Local action and regional action are both needed
 
-City and state measures on dust, waste burning, buses and industry still matter: in Kathmandu Valley, Uttar Pradesh and Dhaka the local share is estimated at about 60% [C231]. In places such as Nepal's Terai, most pollution is estimated to arrive from elsewhere [C231]. Model shares describe flows of pollution; they do not assign blame to any government.
+City and state measures on dust, waste burning, buses and industry still matter: in Kathmandu Valley, Uttar Pradesh and Dhaka the local share is estimated at about 60% [C231]. In places such as Nepal's Terai, most pollution is estimated to arrive from elsewhere [C231]. Model shares describe how pollution moves between places; they are not a judgement about any government.
 
 ## The shared target, read carefully
 

@@ -21,7 +21,7 @@ evidence_categories:
   - "No adequate evidence found"
 verification_states:
   passage_found: "A supporting passage was located in an accessible copy of the source."
-  needs_manual_review: "An earlier human review recorded the claim as supported, but the automated passage check did not locate the passage. Treat as not yet independently re-checked."
+  needs_manual_review: "An earlier reading of the source recorded the claim as supported, but the automated passage check did not locate the passage. Treat as not yet independently re-checked."
   source_accessible_passage_not_found: "The source was read but no supporting passage was located."
   not_accessible: "The source could not be read automatically. This is not the same as a dead link."
 known_blind_spots:

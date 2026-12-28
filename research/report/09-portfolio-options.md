@@ -8,7 +8,7 @@ summary: "Four alternatives grounded in the findings, each with its evidence cla
 
 # Four portfolio options
 
-These are alternatives to compare, not a recommendation of one flagship. Each draws on the findings above. Structured fields are in `data/portfolios.csv`.
+These are alternatives to compare, not a recommendation of any single option. Each draws on the findings above. Structured fields are in `data/portfolios.csv`.
 
 ## Focus of this dossier
 
@@ -77,7 +77,7 @@ No cost-effectiveness ratio is offered. A budget built from these options is cle
 - school continuity planning to reduce closures;
 - a review of whether antenatal services advise women on exposure.
 
-**Why philanthropy.** Education systems adopt proven, low-cost content but rarely test hardware rigorously before buying it. **Additionality.** Extends a tested Delhi design to a second setting and prevents procurement racing ahead of evidence. **Partners.** KV Sangathan, state education departments, the trial's research team, CEEW.
+**Why philanthropy.** Education systems take up low-cost teaching content, here content tested in one two-year trial in Delhi whose effects weakened in the second year [C074][C076], but rarely test hardware rigorously before buying it. **Additionality.** Extends a tested Delhi design to a second setting and prevents procurement racing ahead of evidence. **Partners.** KV Sangathan, state education departments, the trial's research team, CEEW.
 
 **Geography.** Delhi plus one Indo-Gangetic city with weaker capacity, such as Patna, to test transfer. **Approach.** Place-based, through schools. **Infrastructure.** Classroom HEPA units, only as measured pilots.
 

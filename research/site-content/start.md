@@ -13,7 +13,7 @@ The daily Air Quality Index (AQI) is a warning score, not a measure of what you 
 
 ## Who is hit hardest
 
-People who work outside all day and cannot stop earning: sweepers, waste pickers, vendors, drivers, construction workers [C082][C086]. Children, pregnant women, older people, people with long-term illness and the poorest households are most at risk [C147][C050][C052]. When emergency rules stop work, many lose their wages, and only some are compensated [C044].
+People who work outside all day and cannot stop earning: sweepers, waste pickers, vendors, drivers, construction workers [C082][C086]. Children, pregnant women, older persons, people with long-term illness and the poorest households are most at risk [C147][C050][C052]. When emergency rules stop work, many lose their wages, and only some are compensated [C044].
 
 ## What helps, and what does not
 

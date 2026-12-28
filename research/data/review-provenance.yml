@@ -1,0 +1,61 @@
+# Review provenance vocabulary (version 1.0.0, adopted 23 December 2026).
+# Six different things that can stand behind a record. They are not ranks of one scale, and none implies another.
+# Public text may describe a record only with the kind it actually has. A human or independent review can be
+# claimed only by citing its row in documented-reviews.csv (enforced by tools/check_voice.py, rule A-REVIEW-CLAIM,
+# and tools/check_review_provenance.py). Existing records are never upgraded to a higher kind after the fact.
+version: 1.0.0
+adopted_on: 2026-12-23
+kinds:
+  - id: automated-passage-match
+    label: Supporting passage located
+    meaning: An automated check found the claim's figures and wording in one passage of an accessible copy of the source.
+    where_recorded: research/data/claim-passages.csv (verification_state passage_found)
+    shows: The words or figures appear in the source.
+    does_not_show: That a person read the passage, that the passage supports the claim in context, or that the source is right.
+    may_be_described_as_human_review: false
+    may_be_described_as_independent: false
+  - id: ai-assisted-reading
+    label: AI-assisted reading
+    meaning: A reading of the source prepared by an AI assistant working for the editor, recorded with that provenance.
+    where_recorded: review-events.csv rows whose provenance is recorded as AI-prepared (private phase ledger), verification.csv rows read on or after 2026-12-22
+    shows: The source was read against the claim and a judgement was recorded.
+    does_not_show: Human editorial review or independent verification.
+    may_be_described_as_human_review: false
+    may_be_described_as_independent: false
+  - id: historical-reading-unknown-provenance
+    label: Earlier reading (reviewer not recorded)
+    meaning: An earlier reading of the source recorded in verification.csv or imported into review-events.csv, whose reviewer was not recorded.
+    where_recorded: research/data/verification.csv; review-events.csv (origin imported)
+    shows: A reading was recorded as supported, not located or another state, on a stated date.
+    does_not_show: Who read it, or whether a person did.
+    may_be_described_as_human_review: false
+    may_be_described_as_independent: false
+  - id: documented-human-editorial-review
+    label: Documented editorial review
+    meaning: A review by a person acting for Clean Air, recorded with its date, scope and documentation in documented-reviews.csv.
+    where_recorded: research/data/documented-reviews.csv (kind documented-human-editorial-review)
+    shows: A person checked the stated scope on the stated date.
+    does_not_show: Independence from Clean Air, or that an intervention works.
+    may_be_described_as_human_review: true
+    may_be_described_as_independent: false
+  - id: independent-technical-review
+    label: Independent technical review
+    meaning: A review by a reviewer outside Clean Air, with no stake in the record, documented in documented-reviews.csv with a reference to the review itself.
+    where_recorded: research/data/documented-reviews.csv (kind independent-technical-review)
+    shows: An outside reviewer checked the stated scope on the stated date.
+    does_not_show: That an intervention works, or anything beyond the stated scope.
+    may_be_described_as_human_review: true
+    may_be_described_as_independent: true
+  - id: independent-evaluation-of-intervention
+    label: Independent evaluation (a source)
+    meaning: A published study by evaluators independent of the implementer that measures an intervention's outcomes. It is a source in the register (evidence type evaluation), not a review of a Clean Air record.
+    where_recorded: research/data/sources.csv and claims.csv (evidence_type evaluation)
+    shows: What the evaluation measured, in its setting.
+    does_not_show: That Clean Air's records were reviewed. An editorial or technical review of a record never establishes that an intervention works.
+    may_be_described_as_human_review: false
+    may_be_described_as_independent: true
+rules:
+  - A documented review is recorded on or after the day it took place, never backdated, and never before this vocabulary was adopted.
+  - An existing passage match, AI-assisted reading or earlier reading is never relabelled as a documented or independent review. A new review is a new row.
+  - Public text names no reviewer. It may name the kind of review and cite its review_id.
+  - An editorial review, a technical review and a passage match describe records. Only an evaluation (a source) can show an intervention's effect.

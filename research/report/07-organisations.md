@@ -18,7 +18,7 @@ Only activities that could be verified from public documents are recorded. The m
 - **State boards.** Bihar's board mandated kiln conversion and disputes the accuracy of rural sensor data [C059][C058]. Delhi's committee commissioned the smog-tower evaluation and acted on it [C077].
 - **Delhi BOCW Welfare Board.** The payer of GRAP compensation. Its reach is limited by registration [C041][C043].
 - **Delhi Urban Shelter Improvement Board.** Runs about 197 night shelters, expanded with winter tents [C092].
-- **Health Ministry (NPCCHH).** Advisory of November 2024 asking states to scale up respiratory sentinel surveillance and protect vulnerable groups [C087]; coverage and effect not established.
+- **Health Ministry (NPCCHH).** Advisory of November 2024 asking states to scale up respiratory sentinel surveillance and protect groups it names as vulnerable [C087]; coverage and effect not established.
 - **Supreme Court.** Not an organisation to fund, but the main source of enforceable worker protection in this field [C039].
 
 ## Multilateral and bilateral finance
@@ -27,7 +27,7 @@ The World Bank approved about $300 million each for airshed-based programmes in 
 
 ## Research and analysis
 
-TERI, IIT Kanpur, CSIR-NEERI, IIT Bombay and others produced the source apportionment and evaluation studies relied on here [C025][C027][C065][C077]. CSE and CEEW provide policy analysis on Delhi sources, school closures and anti-smog guns [C029][C054][C080]. A research team funded by the International Growth Centre ran the Delhi schools trial [C074]. IIT Kanpur's AMRIT network extended monitoring to rural Bihar [C058]. Research capacity is substantial. Independent evaluation of government measures before they scale is rare. The smog-tower study is the exception that proves its value.
+TERI, IIT Kanpur, CSIR-NEERI, IIT Bombay and others produced the source apportionment and evaluation studies relied on here [C025][C027][C065][C077]. CSE and CEEW provide policy analysis on Delhi sources, school closures and anti-smog guns [C029][C054][C080]. A research team funded by the International Growth Centre ran the Delhi schools trial [C074]. IIT Kanpur's AMRIT network extended monitoring to rural Bihar [C058]. Research capacity is substantial. Independent evaluation of government measures before they scale is rare. The smog-tower study is the exception, and it shows what such an evaluation can add [C077].
 
 ## Civil society and worker organisations
 

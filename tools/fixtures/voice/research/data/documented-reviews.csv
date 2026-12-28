@@ -1,0 +1,3 @@
+review_id,kind,record_type,record_id,scope,reviewer_role,reviewed_on,documentation,recorded_on
+DR9001,independent-technical-review,claim,C901,Synthetic fixture row: not a real review,external technical reviewer (synthetic),2027-01-10,fixture only,2027-01-10
+DR9002,documented-human-editorial-review,claim,C902,Synthetic fixture row: not a real review,editor (synthetic),2027-01-11,fixture only,2027-01-11

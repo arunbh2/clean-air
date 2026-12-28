@@ -85,7 +85,7 @@ sources:
     secret: OPENALEX_API_KEY
     test: {date: "2026-11-23", status: 200, result: "works JSON without a key, with metered credit headers; quota and pricing to be confirmed by the owner"}
     enabled: false
-    status_note: "Disabled pending owner decision on an API key and budget (docs/LIVE_SIGNALS_AUDIT.md, decision 2)."
+    status_note: "Disabled until an API key and a budget are approved."
 
   # ---------- B. Public-health and multilateral institutions ----------
   - id: who-news
@@ -462,7 +462,7 @@ sources:
     rights: metadata_only
     test: {date: "2026-11-23", status: 403, result: "requires an approved appname"}
     enabled: false
-    status_note: "Needs an approved appname (owner decision)."
+    status_note: "Disabled until an application name is approved."
   - id: gdelt
     name: GDELT DOC 2.0 API
     publisher: The GDELT Project

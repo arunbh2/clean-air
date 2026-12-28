@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% block content %}
 <h1>Source register</h1>
-<p class="measure">Access status records how much of each source was read. Phase 2 re-fetched every source; the last column gives the result.</p>
+<p class="measure">Access status records how much of each source was read. A full source check re-fetched every source; the last column gives the result.</p>
 <div class="table-wrap"><table>
 <caption>{{ sources|length }} sources</caption>
 <thead><tr><th scope="col">Source</th><th scope="col">Title and link</th><th scope="col">Author or organisation</th><th scope="col">Published</th><th scope="col">Type</th><th scope="col">Access</th><th scope="col">Re-check</th></tr></thead>

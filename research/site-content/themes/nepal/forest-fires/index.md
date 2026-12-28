@@ -1,7 +1,7 @@
 ---
 title: "Forest and land fires: Nepal"
 summary: "Spring forest fires in Nepal's hills and the Chure range: how they set records, how their smoke fills the Kathmandu Valley, and what it takes to fight them."
-answer: "Forest fires peak in Nepal from March to May. In 2021 the country recorded more than 2,700 wildfires, the most in a decade, with fires in 73 districts and Kathmandu's air among the worst in the world. In late March 2025 PM2.5 in parts of the valley reached 365 micrograms per cubic metre amid widespread fires. Nearly 200,000 hectares are lost to fire each year, and the army deploys thousands of personnel each season."
+answer: "Forest fires peak in Nepal from March to May. In 2021 the country recorded more than 2,700 wildfires, the most in a decade, with fires in 73 districts and smoke that made Kathmandu's air hazardous. In late March 2025 PM2.5 in parts of the valley reached 365 micrograms per cubic metre amid widespread fires. Nearly 200,000 hectares are lost to fire each year, and the army deploys thousands of personnel each season."
 limit: "Fire counts and air readings come from news reports citing officials and sensor networks; experts disagree on fires' share of pollution, from 'the main reason' in the fire season to less than 10 per cent across the year."
 ---
 ## The problem in one chain

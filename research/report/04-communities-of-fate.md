@@ -45,7 +45,7 @@ Work relationships determine who has a duty to protect a worker:
 
 **Pregnant women and children** carry the most consequential long-term risks [C050][C052]. They depend on schools, health services and adults for protection.
 
-**Home-based workers, people with disabilities and older people** appear in advisories but in almost no Indian research reviewed here. That absence is itself a finding.
+**Home-based workers, persons with disabilities and older persons** appear in advisories but in almost no Indian research reviewed here. That absence is itself a finding.
 
 ## Gender, caste, migration and tenure
 

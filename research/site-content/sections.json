@@ -1,6 +1,6 @@
 {
  "crisis": {
-  "label": "The crisis",
+  "label": "Understanding air pollution",
   "intro": "What people breathe, what the official numbers hide, and what the health evidence shows.",
   "report": [
    "pollution-exposure",
@@ -45,7 +45,7 @@
    "interventions"
   ],
   "simple": {
-   "answer": "Cutting pollution at its source is the only lasting fix. While that happens, some protection works, such as teaching children how to avoid exposure [C074] and making sure idled workers are paid [C039]. Some popular ideas, like outdoor smog towers, barely help [C077].",
+   "answer": "Cutting pollution at its source is the only lasting fix. While that happens, some protection has evidence behind it, such as teaching children how to avoid exposure [C074], and the Supreme Court has directed that workers idled by construction bans be paid [C039]. Some popular ideas, like outdoor smog towers, barely help [C077].",
    "example": "A Delhi smog tower cleaned the air mainly within about 200 metres [C077].",
    "limitation": "Most programmes have not been independently evaluated yet [C120][C122]."
   }

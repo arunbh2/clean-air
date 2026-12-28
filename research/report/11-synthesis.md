@@ -45,13 +45,14 @@ Delhi-NCR is the place to start because the institutions and legal duties exist 
 
 **C. Which interventions are effective, usable and feasible?**
 
-- Effective and feasible: school education [C074]; registration support for statutory compensation, where the mechanism is observable but unevaluated [C042].
+- Evidence of effect and feasible: school education, from one two-year trial in Delhi [C074].
+- Feasible, with a short and observable mechanism that has not been evaluated: registration support for statutory compensation [C042].
 - Effective on exposure but not yet on health: classroom purifiers [C075]; LPG [C096].
 - Unproven: occupational PPE programmes, sensor-to-action systems, shelter filtration.
 
-**D. Fund now, test first, investigate further.**
+**D. Fund now (A), further testing needed (B/C), investigate further.**
 
-| Fund now (A) | Test first (B/C) | Investigate further |
+| Fund now (A) | Further testing needed (B/C) | Investigate further |
 |---|---|---|
 | Registration, payment tracking and legal support for GRAP compensation | Income continuity beyond construction (B) | Informal earnings losses (G1) |
 | Enrolment of waste pickers and sanitation workers in NAMASTE, ID cards, insurance and health check-ups | | |
@@ -97,4 +98,4 @@ Delhi-NCR is the place to start because the institutions and legal duties exist 
 
 ## What remains uncertain
 
-The weakest parts of this study are its evidence on informal earnings and debt, several sources read only as abstracts, and the unpublished full results of the Delhi schools trial. Phase 2 re-checked every source; its results are in `VERIFICATION.md`. The conclusions most sensitive to new evidence are the purifier judgement and the scale of earnings losses outside construction.
+The weakest parts of this study are its evidence on informal earnings and debt, several sources read only as abstracts, and the unpublished full results of the Delhi schools trial. A full source check re-read every source; its results are in the verification record. The conclusions most sensitive to new evidence are the purifier judgement and the scale of earnings losses outside construction.

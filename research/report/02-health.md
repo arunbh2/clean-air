@@ -67,4 +67,4 @@ None of these studies establishes that a particular person's illness was caused 
 
 ## Health system response
 
-A November 2024 Health Ministry advisory asks states to scale up sentinel surveillance of air-pollution-related disease under the National Programme on Climate Change and Human Health and to expand sentinel hospital networks. It names children, pregnant women, the elderly, people with pre-existing conditions and at-risk occupations as vulnerable [C087]. How far the surveillance reaches, and whether it changes clinical practice during episodes, was not established.
+A November 2024 Health Ministry advisory asks states to scale up sentinel surveillance of air-pollution-related disease under the National Programme on Climate Change and Human Health and to expand sentinel hospital networks. It names children, pregnant women, older persons, people with pre-existing conditions and at-risk occupations as vulnerable [C087]. How far the surveillance reaches, and whether it changes clinical practice during episodes, was not established.

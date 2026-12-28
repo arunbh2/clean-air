@@ -2,7 +2,7 @@
 id: journey-funder
 section: support
 title: "A foundation trustee's route through the evidence"
-answer: "Start with where protection already exists on paper but fails to reach people. Compare what has actually been funded in India, Bangladesh and Indonesia. Check who runs it and who pays to keep it going. Then look for what would prove it wrong [C044][C120][C132]."
+answer: "Start with where protection already exists on paper but does not yet reach people. Compare what has actually been funded in India, Bangladesh and Indonesia. Check who runs it and who pays to keep it going. Then look for the evidence that would contradict it [C044][C120][C132]."
 steps:
   - from: "Priority opportunity"
     to: "Restriction-hit workers in Delhi who are owed compensation"

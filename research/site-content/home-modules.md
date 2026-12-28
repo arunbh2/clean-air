@@ -9,7 +9,7 @@ questions:
   - q: "Where does pollution come from?"
     a: "Vehicles, dust, burning crops and waste, kilns, industry and household fuel, plus particles formed from gases. The mix changes by place and season [C025][C133]."
   - q: "What actually works?"
-    a: "Cutting emissions at the source comes first. Some protection helps in the meantime, like school education [C074]. Outdoor smog towers do not [C077]."
+    a: "Cutting emissions at the source comes first. Some protection helps in the meantime, like school education [C074]. An outdoor smog tower cut particles by about half within 20 metres but far less further away, and Delhi's pollution board told the tribunal the towers were ineffective [C077]."
   - q: "Who is paying, and what is missing?"
     a: "Development banks approved large clean-air loans in 2025-26 [C120][C122]. But under 1% of international development funding goes to projects aimed mainly at outdoor air [C141]."
 choices:
