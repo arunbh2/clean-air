@@ -256,6 +256,11 @@ _ok6, _why6, _ = _rules.classify({"title": "Indonesian communities turn to fire-
 check("wildfire and fire-free farming stories in scope are kept", _ok6, _why6)
 _ok7, _why7, _ = _rules.classify({"title": "Indonesia's latest fire crackdown raises questions over corporate accountability", "summary": "", "url": "https://journal.example.org/g", "published": "2026-11-20"}, _src)
 check("land-fire enforcement stories in scope are kept", _ok7, _why7)
+_rsrc = {"id": "fx", "requires": ["pollution"], "scope": "regional", "default_type": "news", "provenance_kind": "independent_reporting", "org_type": "newsroom", "publisher": "Fixture News"}
+_ok8, _why8, _ = _rules.classify({"title": "New Zealand wildfire destroys 19 homes, hundreds evacuated", "summary": "", "url": "https://news.example.org/h", "published": "2026-12-26"}, _rsrc)
+check("wildfire in New Zealand from a regional source stays out", not _ok8, _why8)
+_ok9, _why9, _ = _rules.classify({"title": "Haze from Indonesian wildfires reaches Malaysia", "summary": "", "url": "https://news.example.org/i", "published": "2026-12-26"}, _rsrc)
+check("wildfire haze in scope from a regional source is kept", _ok9, _why9)
 print(f"signals tests: {passed} passed, {len(failures)} failed")
 for f in failures: print("FAIL", f)
 sys.exit(1 if failures else 0)

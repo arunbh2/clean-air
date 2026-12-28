@@ -51,7 +51,7 @@ out_of_scope_places:      # a title naming one of these, and no place in scope, 
   - '\bchina\b|chinese|beijing|shanghai|hebei|guangzhou|hong kong|taiwan|mongolia'
   - '\bafrica|ghana|nigeria|kenya|ethiopia|egypt|uganda|south africa'
   - '\beurope|united states|america|canada|mexico|brazil|chile|peru|colombia'
-  - '\bkorea|japan|iran|turkey|t\u00fcrkiye|saudi|yemen|iraq|israel|australia|\buk\b|united kingdom|england|germany|france|italy|spain|poland|sarajevo|bosnia|texas|california'
+  - '\bkorea|japan|iran|turkey|t\u00fcrkiye|saudi|yemen|iraq|israel|australia|new zealand|\buk\b|united kingdom|england|germany|france|italy|spain|poland|sarajevo|bosnia|texas|california'
 instruction_like:         # titles that read like instructions to an automated system are held back for review
   - 'ignore (all |any )?(previous|prior|above) instructions'
   - 'system prompt'
