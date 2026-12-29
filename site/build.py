@@ -197,7 +197,7 @@ def badge(v):
 
 # Display labels for recommendation codes (owner decision O-V2, 23 December 2026). The code stays in the data,
 # filters and exports; only the words shown to readers change. Class A keeps its label until the owner decides.
-REC_LABEL = {"Test first": "Further testing needed"}
+REC_LABEL = {"Fund now": "Ready to support", "Test first": "Further testing needed"}
 
 
 def rec_label(v):
