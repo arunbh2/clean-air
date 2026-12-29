@@ -50,9 +50,9 @@ Delhi-NCR is the place to start because the institutions and legal duties exist 
 - Effective on exposure but not yet on health: classroom purifiers [C075]; LPG [C096].
 - Unproven: occupational PPE programmes, sensor-to-action systems, shelter filtration.
 
-**D. Fund now (A), further testing needed (B/C), investigate further.**
+**D. Ready to support (A), further testing needed (B/C), investigate further.**
 
-| Fund now (A) | Further testing needed (B/C) | Investigate further |
+| Ready to support (A) | Further testing needed (B/C) | Investigate further |
 |---|---|---|
 | Registration, payment tracking and legal support for GRAP compensation | Income continuity beyond construction (B) | Informal earnings losses (G1) |
 | Enrolment of waste pickers and sanitation workers in NAMASTE, ID cards, insurance and health check-ups | | |

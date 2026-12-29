@@ -62,7 +62,7 @@ Both combine strong evidence of harm with institutions that can carry the work a
 
 ## Strongest opportunities
 
-**Fund now (class A)**
+**Ready to support (class A)**
 
 - **Enrol waste pickers and sanitation workers in what already exists.** That means NAMASTE profiling, PPE and health insurance (open to waste pickers since 2024–25), municipal ID cards that cities have been slow to issue, and the annual health check-ups the OSH Code gives employees [C106][C107][C109]. *Operator:* worker organisations, with municipalities and the scheme as providers.
 - **Close the compensation gap.** Fund registration and renewal drives, payment tracking after each GRAP closure, legal support, and independent reporting on who is missed. Public funds pay the transfers: 44% of construction-welfare cess was unspent nationally [C101]. *Operator:* worker organisations, with the welfare board as payer.

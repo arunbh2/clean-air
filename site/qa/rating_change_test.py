@@ -20,7 +20,7 @@ env = dict(os.environ, CLEAN_AIR_RESEARCH=res, CLEAN_AIR_DIST=dist)
 subprocess.run([sys.executable, os.path.join(ROOT, "site", "build.py")], env=env, check=True, capture_output=True)
 changed = open(os.path.join(dist, "what-works", "smog-towers.html")).read()
 original = open(os.path.join(ROOT, "site", "dist", "what-works", "smog-towers.html")).read()
-ok = ('badge fund-now">Fund now' in changed and 'badge moderate">Moderate' in changed
+ok = ('badge fund-now">Ready to support' in changed and 'badge moderate">Moderate' in changed
       and 'badge not-recommended">Not recommended' in original)
 listing = open(os.path.join(dist, "what-works", "index.html")).read()
 ok = ok and len(re.findall(r'data-rec="Fund now"', listing)) == 5
