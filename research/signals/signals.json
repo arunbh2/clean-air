@@ -929,7 +929,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-22T12:03:54Z",
    "discovered_at": "2026-12-28T09:51:04Z",
-   "last_checked_at": "2026-12-29T21:14:17Z",
+   "last_checked_at": "2026-12-30T09:22:42Z",
    "countries": [
     "vietnam"
    ],
@@ -1145,7 +1145,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-21T08:57:41Z",
-   "last_checked_at": "2026-12-29T21:14:17Z",
+   "last_checked_at": "2026-12-30T09:22:42Z",
    "countries": [
     "indonesia"
    ],
@@ -1614,7 +1614,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-24",
    "discovered_at": "2026-12-24T08:54:02Z",
-   "last_checked_at": "2026-12-29T21:14:17Z",
+   "last_checked_at": "2026-12-30T09:22:42Z",
    "countries": [
     "pakistan"
    ],
@@ -1822,7 +1822,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-29",
    "discovered_at": "2026-12-29T09:39:14Z",
-   "last_checked_at": "2026-12-29T21:14:17Z",
+   "last_checked_at": "2026-12-30T09:22:42Z",
    "countries": [
     "thailand"
    ],
@@ -1871,7 +1871,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-28",
    "discovered_at": "2026-12-29T09:39:14Z",
-   "last_checked_at": "2026-12-29T21:14:17Z",
+   "last_checked_at": "2026-12-30T09:22:42Z",
    "countries": [
     "india"
    ],
@@ -2107,6 +2107,60 @@
    "inclusion_reason": "included: air-pollution term in title (air pollut); summary names Indonesia",
    "content_flags": [],
    "feed_run_id": "run-20261123T114338Z"
+  },
+  {
+   "signal_id": "sig-2b36664b6ec1",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.84210/jhqs-26000102",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.84210/jhqs-26000102",
+   "title_original": "Lessons from Beijing for Lahore: Toward an Evidence-Based National Clean Air Policy for Pakistan",
+   "language": "en",
+   "publisher": "Velnora Publishers",
+   "journal": "Journal of Healthcare Quality & Safety",
+   "publication_type_in_source": "journal-article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2026-12-30",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-30T07:05:00Z",
+   "discovered_at": "2026-12-30T09:22:42Z",
+   "last_checked_at": "2026-12-30T09:22:42Z",
+   "countries": [
+    "pakistan"
+   ],
+   "country_basis": "title names Pakistan",
+   "cross_border_region": false,
+   "ambiguous_places": [
+    "punjab"
+   ],
+   "subjects": [
+    "exposure",
+    "governance",
+    "health",
+    "sources-airsheds"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "airshed-management-plans",
+    "health-readiness",
+    "independent-evaluation"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (\\bclean air\\b); title names Pakistan",
+   "content_flags": [],
+   "feed_run_id": "run-20261230T092242Z"
   },
   {
    "signal_id": "sig-2bb7cb3c0950",
@@ -2910,6 +2964,57 @@
    "feed_run_id": "run-20261130T113908Z"
   },
   {
+   "signal_id": "sig-3c666759388c",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.69855/mgj.v3i4.1042",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.69855/mgj.v3i4.1042",
+   "title_original": "Air Pollution Exposure, Respiratory Health Outcomes, and Community Adaptive Capacity in Padang City, Indonesia: A Descriptive Synthesis of Published Quantitative Data",
+   "language": "en",
+   "publisher": "Get Press Indonesia",
+   "journal": "Miracle Get Journal",
+   "publication_type_in_source": "journal-article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2026-12-30",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-30T04:00:39Z",
+   "discovered_at": "2026-12-30T09:22:42Z",
+   "last_checked_at": "2026-12-30T09:22:42Z",
+   "countries": [
+    "indonesia"
+   ],
+   "country_basis": "title names Indonesia",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "exposure",
+    "health",
+    "monitoring"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "community-led-monitoring",
+    "health-readiness",
+    "low-cost-sensors-action"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (air pollut); title names Indonesia",
+   "content_flags": [],
+   "feed_run_id": "run-20261230T092242Z"
+  },
+  {
    "signal_id": "sig-3c9676a0eafe",
    "source_registry_id": "dawn",
    "also_listed_by": [],
@@ -3278,7 +3383,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-22T07:04:34Z",
    "discovered_at": "2026-12-22T08:57:26Z",
-   "last_checked_at": "2026-12-29T21:14:17Z",
+   "last_checked_at": "2026-12-30T09:22:42Z",
    "countries": [
     "india"
    ],
@@ -4490,6 +4595,49 @@
    "feed_run_id": "run-20261210T165345Z"
   },
   {
+   "signal_id": "sig-64d9d8ce8e5f",
+   "source_registry_id": "the-hindu-environment",
+   "also_listed_by": [],
+   "canonical_url": "https://www.thehindu.com/sci-tech/energy-and-environment/the-super-el-nino-will-also-affect-north-indias-air-quality-in-2027/article71868964.ece",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "The ‘super’ El Niño will also affect North India’s air quality in 2027",
+   "language": "en",
+   "publisher": "The Hindu",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2026-12-30T00:50:17Z",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2026-12-30T09:22:42Z",
+   "last_checked_at": "2026-12-30T09:22:42Z",
+   "countries": [
+    "india"
+   ],
+   "country_basis": "title names India",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [],
+   "organisation_ids": [],
+   "related_intervention_ids": [],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (air quality); title names India",
+   "content_flags": [],
+   "feed_run_id": "run-20261230T092242Z"
+  },
+  {
    "signal_id": "sig-6775da988481",
    "source_registry_id": "crossref",
    "also_listed_by": [],
@@ -4565,7 +4713,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-28T05:01:02Z",
    "discovered_at": "2026-12-28T09:51:04Z",
-   "last_checked_at": "2026-12-29T21:14:17Z",
+   "last_checked_at": "2026-12-30T09:22:42Z",
    "countries": [
     "vietnam"
    ],
@@ -4937,7 +5085,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-18T08:19:36Z",
-   "last_checked_at": "2026-12-29T21:14:17Z",
+   "last_checked_at": "2026-12-30T09:22:42Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -5029,7 +5177,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-10T16:53:45Z",
-   "last_checked_at": "2026-12-29T21:14:17Z",
+   "last_checked_at": "2026-12-30T09:22:42Z",
    "countries": [
     "india"
    ],
@@ -5072,7 +5220,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-23",
    "discovered_at": "2026-12-23T08:49:41Z",
-   "last_checked_at": "2026-12-29T21:14:17Z",
+   "last_checked_at": "2026-12-30T09:22:42Z",
    "countries": [
     "india"
    ],
@@ -5124,7 +5272,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-28T12:01:53Z",
    "discovered_at": "2026-12-28T23:50:19Z",
-   "last_checked_at": "2026-12-29T21:14:17Z",
+   "last_checked_at": "2026-12-30T09:22:42Z",
    "countries": [
     "indonesia",
     "malaysia"
@@ -5314,7 +5462,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-23T10:02:31Z",
    "discovered_at": "2026-12-23T19:58:33Z",
-   "last_checked_at": "2026-12-29T21:14:17Z",
+   "last_checked_at": "2026-12-30T09:22:42Z",
    "countries": [
     "india"
    ],
@@ -5980,7 +6128,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-29T21:14:17Z",
+   "last_checked_at": "2026-12-30T09:22:42Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -6032,7 +6180,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-23T21:02:53Z",
    "discovered_at": "2026-12-24T08:54:02Z",
-   "last_checked_at": "2026-12-29T21:14:17Z",
+   "last_checked_at": "2026-12-30T09:22:42Z",
    "countries": [
     "indonesia"
    ],
@@ -6844,7 +6992,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-28T17:03:52Z",
    "discovered_at": "2026-12-28T23:50:19Z",
-   "last_checked_at": "2026-12-29T21:14:17Z",
+   "last_checked_at": "2026-12-30T09:22:42Z",
    "countries": [
     "indonesia"
    ],
@@ -7066,6 +7214,51 @@
    "feed_run_id": "run-20261123T114338Z"
   },
   {
+   "signal_id": "sig-b9a4e5c007ad",
+   "source_registry_id": "bangkok-post",
+   "also_listed_by": [],
+   "canonical_url": "https://www.bangkokpost.com/thailand/general/3379945/harmful-pm25-levels-cover-most-of-thailand-red-levels-in-bangkok-and-17-provinces",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "Harmful PM2.5 levels cover most of Thailand, red levels in Bangkok and 17 provinces",
+   "language": "en",
+   "publisher": "Bangkok Post",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2026-12-30T05:22:00Z",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2026-12-30T09:22:42Z",
+   "last_checked_at": "2026-12-30T09:22:42Z",
+   "countries": [
+    "thailand"
+   ],
+   "country_basis": "title names Thailand",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "exposure"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (pm ?2\\.5); title names Thailand",
+   "content_flags": [],
+   "feed_run_id": "run-20261230T092242Z"
+  },
+  {
    "signal_id": "sig-b9c97d63e074",
    "source_registry_id": "crossref",
    "also_listed_by": [],
@@ -7185,7 +7378,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-29T21:14:17Z",
+   "last_checked_at": "2026-12-30T09:22:42Z",
    "countries": [
     "india"
    ],
@@ -7763,7 +7956,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-25T09:02:50Z",
-   "last_checked_at": "2026-12-29T21:14:17Z",
+   "last_checked_at": "2026-12-30T09:22:42Z",
    "countries": [
     "thailand"
    ],
@@ -8610,7 +8803,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-29",
    "discovered_at": "2026-12-29T09:39:14Z",
-   "last_checked_at": "2026-12-29T21:14:17Z",
+   "last_checked_at": "2026-12-30T09:22:42Z",
    "countries": [
     "india"
    ],
