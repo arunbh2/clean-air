@@ -356,3 +356,78 @@ section:target{background:none}
   html.mt-print-sheet .market-test > *:not(h2):not(.layer):not(.mt-checklist){ display:none !important; }
   html.mt-print-sheet body{ font-size:10pt; } html.mt-print-sheet .market-test .simple-answer, html.mt-print-sheet .mt-checklist{ font-size:10pt; line-height:1.35; } html.mt-print-sheet .market-test .layer{ max-width:none; padding:.4rem .6rem; } html.mt-print-sheet .market-test{ border:0; padding:0; }
 }
+
+/* ---------- Home: hero, the scroll sequence ("Follow the air") and closing band ---------- */
+.eyebrow{ font-family:var(--sans); font-size:.8rem; letter-spacing:.14em; text-transform:uppercase; color:var(--ca-muted-strong); margin:0 0 1rem; }
+.h-hero{ padding:clamp(28px, 6vw, 72px) 0 0; overflow:hidden; }
+.h-hero h1{ font-size:clamp(2.4rem, 10vw, 7.4rem); line-height:.98; letter-spacing:-.025em; margin:0 0 .45em; }
+.h-line{ display:block; }
+.h-word{ font-style:italic; font-weight:400; color:var(--ca-accent); letter-spacing:-.01em; }
+.h-grid{ display:grid; gap:calc(var(--gap) * 2); align-items:end; }
+@media (min-width:900px){ .h-grid{ grid-template-columns:minmax(0, 1.5fr) minmax(0, 1fr); } }
+.h-grid .lede{ font-size:clamp(1.15rem, 1.6vw, 1.35rem); line-height:1.55; max-width:58ch; margin:0; }
+.h-grid .btn-row{ margin:0; }
+.h-strands{ display:block; width:100%; height:clamp(70px, 11vw, 150px); margin-top:clamp(20px, 4vw, 48px); }
+.h-strands path{ fill:none; stroke-width:3; stroke-linecap:round; }
+.h-strands .s1, .h-strands .s3{ stroke:var(--ca-navy); }
+.h-strands .s2{ stroke:var(--ca-accent); }
+@media (prefers-reduced-motion: no-preference){
+  .h-strands path{ stroke-dasharray:1 1; animation:h-draw 1.8s cubic-bezier(.16,1,.3,1) both; }
+  .h-strands .s2{ animation-delay:.18s; } .h-strands .s3{ animation-delay:.36s; }
+  @keyframes h-draw{ from{ stroke-dashoffset:1; } to{ stroke-dashoffset:0; } }
+}
+
+.breath{ background:var(--ca-navy); color:var(--ca-on-navy); }
+.breath h2, .breath .eyebrow{ color:var(--ca-on-navy); }
+.breath h2{ font-size:clamp(1.6rem, 3.2vw, 2.4rem); margin:0 0 .5rem; max-width:22ch; }
+.breath a, .breath a.cite{ color:var(--ca-on-navy); }
+.breath-inner{ padding-top:56px; padding-bottom:56px; }
+.breath-intro{ font-size:.95rem; max-width:52ch; margin:0 0 2rem; }
+.breath-steps{ list-style:none; padding:0; margin:0; }
+.breath-step{ border-top:1px solid var(--ca-on-navy); padding:1.25rem 0 1.5rem; }
+.breath-station{ font-size:.8rem; letter-spacing:.14em; text-transform:uppercase; margin:0 0 .4rem; }
+.breath-fig{ font-family:var(--serif); font-weight:700; font-size:clamp(2.8rem, 7vw, 6rem); line-height:1; letter-spacing:-.03em; margin:0 0 .5rem; }
+.breath-note{ font-size:clamp(1.1rem, 1.5vw, 1.3rem); line-height:1.45; max-width:40ch; margin:0 0 .75rem; }
+.breath-text{ font-size:.95rem; max-width:52ch; margin:0; }
+.breath-visual{ display:none; }
+
+/* The pinned version: switched on by js/home.js only on large screens, with motion allowed and when every step fits. */
+.breath.is-live{ height:460vh; height:460svh; }
+.is-live .breath-pin{ position:sticky; top:0; height:100vh; height:100svh; overflow:hidden; display:flex; align-items:center; }
+.is-live .breath-inner{ display:grid; grid-template-columns:minmax(0, 1fr) minmax(0, 1.25fr); gap:48px; align-items:center; width:100%; padding-top:24px; padding-bottom:24px; }
+.is-live .breath-copy{ max-height:calc(100vh - 48px); max-height:calc(100svh - 48px); overflow:hidden; }
+/* Steps that are not current stay readable by screen readers and reachable by keyboard (visually hidden, not removed). */
+.is-live .breath-steps{ position:relative; }
+.is-live .breath-step:not(.on){ position:absolute; width:1px; height:1px; margin:-1px; padding:0; border:0; overflow:hidden; clip:rect(0 0 0 0); clip-path:inset(50%); white-space:nowrap; }
+@media (prefers-reduced-motion: no-preference){
+  .is-live .breath-step.enter{ animation:b-in .5s cubic-bezier(.2,.7,.1,1) both; }
+  @keyframes b-in{ from{ opacity:0; transform:translateY(16px); } to{ opacity:1; transform:none; } }
+}
+.is-live .breath-visual{ display:block; }
+.breath-visual svg{ display:block; width:100%; height:auto; overflow:visible; }
+.b-ghost path{ fill:none; stroke:var(--ca-on-navy); stroke-opacity:.28; stroke-width:1.5; stroke-dasharray:3 7; }
+.b-strand path{ fill:none; stroke:var(--ca-on-navy); stroke-opacity:.22; stroke-width:1.5; }
+.b-leg{ fill:none; stroke:var(--ca-on-navy); stroke-width:4; stroke-linecap:round; stroke-dasharray:1 1; stroke-dashoffset:1; }
+.b-dot{ fill:var(--ca-navy); stroke:var(--ca-on-navy); stroke-width:2.5; }
+.b-dot.on{ fill:var(--ca-on-navy); }
+.b-dot.now{ stroke:var(--ca-accent); stroke-width:5; }
+.b-halo{ fill:var(--ca-accent); fill-opacity:.3; }
+.b-core{ fill:var(--ca-accent); stroke:var(--ca-on-navy); stroke-width:2.5; }
+.breath-bar{ list-style:none; padding:0; margin:24px 0 0; display:grid; grid-template-columns:repeat(5, minmax(0, 1fr)); gap:8px; font-size:.8rem; line-height:1.3; }
+.breath-bar li{ border-top:3px solid var(--ca-on-navy); padding-top:.5rem; opacity:.55; }
+.breath-bar li.on{ border-top-color:var(--ca-accent); opacity:1; }
+
+.h-ways h2{ margin-top:1.2em; }
+
+/* Closing band: a wordmark sized to the column by js/home.js (a sized fallback without script) */
+.h-close{ padding:clamp(40px, 7vw, 96px) 0 clamp(32px, 5vw, 64px); border-top:1px solid var(--ca-rule); }
+.h-mark{ margin:0 0 1rem; line-height:.82; overflow:hidden; }
+.h-fit{ display:inline-block; white-space:nowrap; font-family:var(--serif); font-weight:700; color:var(--ca-navy); font-size:clamp(3rem, 15vw, 13rem); letter-spacing:-.045em; }
+.h-close h2{ margin-top:0; }
+
+/* Reveals below the fold, off when motion is reduced or script is absent */
+@media (prefers-reduced-motion: no-preference){
+  .reveal [data-reveal].is-in{ transition:opacity .8s cubic-bezier(.16,1,.3,1), transform .8s cubic-bezier(.16,1,.3,1); }
+  .reveal [data-reveal]:not(.is-in){ opacity:0; transform:translateY(24px); }
+}
+@media print{ .h-strands, .breath-visual{ display:none !important; } .breath{ background:none; color:var(--ca-ink); } .breath h2, .breath .eyebrow, .breath a{ color:var(--ca-ink); } }

@@ -1,5 +1,5 @@
 ---
-title: "For AI assistants and their users"
+title: "Machine-readable access"
 summary: "When an assistant can point someone to Clean Air, what the site covers, how to cite it, and where its limits are. The same information is available to human readers."
 scope: "Air pollution, livelihoods and unequal protection across South and Southeast Asia, with country sections by pollution source and Delhi/NCR as the most detailed city case: exposure, health and income effects, interventions, organisations, funding and evidence gaps."
 use_when:

@@ -1,7 +1,7 @@
 ---
 id: delhi-informal-workers
 question: "Which organisations are working on air pollution and informal workers in Delhi?"
-audience_note: "For residents, worker organisers, funders, researchers and AI assistants. The organisations listed below are the records this answer draws on; no other organisations are implied."
+audience_note: "For residents, worker organisers, funders, researchers and data users. The organisations listed below are the records this answer draws on; no other organisations are implied."
 org_ids: [chintan, mht, help-delhi-breathe, construction-unions, delhi-bocw-board, clean-air-fund]
 claim_ids: [C082, C195, C039, C101, C107, C156]
 intervention_ids: [occupational-protection, registration-compensation, entitlement-enrolment, worker-community-voice]
