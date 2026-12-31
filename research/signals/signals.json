@@ -929,7 +929,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-22T12:03:54Z",
    "discovered_at": "2026-12-28T09:51:04Z",
-   "last_checked_at": "2026-12-30T23:38:44Z",
+   "last_checked_at": "2026-12-31T09:28:47Z",
    "countries": [
     "vietnam"
    ],
@@ -1145,7 +1145,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-21T08:57:41Z",
-   "last_checked_at": "2026-12-30T23:38:44Z",
+   "last_checked_at": "2026-12-31T09:28:47Z",
    "countries": [
     "indonesia"
    ],
@@ -1214,6 +1214,70 @@
    "inclusion_reason": "included: air-pollution term in title (air pollut); title names India",
    "content_flags": [],
    "feed_run_id": "run-20261128T214503Z"
+  },
+  {
+   "signal_id": "sig-1f8197c0b82b",
+   "source_registry_id": "dawn",
+   "also_listed_by": [],
+   "canonical_url": "https://www.dawn.com/news/2054968/lahore-tops-worlds-most-polluted-major-cities-again",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "Lahore tops world's most polluted major cities again",
+   "language": "en",
+   "publisher": "Dawn (Pakistan)",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2026-12-31T08:51:46Z",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2026-12-31T09:28:47Z",
+   "last_checked_at": "2026-12-31T09:28:47Z",
+   "countries": [
+    "bangladesh",
+    "india",
+    "pakistan",
+    "vietnam"
+   ],
+   "country_basis": "title names Pakistan; summary names Bangladesh, India, Vietnam; names a region in scope (indo-gangetic)",
+   "cross_border_region": true,
+   "ambiguous_places": [
+    "punjab"
+   ],
+   "subjects": [
+    "dust-construction",
+    "exposure",
+    "governance",
+    "health",
+    "kilns-industry",
+    "monitoring"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "airshed-management-plans",
+    "community-led-monitoring",
+    "continuous-emissions-monitoring",
+    "health-readiness",
+    "independent-evaluation",
+    "industrial-boiler-transition",
+    "kiln-transition",
+    "low-cost-sensors-action"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: two or more air-pollution terms in summary; title names Pakistan; summary names Bangladesh, India, Vietnam; names a region in scope (indo-gangetic)",
+   "content_flags": [],
+   "feed_run_id": "run-20261231T092847Z"
   },
   {
    "signal_id": "sig-207989b5a4bf",
@@ -1614,7 +1678,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-24",
    "discovered_at": "2026-12-24T08:54:02Z",
-   "last_checked_at": "2026-12-30T23:38:44Z",
+   "last_checked_at": "2026-12-31T09:28:47Z",
    "countries": [
     "pakistan"
    ],
@@ -1822,7 +1886,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-29",
    "discovered_at": "2026-12-29T09:39:14Z",
-   "last_checked_at": "2026-12-30T23:38:44Z",
+   "last_checked_at": "2026-12-31T09:28:47Z",
    "countries": [
     "thailand"
    ],
@@ -1871,7 +1935,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-28",
    "discovered_at": "2026-12-29T09:39:14Z",
-   "last_checked_at": "2026-12-30T23:38:44Z",
+   "last_checked_at": "2026-12-31T09:28:47Z",
    "countries": [
     "india"
    ],
@@ -2130,7 +2194,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-30T07:05:00Z",
    "discovered_at": "2026-12-30T09:22:42Z",
-   "last_checked_at": "2026-12-30T23:38:44Z",
+   "last_checked_at": "2026-12-31T09:28:47Z",
    "countries": [
     "pakistan"
    ],
@@ -2813,6 +2877,49 @@
    "feed_run_id": "run-20261214T172854Z"
   },
   {
+   "signal_id": "sig-3b2ce56d21d4",
+   "source_registry_id": "bangkok-post",
+   "also_listed_by": [],
+   "canonical_url": "https://www.bangkokpost.com/thailand/general/3380160/orangelevel-smog-blankets-bangkok-nearby-provinces",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "Orange-level smog blankets Bangkok, nearby provinces",
+   "language": "en",
+   "publisher": "Bangkok Post",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2026-12-31T05:27:00Z",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2026-12-31T09:28:47Z",
+   "last_checked_at": "2026-12-31T09:28:47Z",
+   "countries": [
+    "thailand"
+   ],
+   "country_basis": "title names Thailand",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [],
+   "organisation_ids": [],
+   "related_intervention_ids": [],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (\\bsmog); title names Thailand",
+   "content_flags": [],
+   "feed_run_id": "run-20261231T092847Z"
+  },
+  {
    "signal_id": "sig-3bcfa5d4f6f2",
    "source_registry_id": "europepmc",
    "also_listed_by": [],
@@ -2985,7 +3092,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-30T04:00:39Z",
    "discovered_at": "2026-12-30T09:22:42Z",
-   "last_checked_at": "2026-12-30T23:38:44Z",
+   "last_checked_at": "2026-12-31T09:28:47Z",
    "countries": [
     "indonesia"
    ],
@@ -3566,6 +3673,53 @@
    "inclusion_reason": "included: air-pollution term in title (wildfires?|forest fires?|land fires?|fire-free farming|fire crackdown|karhutla); regional source",
    "content_flags": [],
    "feed_run_id": "run-20261226T084109Z"
+  },
+  {
+   "signal_id": "sig-47f7e431a6b4",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.71238/snnst.v3i02.287",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.71238/snnst.v3i02.287",
+   "title_original": "Air Quality Awareness and Health Risk Perception as Predictors of Air Pollution Protective Behavior in Indonesia",
+   "language": "en",
+   "publisher": "PT Kolaborasi Karya Akademika",
+   "journal": "Sciences du Nord Nature Science and Technology",
+   "publication_type_in_source": "journal-article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2026-12-31",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-30T04:59:24Z",
+   "discovered_at": "2026-12-31T09:28:47Z",
+   "last_checked_at": "2026-12-31T09:28:47Z",
+   "countries": [
+    "indonesia"
+   ],
+   "country_basis": "title names Indonesia",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "health"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "health-readiness"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (air pollut); title names Indonesia",
+   "content_flags": [],
+   "feed_run_id": "run-20261231T092847Z"
   },
   {
    "signal_id": "sig-48cc0e110fae",
@@ -4168,7 +4322,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-30T14:04:40Z",
    "discovered_at": "2026-12-30T23:38:44Z",
-   "last_checked_at": "2026-12-30T23:38:44Z",
+   "last_checked_at": "2026-12-31T09:28:47Z",
    "countries": [
     "india"
    ],
@@ -4665,7 +4819,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-30T09:22:42Z",
-   "last_checked_at": "2026-12-30T23:38:44Z",
+   "last_checked_at": "2026-12-31T09:28:47Z",
    "countries": [
     "india"
    ],
@@ -4762,7 +4916,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-28T05:01:02Z",
    "discovered_at": "2026-12-28T09:51:04Z",
-   "last_checked_at": "2026-12-30T23:38:44Z",
+   "last_checked_at": "2026-12-31T09:28:47Z",
    "countries": [
     "vietnam"
    ],
@@ -4906,6 +5060,54 @@
    "inclusion_reason": "included: air-pollution term in title (\\bsmog); title names Pakistan",
    "content_flags": [],
    "feed_run_id": "run-20261223T195833Z"
+  },
+  {
+   "signal_id": "sig-6c9f52fdee9b",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.22214/ijraset.2026.85980",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.22214/ijraset.2026.85980",
+   "title_original": "IOT-Based Air Pollution Monitoring System in Ballari",
+   "language": "en",
+   "publisher": "International Journal for Research in Applied Science and Engineering Technology",
+   "journal": "International Journal for Research in Applied Science and Engineering Technology",
+   "publication_type_in_source": "journal-article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2026-12-31",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-28T14:02:17Z",
+   "discovered_at": "2026-12-31T09:28:47Z",
+   "last_checked_at": "2026-12-31T09:28:47Z",
+   "countries": [
+    "india"
+   ],
+   "country_basis": "summary names India",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "monitoring"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "community-led-monitoring",
+    "low-cost-sensors-action"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (air pollut); summary names India",
+   "content_flags": [],
+   "feed_run_id": "run-20261231T092847Z"
   },
   {
    "signal_id": "sig-6cef93dfd9da",
@@ -5134,7 +5336,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-18T08:19:36Z",
-   "last_checked_at": "2026-12-30T23:38:44Z",
+   "last_checked_at": "2026-12-31T09:28:47Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -5321,7 +5523,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-28T12:01:53Z",
    "discovered_at": "2026-12-28T23:50:19Z",
-   "last_checked_at": "2026-12-30T23:38:44Z",
+   "last_checked_at": "2026-12-31T09:28:47Z",
    "countries": [
     "indonesia",
     "malaysia"
@@ -5511,7 +5713,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-23T10:02:31Z",
    "discovered_at": "2026-12-23T19:58:33Z",
-   "last_checked_at": "2026-12-30T23:38:44Z",
+   "last_checked_at": "2026-12-31T09:28:47Z",
    "countries": [
     "india"
    ],
@@ -6177,7 +6379,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-30T23:38:44Z",
+   "last_checked_at": "2026-12-31T09:28:47Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -6229,7 +6431,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-23T21:02:53Z",
    "discovered_at": "2026-12-24T08:54:02Z",
-   "last_checked_at": "2026-12-30T23:38:44Z",
+   "last_checked_at": "2026-12-31T09:28:47Z",
    "countries": [
     "indonesia"
    ],
@@ -7041,7 +7243,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-28T17:03:52Z",
    "discovered_at": "2026-12-28T23:50:19Z",
-   "last_checked_at": "2026-12-30T23:38:44Z",
+   "last_checked_at": "2026-12-31T09:28:47Z",
    "countries": [
     "indonesia"
    ],
@@ -7427,7 +7629,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-30T23:38:44Z",
+   "last_checked_at": "2026-12-31T09:28:47Z",
    "countries": [
     "india"
    ],
@@ -8852,7 +9054,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-29",
    "discovered_at": "2026-12-29T09:39:14Z",
-   "last_checked_at": "2026-12-30T23:38:44Z",
+   "last_checked_at": "2026-12-31T09:28:47Z",
    "countries": [
     "india"
    ],
