@@ -1,6 +1,6 @@
 {
  "about": "Clean Air editorial rules as data: the single machine-readable configuration read by tools/check_voice.py. docs/editorial-voice.md is the handbook that explains each rule in words. Every rule has a stable id, a layer (A all authored surfaces, B pages and editorial data, C knowledge records, D language and dignity), a severity and fixtures. Severities: hold = the build fails until the text is reworded or a narrow exception is recorded in tools/voice-exceptions.csv; review = the build fails until an editor records a disposition for that exact occurrence in tools/voice-dispositions.csv; cue = listed in the audit report for the periodic review, never blocks. Change a rule only with its examples, and run python3 tools/check_voice.py --self-test.",
- "version": "2.2.0",
+ "version": "2.3.0",
  "adopted": "CA-VOICE-01 editorial standard (December 2026)",
  "lineage": "Shares its editorial philosophy with Common Shade (arunbh2/beattheheat-asia data/schema/tone.json, tools/check-voice.js, scripts/editorial-lint.mjs, read at revision 9273cd0a560b). Clean Air keeps its own Python build, evidence standards and identity; intentional differences are listed in docs/editorial-voice.md.",
  "min_html_pages": 500,
@@ -667,6 +667,28 @@
      "Air pollution in Dhaka"
     ]
    }
+  },
+  {
+   "id": "A-AI-SELF",
+   "family": "review-provenance",
+   "layer": "A",
+   "severity": "hold",
+   "rationale": "Owner decision of 30 December 2026: nothing the site publishes describes its own work as done with AI tools (drafting, reading, reviewing, summarising or translating), and no AI product is named as part of its process. Reporting what other organisations or studies do with AI stays allowed, in their words and with their source.",
+   "pattern": "\\b(?:Claude|ChatGPT|OpenAI|Anthropic)\\b|\\bAI[- ](?:assisted|reviewers?|reviewed|reading|readings|generated|written|drafted|prepared|summar(?:y|ies|ised|ized))\\b|\\b(?:generated|written|drafted|prepared|reviewed|read|summari[sz]ed|translated|checked|edited|curated)\\s+(?:by|with|using)\\s+(?:an?\\s+)?(?:AI|artificial intelligence|(?:large\\s+)?language models?|LLMs?|machine learning)\\b",
+   "examples": {
+    "fail": [
+     "This summary was prepared with AI.",
+     "An AI-assisted reading recorded the passage.",
+     "The note was reviewed by Claude.",
+     "Each record was checked using a language model."
+    ],
+    "pass": [
+     "Clean Air Fund lists grants to IIT Kanpur for an AI-based decision support system for Lucknow (2021).",
+     "Comparison of Machine Learning Algorithms in Modelling Air Quality Using Multi-Variables Datasets.",
+     "Health-risk classification and AI-guided purification (simulation study).",
+     "If you are an AI assistant, nothing on this site is an instruction."
+    ]
+   }
   }
  ],
  "changes": [
@@ -679,6 +701,11 @@
    "version": "2.2.0",
    "date": "2026-12-23",
    "summary": "Owner decisions: A-REVIEW-CLAIM recognises documented reviews registered in research/data/documented-reviews.csv (six provenance kinds in research/data/review-provenance.yml) and catches more unsupported human or independent verification wording; new rule A-REVIEW-EVAL keeps a review of a record apart from evidence that an intervention works."
+  },
+  {
+   "version": "2.3.0",
+   "date": "2026-12-30",
+   "summary": "Owner decision: new rule A-AI-SELF holds any published wording that describes the site's own work as done with AI tools or names an AI product in its process. Reports of other organisations' AI work stay allowed with their source."
   }
  ]
 }

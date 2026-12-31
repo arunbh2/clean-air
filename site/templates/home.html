@@ -1,9 +1,68 @@
 {% extends "base.html" %}{% from "_signal.html" import sig_list %}
+{% block fullbleed %}
+{% set hl = home.headline.split('. ') %}{% set l2 = hl[1].rstrip('.').split(' ') %}
+<section class="h-hero" aria-labelledby="h-title">
+  <div class="wrap">
+    <p class="eyebrow">An independent evidence resource · South and Southeast Asia</p>
+    <h1 id="h-title"><span class="h-line">{{ hl[0] }}.</span> <span class="h-line">{{ l2[:-1]|join(' ') }} <em class="h-word">{{ l2[-1] }}.</em></span></h1>
+    <div class="h-grid">
+      <p class="lede">{{ home.lede }}</p>
+      <p class="btn-row sans"><a class="btn" href="#follow">{{ mods.journey.eyebrow }}</a> <a class="btn secondary" href="evidence/index.html">Go straight to the evidence</a></p>
+    </div>
+  </div>
+  <svg class="h-strands" viewBox="0 0 1440 150" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <path class="s1" pathLength="1" vector-effect="non-scaling-stroke" d="M0 96 C230 30 520 18 820 46 C1060 68 1250 58 1440 14"/>
+    <path class="s2" pathLength="1" vector-effect="non-scaling-stroke" d="M0 116 C240 58 540 46 840 72 C1080 92 1260 84 1440 42"/>
+    <path class="s3" pathLength="1" vector-effect="non-scaling-stroke" d="M0 136 C250 86 560 74 860 98 C1100 116 1270 110 1440 70"/>
+  </svg>
+</section>
+
+<section class="breath" id="follow" aria-labelledby="follow-h">
+  <div class="breath-pin">
+    <div class="wrap breath-inner">
+      <div class="breath-copy">
+        <p class="eyebrow">{{ mods.journey.eyebrow }}</p>
+        <h2 id="follow-h">{{ mods.journey.title }}</h2>
+        <p class="breath-intro sans">{{ mods.journey.intro }}</p>
+        <ol class="breath-steps">
+          {% for st in mods.journey.steps %}<li class="breath-step{% if loop.first %} on{% endif %}">
+            <p class="breath-station sans"><span class="num">{{ '%02d'|format(loop.index) }}</span> {{ st.station }}</p>
+            <p class="breath-fig num">{{ st.figure }}</p>
+            <p class="breath-note">{{ st.note|md("")|safe }}</p>
+            <p class="breath-text sans">{{ st.text|md("")|safe }}</p>
+          </li>
+          {% endfor %}
+        </ol>
+      </div>
+      <div class="breath-visual" aria-hidden="true">
+        <svg viewBox="0 0 1000 560" focusable="false">
+          <g class="b-ghost">
+            <path d="M70 400 C150 400 200 190 290 190 C380 190 420 360 510 360 C600 360 640 150 730 150 C820 150 850 300 930 300"/>
+          </g>
+          <g class="b-strand">
+            <path d="M70 380 C150 380 200 170 290 170 C380 170 420 340 510 340 C600 340 640 130 730 130 C820 130 850 280 930 280"/>
+            <path d="M70 420 C150 420 200 210 290 210 C380 210 420 380 510 380 C600 380 640 170 730 170 C820 170 850 320 930 320"/>
+          </g>
+          <g class="b-legs">
+            <path class="b-leg" pathLength="1" d="M70 400 C150 400 200 190 290 190"/>
+            <path class="b-leg" pathLength="1" d="M290 190 C380 190 420 360 510 360"/>
+            <path class="b-leg" pathLength="1" d="M510 360 C600 360 640 150 730 150"/>
+            <path class="b-leg" pathLength="1" d="M730 150 C820 150 850 300 930 300"/>
+          </g>
+          <g class="b-dots">
+            <circle class="b-dot on" cx="70" cy="400" r="9"/><circle class="b-dot" cx="290" cy="190" r="9"/><circle class="b-dot" cx="510" cy="360" r="9"/><circle class="b-dot" cx="730" cy="150" r="9"/><circle class="b-dot" cx="930" cy="300" r="9"/>
+          </g>
+          <g class="b-rider" transform="translate(70 400)"><circle class="b-halo" r="22"/><circle class="b-core" r="7"/></g>
+        </svg>
+        <ol class="breath-bar sans">{% for st in mods.journey.steps %}<li{% if loop.first %} class="on"{% endif %}>{{ st.station }}</li>{% endfor %}</ol>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}
 {% block content %}
-<section class="hero">
-  <h1>{{ home.headline }}</h1>
-  <p class="lede">{{ home.lede }}</p>
-  <p class="cutoff">South and Southeast Asia, country by country and source by source</p>
+<section class="h-ways" aria-labelledby="ways-h" data-reveal>
+  <h2 id="ways-h">Three ways in</h2>
   <div class="entry-grid">
     {% for e in home.entry_points %}
     <a class="entry" href="{{ e.href }}"><strong>{{ e.label }}</strong><span>{{ e.text }}</span></a>
@@ -11,48 +70,44 @@
   </div>
 </section>
 
-<section class="section-rule" aria-labelledby="web-h">
+<section class="section-rule" data-reveal aria-labelledby="web-h">
   <h2 id="web-h">The web of dirty air</h2>
   <p class="measure">One source can trigger many consequences, and those consequences can reinforce one another. The systems map shows how pollution, exposure, health, earnings and institutions connect, and how strong the evidence is for each link.</p>
   <p class="btn-row sans"><a class="btn" href="systems-map/index.html#map">Explore the connections</a> <a class="btn secondary" href="systems-map/journeys/index.html">Start with one person's day</a></p>
 </section>
-<section class="section-rule" aria-labelledby="hard-h">
+<section class="section-rule" data-reveal aria-labelledby="hard-h">
   <h2 id="hard-h">{{ mods.airhard.title }}</h2>
   <div class="q-grid">{% for pnt in mods.airhard.points %}<div class="q"><h3>{{ pnt.label }}</h3><p>{{ pnt.text|md("")|safe }}</p><p class="sans"><a href="{{ pnt.href }}">{{ pnt.link }}</a></p></div>{% endfor %}</div>
   <p class="label-note">{{ mods.airhard.credit }} <a href="evidence/breath-of-change.html">How we read it</a>.</p>
 </section>
-<section class="beginner" aria-labelledby="six-q">
+<section class="beginner" data-reveal aria-labelledby="six-q">
   <h2 id="six-q">Six questions, two sentences each</h2>
   <div class="q-grid">
   {% for q in mods.questions %}<details class="q"><summary>{{ q.q }}</summary><p>{{ q.a|md("")|safe }}</p></details>{% endfor %}
   </div>
 </section>
-<section aria-labelledby="choose">
-  <h2 id="choose">Where do you want to start?</h2>
-  <div class="entry-grid">{% for ch in mods.choices %}<a class="entry" href="{{ ch.href }}"><strong>{{ ch.label }}</strong></a>{% endfor %}</div>
-</section>
-<section class="vignette section-rule" aria-labelledby="vig">
+<section class="vignette section-rule" data-reveal aria-labelledby="vig">
   <h2 id="vig">{{ mods.vignette.title }}</h2>
   <p class="measure">{{ mods.vignette.text|md("")|safe }}</p>
   <p class="label-note">An illustrative person built from study findings, not a real individual.</p>
   <p class="sans"><a href="{{ mods.vignette.href }}">Follow her story through the evidence</a></p>
 </section>
-<section class="section-rule" aria-labelledby="regional">
+<section class="section-rule" data-reveal aria-labelledby="regional">
   <h2 id="regional">Across South and Southeast Asia</h2>
   <p class="measure">{{ mods.regional|md("")|safe }}</p>
   <p class="sans"><a href="places/sources-by-country.html">Where pollution comes from, country by country</a> · <a href="places/south-asia.html">South Asia</a> · <a href="places/southeast-asia.html">Southeast Asia</a> · <a href="places/compare.html">Compare countries fairly</a></p>
 </section>
-<section class="section-rule" aria-labelledby="action">
+<section class="section-rule" data-reveal aria-labelledby="action">
   <h2 id="action">Action is possible</h2>
   <ul class="card-list three">{% for iid in mods.action_ids %}{% set i = I_BY[iid] %}<li class="card"><h3><a href="what-works/{{ i.int_id }}.html">{{ i.intervention|truncate(80) }}</a></h3><p>{{ rec_badge(i.recommendation)|safe }} Works: {{ badge(i.evidence_intervention)|safe }}</p><p><strong>Limit:</strong> {{ i.risks|truncate(110) }}</p><p class="meta">{{ i.claim_ids|claims("")|safe }}</p></li>{% endfor %}</ul>
   <p class="sans"><a href="what-works/not-a-solution.html">What not to mistake for a solution</a></p>
 </section>
-<section class="section-rule" aria-labelledby="money">
+<section class="section-rule" data-reveal aria-labelledby="money">
   <h2 id="money">Following the money</h2>
   <p class="measure">{{ mods.money|md("")|safe }}</p>
   <p class="sans"><a href="organisations/funding/index.html">Who funded what?</a> · <a href="support/pathways/index.html">For funders and decision-makers</a></p>
 </section>
-<section class="section-rule" aria-labelledby="gapsh">
+<section class="section-rule" data-reveal aria-labelledby="gapsh">
   <h2 id="gapsh">Questions researchers still cannot answer</h2>
   <ul class="card-list three">{% for gid in mods.gap_ids %}{% set g = GAP_BY[gid] %}<li class="card"><h3><a href="evidence/gaps.html#{{ gid }}">{{ g.question|truncate(110) }}</a></h3><p>{{ g.why_it_matters }}</p></li>{% endfor %}</ul>
 </section>
@@ -72,9 +127,19 @@
   </div>
 </section>
 {{ sig_list(SIG_TIMELINE, rel, "Latest signals", "New third-party records found by the scheduled feed, last refreshed " ~ sig_stamp(SIG_LAST) ~ ". Source records, not reviewed evidence; they do not change the evidence or its ratings.", "signals/index.html", 3, "home-signals") }}
-<section class="section-rule" aria-labelledby="updates"><div>
+<section class="section-rule" data-reveal aria-labelledby="updates"><div>
   <h2 id="updates">Evidence and corrections</h2>
   <p class="measure">Every claim is listed in the <a href="evidence/claims.html">claim register</a>; coverage and open tasks are on the <a href="evidence/coverage.html">coverage page</a>. Found an error? See <a href="about/corrections.html">corrections</a>.</p>
   </div>
 </section>
 {% endblock %}
+{% block fullbleed_end %}
+<section class="h-close" aria-labelledby="choose">
+  <div class="wrap">
+    <p class="h-mark" aria-hidden="true"><span class="h-fit">{{ home.headline.split('. ')[0] }}.</span></p>
+    <h2 id="choose">Where do you want to start?</h2>
+    <div class="entry-grid">{% for ch in mods.choices %}<a class="entry" href="{{ ch.href }}"><strong>{{ ch.label }}</strong></a>{% endfor %}</div>
+  </div>
+</section>
+{% endblock %}
+{% block scripts %}<script src="js/home.js" defer></script>{% endblock %}

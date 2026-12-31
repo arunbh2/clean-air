@@ -249,14 +249,15 @@ def render(path, template, title, description, section=None, crumbs=None, **ctx)
     out = env.get_template(template).render(rel=rel, path=path, title=title, description=description,
                                             section=section, crumbs=crumbs or [], **ctx)
     if ctx.get("glossify", True) and "<main" in out:
-        a, rest = out.split("<main", 1); mid, b = rest.split("</main>", 1)
-        out = a + "<main" + glossify(mid, rel) + "</main>" + b
+        # Split after the whole opening tag, so the parser never sees a partial tag (it used to escape its ">").
+        a, rest = out.split("<main", 1); tag, rest = rest.split(">", 1); mid, b = rest.split("</main>", 1)
+        out = a + "<main" + tag + ">" + glossify(mid, rel) + "</main>" + b
     elif ctx.get("glossify_within") and "<main" in out:          # one region only (the glossary's worked comparisons)
-        a, rest = out.split("<main", 1); mid, b = rest.split("</main>", 1)
+        a, rest = out.split("<main", 1); tag, rest = rest.split(">", 1); mid, b = rest.split("</main>", 1)
         soup = BeautifulSoup(mid, "html.parser"); region = soup.find(id=ctx["glossify_within"])
         if region is not None:
             region.replace_with(BeautifulSoup(glossify(str(region), rel), "html.parser"))
-            out = a + "<main" + str(soup) + "</main>" + b
+            out = a + "<main" + tag + ">" + str(soup) + "</main>" + b
     full = os.path.join(DIST, path)
     os.makedirs(os.path.dirname(full), exist_ok=True)
     open(full, "w", encoding="utf-8").write(out)

@@ -117,6 +117,7 @@ Every change serves the human reader, the maintainer and the AI agent from **one
   or orders in the site's own voice, no blame or suspicion wording, no em dashes in site-authored prose, no rankings, no hype, British
   spelling, rights-based language (persons with disabilities, older persons, waste pickers); legal duties reported as "the rule requires";
   court findings and rankings only with their source. Never say who reviewed a record or present an automated match as a verification.
+  Never describe the site's own work as done with AI tools or name an AI product in public output (owner decision, 30 December 2026; rule A-AI-SELF).
   Six kinds of review provenance stay apart (`research/data/review-provenance.yml`); a human or independent review is claimed only by citing a
   documented review in `research/data/documented-reviews.csv` (no backdating, no upgrading existing records; `tools/check_review_provenance.py`).
   Applies to every page, record, systems-map statement, decision pathway, country and thematic edition, calculator, signal and machine-readable
