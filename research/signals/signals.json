@@ -929,7 +929,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-22T12:03:54Z",
    "discovered_at": "2026-12-28T09:51:04Z",
-   "last_checked_at": "2026-12-31T09:28:47Z",
+   "last_checked_at": "2026-12-31T20:56:06Z",
    "countries": [
     "vietnam"
    ],
@@ -1145,7 +1145,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-21T08:57:41Z",
-   "last_checked_at": "2026-12-31T09:28:47Z",
+   "last_checked_at": "2026-12-31T20:56:06Z",
    "countries": [
     "indonesia"
    ],
@@ -1237,7 +1237,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-31T09:28:47Z",
-   "last_checked_at": "2026-12-31T09:28:47Z",
+   "last_checked_at": "2026-12-31T20:56:06Z",
    "countries": [
     "bangladesh",
     "india",
@@ -1886,7 +1886,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-29",
    "discovered_at": "2026-12-29T09:39:14Z",
-   "last_checked_at": "2026-12-31T09:28:47Z",
+   "last_checked_at": "2026-12-31T20:56:06Z",
    "countries": [
     "thailand"
    ],
@@ -1935,7 +1935,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-28",
    "discovered_at": "2026-12-29T09:39:14Z",
-   "last_checked_at": "2026-12-31T09:28:47Z",
+   "last_checked_at": "2026-12-31T20:56:06Z",
    "countries": [
     "india"
    ],
@@ -2194,7 +2194,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-30T07:05:00Z",
    "discovered_at": "2026-12-30T09:22:42Z",
-   "last_checked_at": "2026-12-31T09:28:47Z",
+   "last_checked_at": "2026-12-31T20:56:06Z",
    "countries": [
     "pakistan"
    ],
@@ -2898,7 +2898,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-31T09:28:47Z",
-   "last_checked_at": "2026-12-31T09:28:47Z",
+   "last_checked_at": "2026-12-31T20:56:06Z",
    "countries": [
     "thailand"
    ],
@@ -3092,7 +3092,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-30T04:00:39Z",
    "discovered_at": "2026-12-30T09:22:42Z",
-   "last_checked_at": "2026-12-31T09:28:47Z",
+   "last_checked_at": "2026-12-31T20:56:06Z",
    "countries": [
     "indonesia"
    ],
@@ -3369,6 +3369,54 @@
    "inclusion_reason": "included: air-pollution term in title (air pollut); title names India",
    "content_flags": [],
    "feed_run_id": "run-20261127T224350Z"
+  },
+  {
+   "signal_id": "sig-42466c0f4ff2",
+   "source_registry_id": "dawn",
+   "also_listed_by": [],
+   "canonical_url": "https://www.dawn.com/news/2055000/world-ushers-in-2027-as-celebrations-offer-brief-pause-from-global-crises",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "World ushers in 2027 as celebrations offer brief pause from global crises",
+   "language": "en",
+   "publisher": "Dawn (Pakistan)",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2026-12-31T20:47:46Z",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2026-12-31T20:56:06Z",
+   "last_checked_at": "2026-12-31T20:56:06Z",
+   "countries": [
+    "indonesia",
+    "malaysia",
+    "nepal",
+    "singapore"
+   ],
+   "country_basis": "summary names Indonesia, Malaysia, Nepal, Singapore",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "cross-border-smoke"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: two or more air-pollution terms in summary; summary names Indonesia, Malaysia, Nepal, Singapore",
+   "content_flags": [],
+   "feed_run_id": "run-20261231T205606Z"
   },
   {
    "signal_id": "sig-4413c585f97a",
@@ -3696,7 +3744,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-30T04:59:24Z",
    "discovered_at": "2026-12-31T09:28:47Z",
-   "last_checked_at": "2026-12-31T09:28:47Z",
+   "last_checked_at": "2026-12-31T20:56:06Z",
    "countries": [
     "indonesia"
    ],
@@ -4322,7 +4370,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-30T14:04:40Z",
    "discovered_at": "2026-12-30T23:38:44Z",
-   "last_checked_at": "2026-12-31T09:28:47Z",
+   "last_checked_at": "2026-12-31T20:56:06Z",
    "countries": [
     "india"
    ],
@@ -4819,7 +4867,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-30T09:22:42Z",
-   "last_checked_at": "2026-12-31T09:28:47Z",
+   "last_checked_at": "2026-12-31T20:56:06Z",
    "countries": [
     "india"
    ],
@@ -4916,7 +4964,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-28T05:01:02Z",
    "discovered_at": "2026-12-28T09:51:04Z",
-   "last_checked_at": "2026-12-31T09:28:47Z",
+   "last_checked_at": "2026-12-31T20:56:06Z",
    "countries": [
     "vietnam"
    ],
@@ -5083,7 +5131,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-28T14:02:17Z",
    "discovered_at": "2026-12-31T09:28:47Z",
-   "last_checked_at": "2026-12-31T09:28:47Z",
+   "last_checked_at": "2026-12-31T20:56:06Z",
    "countries": [
     "india"
    ],
@@ -5336,7 +5384,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-18T08:19:36Z",
-   "last_checked_at": "2026-12-31T09:28:47Z",
+   "last_checked_at": "2026-12-31T20:56:06Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -5523,7 +5571,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-28T12:01:53Z",
    "discovered_at": "2026-12-28T23:50:19Z",
-   "last_checked_at": "2026-12-31T09:28:47Z",
+   "last_checked_at": "2026-12-31T20:56:06Z",
    "countries": [
     "indonesia",
     "malaysia"
@@ -6379,7 +6427,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-31T09:28:47Z",
+   "last_checked_at": "2026-12-31T20:56:06Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -6833,6 +6881,54 @@
    "feed_run_id": "run-20261123T114338Z"
   },
   {
+   "signal_id": "sig-a60ea595fcb9",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.18203/2394-6040.ijcmph20265041",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.18203/2394-6040.ijcmph20265041",
+   "title_original": "Hospital preparedness for burden of air pollution: association between air quality index and emergency department visits for acute respiratory illness in a tertiary care hospital in Mumbai",
+   "language": "en",
+   "publisher": "Medip Academy",
+   "journal": "International Journal Of Community Medicine And Public Health",
+   "publication_type_in_source": "journal-article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2026-12-31",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-31T18:00:06Z",
+   "discovered_at": "2026-12-31T20:56:06Z",
+   "last_checked_at": "2026-12-31T20:56:06Z",
+   "countries": [
+    "india"
+   ],
+   "country_basis": "title names India",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "exposure",
+    "health"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "health-readiness"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (\\baqi\\b|air quality index); title names India",
+   "content_flags": [],
+   "feed_run_id": "run-20261231T205606Z"
+  },
+  {
    "signal_id": "sig-a6644101952e",
    "source_registry_id": "straits-times-asia",
    "also_listed_by": [],
@@ -7243,7 +7339,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-28T17:03:52Z",
    "discovered_at": "2026-12-28T23:50:19Z",
-   "last_checked_at": "2026-12-31T09:28:47Z",
+   "last_checked_at": "2026-12-31T20:56:06Z",
    "countries": [
     "indonesia"
    ],
@@ -7629,7 +7725,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-31T09:28:47Z",
+   "last_checked_at": "2026-12-31T20:56:06Z",
    "countries": [
     "india"
    ],
@@ -9054,7 +9150,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-29",
    "discovered_at": "2026-12-29T09:39:14Z",
-   "last_checked_at": "2026-12-31T09:28:47Z",
+   "last_checked_at": "2026-12-31T20:56:06Z",
    "countries": [
     "india"
    ],
@@ -9241,6 +9337,102 @@
    "inclusion_reason": "included: air-pollution term in title (\\bsmog); summary names Pakistan",
    "content_flags": [],
    "feed_run_id": "run-20261226T185306Z"
+  },
+  {
+   "signal_id": "sig-ef75b608d0b6",
+   "source_registry_id": "the-hindu-environment",
+   "also_listed_by": [],
+   "canonical_url": "https://www.thehindu.com/sci-tech/health/india-needs-a-clean-air-programme-that-puts-public-health-first-says-new-report/article71875782.ece",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "India needs a clean air programme that puts public health first, says new report",
+   "language": "en",
+   "publisher": "The Hindu",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2026-12-31T10:31:34Z",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2026-12-31T20:56:06Z",
+   "last_checked_at": "2026-12-31T20:56:06Z",
+   "countries": [
+    "india"
+   ],
+   "country_basis": "title names India",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "exposure",
+    "governance",
+    "health"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "airshed-management-plans",
+    "health-readiness",
+    "independent-evaluation"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (\\bclean air\\b); title names India",
+   "content_flags": [],
+   "feed_run_id": "run-20261231T205606Z"
+  },
+  {
+   "signal_id": "sig-f065efcd4c85",
+   "source_registry_id": "europepmc",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.1016/j.envint.2026.110680",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.1016/j.envint.2026.110680",
+   "title_original": "Pre-menarcheal exposure to PM2.5 and delayed menarche in India: Evidence from nationally representative data.",
+   "language": "en",
+   "publisher": "Environment international",
+   "journal": "Environment international",
+   "publication_type_in_source": "IM; Journal Article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2026-12-26",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-31",
+   "discovered_at": "2026-12-31T20:56:06Z",
+   "last_checked_at": "2026-12-31T20:56:06Z",
+   "countries": [
+    "india"
+   ],
+   "country_basis": "title names India",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "exposure"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (pm ?2\\.5); title names India",
+   "content_flags": [],
+   "feed_run_id": "run-20261231T205606Z"
   },
   {
    "signal_id": "sig-f41c9745c5ee",
