@@ -292,8 +292,11 @@ env.globals.update(ERRATA=ERRATA)
 hfm, hbody = front(os.path.join(RES, "site-content", "home.md"))
 prio_groups = [g for g in groups if g.get("priority_rank")]
 mfm, _ = front(os.path.join(RES, "site-content", "home-modules.md"))
+TRUST = {"claims": sum(1 for c in claims.values() if c.get("status") != "withdrawn"), "sources": len(sources), "ints": len(ints),
+         "rec": [(REC_LABEL.get(k, k), sum(1 for i in ints if i["recommendation"] == k)) for k in ("Fund now", "Test first", "Not recommended")],
+         "gaps": len(gaps), "corrections": len(corrections), "editions": len(THEMES)}
 render("index.html", "home.html", "Clean Air", hfm["lede"], None, home=hfm, mods=mfm, I_BY=I_BY, GAP_BY=GAP_BY,
-       body_html=md(hbody, "", 0), prio_groups=prio_groups, TH_REG=TH_REG, TH_BY_COUNTRY=TH_BY_COUNTRY)
+       body_html=md(hbody, "", 0), prio_groups=prio_groups, TH_REG=TH_REG, TH_BY_COUNTRY=TH_BY_COUNTRY, TRUST=TRUST)
 render("search.html", "search.html", "Search", "Search every page, claim, place and organisation on Clean Air.", None, glossify=False)
 
 # section pages built from report sections

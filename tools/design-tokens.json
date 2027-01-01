@@ -239,7 +239,8 @@
     "chip": [
       ".badge",
       ".fcat",
-      ".tag"
+      ".tag",
+      ".tb-scale li"
     ],
     "control": [
       ".btn",
