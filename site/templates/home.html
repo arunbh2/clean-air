@@ -121,15 +121,6 @@
 </section>
 {% endblock %}
 {% block content %}
-<section class="h-ways" aria-labelledby="ways-h" data-reveal>
-  <h2 id="ways-h">Three ways in</h2>
-  <div class="entry-grid">
-    {% for e in home.entry_points %}
-    <a class="entry" href="{{ e.href }}"><strong>{{ e.label }}</strong><span>{{ e.text }}</span></a>
-    {% endfor %}
-  </div>
-</section>
-
 <section class="section-rule" data-reveal aria-labelledby="web-h">
   <h2 id="web-h">The web of dirty air</h2>
   <p class="measure">One source can trigger many consequences, and those consequences can reinforce one another. The systems map shows how pollution, exposure, health, earnings and institutions connect, and how strong the evidence is for each link.</p>

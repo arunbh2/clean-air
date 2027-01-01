@@ -492,3 +492,4 @@ section:target{background:none}
 .tb-note{ margin:0; font-style:italic; }
 .tb-scale{ list-style:none; padding:0; margin:0; display:flex; flex-wrap:wrap; gap:8px; }
 .tb-scale li{ border:1px solid var(--ca-navy); border-radius:var(--radius-chip); padding:.3rem .7rem; color:var(--ca-navy); background:var(--ca-surface); }
+@media (max-width:599px){ .tb-grid{ grid-template-columns:1fr 1fr; gap:0 16px; } .tb-n{ font-size:2.2rem; } .tb-l{ font-size:.85rem; } }
