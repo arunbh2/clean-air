@@ -12,7 +12,7 @@
       </div>
       <nav class="h-countries" aria-labelledby="hc-h">
         <p class="tb-h sans" id="hc-h">{{ mods.finder.hero_title }}</p>
-        <ul>{% for c, cname in TH_REG.countries.items() %}<li><a href="places/{{ c }}.html"><span class="hc-name">{{ cname }}</span><span class="hc-n sans">{{ TH_BY_COUNTRY[c]|length }} {{ mods.finder.hero_sections }}</span></a></li>{% endfor %}</ul>
+        <ul>{% for c, cname in TH_REG.countries.items() %}<li><a href="places/{{ c }}/index.html"><span class="hc-name">{{ cname }}</span><span class="hc-n sans">{{ TH_BY_COUNTRY[c]|length }} {{ mods.finder.hero_sections }}</span></a></li>{% endfor %}</ul>
         <p class="sans hc-more"><a href="#finder-h">{{ mods.finder.hero_more }}</a></p>
       </nav>
     </div>
@@ -44,13 +44,13 @@
         <p class="finder-kicker sans">{{ TH_REG.countries[c] }} · {{ e._theme.short }}</p>
         <h3>{{ e._theme.label }}</h3>
         {% if e.answer %}<p class="finder-answer">{{ e.answer }}</p>{% else %}<p class="finder-answer">{{ e.scope }}</p>{% endif %}
-        <p class="btn-row sans"><a class="btn" href="places/{{ c }}/{{ e.theme }}/index.html">{{ fd.read_more }}<span class="visually-hidden">: {{ e.title }}</span></a> <a class="btn secondary" href="places/{{ c }}.html">{{ fd.country_more }} {{ TH_REG.countries[c] }}</a></p>
+        <p class="btn-row sans"><a class="btn" href="places/{{ c }}/{{ e.theme }}/index.html">{{ fd.read_more }}<span class="visually-hidden">: {{ e.title }}</span></a> <a class="btn secondary" href="places/{{ c }}/index.html">{{ fd.country_more }} {{ TH_REG.countries[c] }}</a></p>
       </article>
       {% endfor %}{% endfor %}
     </div>
     <div class="finder-matrix table-wrap">
       <table><caption class="sans">{{ fd.matrix_caption }}</caption>
-        <thead><tr><th scope="col">Source</th>{% for c, cname in TH_REG.countries.items() %}<th scope="col"><a href="places/{{ c }}.html">{{ cname }}</a></th>{% endfor %}</tr></thead>
+        <thead><tr><th scope="col">Source</th>{% for c, cname in TH_REG.countries.items() %}<th scope="col"><a href="places/{{ c }}/index.html">{{ cname }}</a></th>{% endfor %}</tr></thead>
         <tbody>{% for t, th in TH_REG.themes.items() %}<tr><th scope="row">{{ th.short }}</th>{% for c, cname in TH_REG.countries.items() %}<td><a href="places/{{ c }}/{{ t }}/index.html"><span class="visually-hidden">{{ th.short }}, </span>{{ cname }}</a></td>{% endfor %}</tr>{% endfor %}</tbody>
       </table>
     </div>
