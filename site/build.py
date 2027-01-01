@@ -293,7 +293,7 @@ hfm, hbody = front(os.path.join(RES, "site-content", "home.md"))
 prio_groups = [g for g in groups if g.get("priority_rank")]
 mfm, _ = front(os.path.join(RES, "site-content", "home-modules.md"))
 render("index.html", "home.html", "Clean Air", hfm["lede"], None, home=hfm, mods=mfm, I_BY=I_BY, GAP_BY=GAP_BY,
-       body_html=md(hbody, "", 0), prio_groups=prio_groups)
+       body_html=md(hbody, "", 0), prio_groups=prio_groups, TH_REG=TH_REG, TH_BY_COUNTRY=TH_BY_COUNTRY)
 
 # section pages built from report sections
 def section_page(key, extra_template=None, **ctx):

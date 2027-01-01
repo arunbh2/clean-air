@@ -1,4 +1,12 @@
 ---
+finder:
+  title: "Start with a place"
+  intro: "Choose a country and a source of pollution to see what the evidence says there, in brief, and where to read more."
+  country_label: "Country"
+  source_label: "Source of pollution"
+  read_more: "Read the full section"
+  country_more: "Everything on"
+  matrix_caption: "Country and source sections"
 journey:
   eyebrow: "Follow the air"
   title: "Five steps from a shared sky to an unequal cost"

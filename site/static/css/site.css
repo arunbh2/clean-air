@@ -431,3 +431,28 @@ section:target{background:none}
   .reveal [data-reveal]:not(.is-in){ opacity:0; transform:translateY(24px); }
 }
 @media print{ .h-strands, .breath-visual{ display:none !important; } .breath{ background:none; color:var(--ca-ink); } .breath h2, .breath .eyebrow, .breath a{ color:var(--ca-ink); } }
+
+/* ---------- Home: "Start with a place" finder (country x source) ---------- */
+.finder{ padding:clamp(40px, 6vw, 80px) 0; border-top:1px solid var(--ca-rule); }
+.finder h2{ font-size:clamp(1.8rem, 4vw, 3rem); margin:0 0 .4rem; }
+.finder-intro{ max-width:58ch; margin:0 0 1.5rem; }
+.finder-form{ display:none; }
+.js-home .finder-form{ display:grid; gap:calc(var(--gap) * 1.5); margin-bottom:1.5rem; }
+.finder fieldset{ border:0; margin:0; padding:0; min-width:0; }
+.finder legend{ font-size:.8rem; letter-spacing:.14em; text-transform:uppercase; color:var(--ca-muted-strong); margin-bottom:.5rem; padding:0; }
+.picks{ display:flex; flex-wrap:wrap; gap:8px; }
+.pick{ position:relative; }
+.pick input{ position:absolute; opacity:0; width:1px; height:1px; }
+.pick span{ display:inline-block; font-family:var(--sans); font-size:1rem; line-height:1.2; padding:.55rem .95rem; border:1px solid var(--ca-navy); border-radius:var(--radius); color:var(--ca-navy); background:var(--ca-surface); cursor:pointer; }
+.pick input:checked + span{ background:var(--ca-navy); color:var(--ca-on-navy); }
+.pick input:focus-visible + span{ outline:3px solid var(--ca-link); outline-offset:2px; }
+.pick span:hover{ background:var(--ca-tint); }
+.pick input:checked + span:hover{ background:var(--ca-navy); }
+.finder-card{ display:none; }
+.js-home .finder-card.on{ display:block; background:var(--ca-surface); border:1px solid var(--ca-rule); border-top:3px solid var(--ca-navy); border-radius:var(--radius); padding:clamp(18px, 3vw, 32px); max-width:900px; }
+.finder-kicker{ font-size:.8rem; letter-spacing:.14em; text-transform:uppercase; color:var(--ca-muted-strong); margin:0 0 .3rem; }
+.finder-card h3{ font-size:clamp(1.3rem, 2.4vw, 1.8rem); margin:0 0 .6rem; }
+.finder-answer{ font-size:clamp(1.1rem, 1.6vw, 1.3rem); line-height:1.5; max-width:62ch; margin:0 0 1rem; }
+.finder-card .btn-row{ margin:0; }
+.js-home .finder-matrix{ display:none; }
+.finder-matrix td, .finder-matrix th{ font-family:var(--sans); }

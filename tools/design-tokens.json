@@ -74,7 +74,8 @@
       "details.q",
       ".map-controls",
       ".map-viewport",
-      ".mc-path"
+      ".mc-path",
+      ".js-home .finder-card.on"
     ]
   },
   "left_rule_allowed": [
@@ -249,7 +250,8 @@
       ".mt-fields input",
       ".mt-fields input[aria-invalid=\"true\"]",
       ".mc-row select",
-      ".map-zoom button"
+      ".map-zoom button",
+      ".pick span"
     ],
     "data": [
       ".table-wrap",
