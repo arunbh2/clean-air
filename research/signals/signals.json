@@ -1145,7 +1145,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-21T08:57:41Z",
-   "last_checked_at": "2026-12-31T20:56:06Z",
+   "last_checked_at": "2027-01-01T09:49:05Z",
    "countries": [
     "indonesia"
    ],
@@ -1886,7 +1886,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-29",
    "discovered_at": "2026-12-29T09:39:14Z",
-   "last_checked_at": "2026-12-31T20:56:06Z",
+   "last_checked_at": "2027-01-01T09:49:05Z",
    "countries": [
     "thailand"
    ],
@@ -1935,7 +1935,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-28",
    "discovered_at": "2026-12-29T09:39:14Z",
-   "last_checked_at": "2026-12-31T20:56:06Z",
+   "last_checked_at": "2027-01-01T09:49:05Z",
    "countries": [
     "india"
    ],
@@ -2414,6 +2414,54 @@
    "feed_run_id": "run-20261210T165345Z"
   },
   {
+   "signal_id": "sig-2eda57dcc6ec",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.1016/j.heliyon.2026.e45943",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.1016/j.heliyon.2026.e45943",
+   "title_original": "Assessment of health risk due to particulate matter pollution in Khulna city of Bangladesh using the AirQ+ model and US EPA method",
+   "language": "en",
+   "publisher": "Elsevier BV",
+   "journal": "Heliyon",
+   "publication_type_in_source": "journal-article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2027-01-01",
+   "published_date_precision": "month",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-29T22:05:52Z",
+   "discovered_at": "2027-01-01T09:49:05Z",
+   "last_checked_at": "2027-01-01T09:49:05Z",
+   "countries": [
+    "bangladesh"
+   ],
+   "country_basis": "title names Bangladesh",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "exposure",
+    "health"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "health-readiness"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (particulate); title names Bangladesh",
+   "content_flags": [],
+   "feed_run_id": "run-20270101T094905Z"
+  },
+  {
    "signal_id": "sig-2fe0153fa5b3",
    "source_registry_id": "bangkok-post",
    "also_listed_by": [],
@@ -2554,6 +2602,55 @@
    "inclusion_reason": "included: air-pollution term in title (air quality); title names Indonesia",
    "content_flags": [],
    "feed_run_id": "run-20261211T181350Z"
+  },
+  {
+   "signal_id": "sig-30a65d1bb849",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.55489/njcm.180120277443",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.55489/njcm.180120277443",
+   "title_original": "Air Quality Before, During and After Diwali 2026 in Four Major Cities of Gujarat, India: An Analysis of CPCB Continuous Monitoring Data",
+   "language": "en",
+   "publisher": "Medsci Publications",
+   "journal": "National Journal of Community Medicine",
+   "publication_type_in_source": "journal-article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2027-01-01",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2027-01-01T05:58:31Z",
+   "discovered_at": "2027-01-01T09:49:05Z",
+   "last_checked_at": "2027-01-01T09:49:05Z",
+   "countries": [
+    "india"
+   ],
+   "country_basis": "title names India",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "exposure",
+    "monitoring"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "community-led-monitoring",
+    "low-cost-sensors-action"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (air quality); title names India",
+   "content_flags": [],
+   "feed_run_id": "run-20270101T094905Z"
   },
   {
    "signal_id": "sig-320a5fcbda59",
@@ -3744,7 +3841,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-30T04:59:24Z",
    "discovered_at": "2026-12-31T09:28:47Z",
-   "last_checked_at": "2026-12-31T20:56:06Z",
+   "last_checked_at": "2027-01-01T09:49:05Z",
    "countries": [
     "indonesia"
    ],
@@ -4349,6 +4446,51 @@
    "feed_run_id": "run-20261216T132929Z"
   },
   {
+   "signal_id": "sig-56bdbf21f668",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.1016/j.atmosres.2026.109293",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.1016/j.atmosres.2026.109293",
+   "title_original": "Compound air stagnation and heatwave events: A ninefold increase in frequency and a tenfold rise in population exposure to air pollution over India",
+   "language": "en",
+   "publisher": "Elsevier BV",
+   "journal": "Atmospheric Research",
+   "publication_type_in_source": "journal-article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2027-01-01",
+   "published_date_precision": "month",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-09-21T15:00:45Z",
+   "discovered_at": "2027-01-01T09:49:05Z",
+   "last_checked_at": "2027-01-01T09:49:05Z",
+   "countries": [
+    "india"
+   ],
+   "country_basis": "title names India",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "exposure"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (air pollut); title names India",
+   "content_flags": [],
+   "feed_run_id": "run-20270101T094905Z"
+  },
+  {
    "signal_id": "sig-59ec3ee4029f",
    "source_registry_id": "crossref",
    "also_listed_by": [],
@@ -4797,6 +4939,54 @@
    "feed_run_id": "run-20261123T114338Z"
   },
   {
+   "signal_id": "sig-61e61e6c143f",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.1016/j.apr.2026.103319",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.1016/j.apr.2026.103319",
+   "title_original": "Performance evaluation of a line source dispersion model for predicting traffic-related air pollution in Delhi",
+   "language": "en",
+   "publisher": "Elsevier BV",
+   "journal": "Atmospheric Pollution Research",
+   "publication_type_in_source": "journal-article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2027-01-01",
+   "published_date_precision": "month",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-19T07:00:20Z",
+   "discovered_at": "2027-01-01T09:49:05Z",
+   "last_checked_at": "2027-01-01T09:49:05Z",
+   "countries": [
+    "india"
+   ],
+   "country_basis": "title names India",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "transport"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "e-bus-fleet-renewal",
+    "vehicle-inspection-maintenance"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (air pollut); title names India",
+   "content_flags": [],
+   "feed_run_id": "run-20270101T094905Z"
+  },
+  {
    "signal_id": "sig-6419b31cfe20",
    "source_registry_id": "crossref",
    "also_listed_by": [],
@@ -4867,7 +5057,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-30T09:22:42Z",
-   "last_checked_at": "2026-12-31T20:56:06Z",
+   "last_checked_at": "2027-01-01T09:49:05Z",
    "countries": [
     "india"
    ],
@@ -5131,7 +5321,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-28T14:02:17Z",
    "discovered_at": "2026-12-31T09:28:47Z",
-   "last_checked_at": "2026-12-31T20:56:06Z",
+   "last_checked_at": "2027-01-01T09:49:05Z",
    "countries": [
     "india"
    ],
@@ -5384,7 +5574,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-18T08:19:36Z",
-   "last_checked_at": "2026-12-31T20:56:06Z",
+   "last_checked_at": "2027-01-01T09:49:05Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -6427,7 +6617,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-31T20:56:06Z",
+   "last_checked_at": "2027-01-01T09:49:05Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -6902,7 +7092,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-31T18:00:06Z",
    "discovered_at": "2026-12-31T20:56:06Z",
-   "last_checked_at": "2026-12-31T20:56:06Z",
+   "last_checked_at": "2027-01-01T09:49:05Z",
    "countries": [
     "india"
    ],
@@ -7339,7 +7529,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-28T17:03:52Z",
    "discovered_at": "2026-12-28T23:50:19Z",
-   "last_checked_at": "2026-12-31T20:56:06Z",
+   "last_checked_at": "2027-01-01T09:49:05Z",
    "countries": [
     "indonesia"
    ],
@@ -7503,6 +7693,49 @@
    "inclusion_reason": "included: air-pollution term in title (toxic air|dirty air|breathable air); title names Vietnam",
    "content_flags": [],
    "feed_run_id": "run-20261203T163738Z"
+  },
+  {
+   "signal_id": "sig-b8304a3e1d33",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.1016/j.atmosenv.2026.122510",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.1016/j.atmosenv.2026.122510",
+   "title_original": "Long term trends in air pollutants over major cities of India",
+   "language": "en",
+   "publisher": "Elsevier BV",
+   "journal": "Atmospheric Environment",
+   "publication_type_in_source": "journal-article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2027-01-01",
+   "published_date_precision": "month",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-12-12T00:03:26Z",
+   "discovered_at": "2027-01-01T09:49:05Z",
+   "last_checked_at": "2027-01-01T09:49:05Z",
+   "countries": [
+    "india"
+   ],
+   "country_basis": "title names India",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [],
+   "organisation_ids": [],
+   "related_intervention_ids": [],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (air pollut); title names India",
+   "content_flags": [],
+   "feed_run_id": "run-20270101T094905Z"
   },
   {
    "signal_id": "sig-b99afa889715",
@@ -7704,6 +7937,49 @@
    "feed_run_id": "run-20261203T163738Z"
   },
   {
+   "signal_id": "sig-bd72da0962d7",
+   "source_registry_id": "crossref",
+   "also_listed_by": [],
+   "canonical_url": "https://doi.org/10.1016/j.atmosenv.2026.122473",
+   "previous_urls": [],
+   "doi_or_persistent_id": "10.1016/j.atmosenv.2026.122473",
+   "title_original": "Attribution of air pollution sources during smog episodes across major urban centers of Pakistan: A data-driven approach",
+   "language": "en",
+   "publisher": "Elsevier BV",
+   "journal": "Atmospheric Environment",
+   "publication_type_in_source": "journal-article",
+   "source_type": "research",
+   "provenance_kind": "peer_reviewed_metadata",
+   "is_preprint": false,
+   "published_at": "2027-01-01",
+   "published_date_precision": "month",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": "2026-11-28T02:10:45Z",
+   "discovered_at": "2027-01-01T09:49:05Z",
+   "last_checked_at": "2027-01-01T09:49:05Z",
+   "countries": [
+    "pakistan"
+   ],
+   "country_basis": "title names Pakistan",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [],
+   "organisation_ids": [],
+   "related_intervention_ids": [],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (\\bsmog); title names Pakistan",
+   "content_flags": [],
+   "feed_run_id": "run-20270101T094905Z"
+  },
+  {
    "signal_id": "sig-bdb0cbf49447",
    "source_registry_id": "hei",
    "also_listed_by": [],
@@ -7725,7 +8001,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2026-12-31T20:56:06Z",
+   "last_checked_at": "2027-01-01T09:49:05Z",
    "countries": [
     "india"
    ],
@@ -7841,6 +8117,49 @@
    "inclusion_reason": "included: air-pollution term in title (pm ?2\\.5); title names Thailand",
    "content_flags": [],
    "feed_run_id": "run-20261123T114338Z"
+  },
+  {
+   "signal_id": "sig-bfad66d7f8ef",
+   "source_registry_id": "bangkok-post",
+   "also_listed_by": [],
+   "canonical_url": "https://www.bangkokpost.com/thailand/general/3380379/seriously-harmful-levels-of-smog-blanket-bangkok-19-provinces",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "Seriously harmful levels of smog blanket Bangkok, 19 provinces",
+   "language": "en",
+   "publisher": "Bangkok Post",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2027-01-01T05:18:00Z",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2027-01-01T09:49:05Z",
+   "last_checked_at": "2027-01-01T09:49:05Z",
+   "countries": [
+    "thailand"
+   ],
+   "country_basis": "title names Thailand",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [],
+   "organisation_ids": [],
+   "related_intervention_ids": [],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (\\bsmog); title names Thailand",
+   "content_flags": [],
+   "feed_run_id": "run-20270101T094905Z"
   },
   {
    "signal_id": "sig-c0f942be5b33",
@@ -9150,7 +9469,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-29",
    "discovered_at": "2026-12-29T09:39:14Z",
-   "last_checked_at": "2026-12-31T20:56:06Z",
+   "last_checked_at": "2027-01-01T09:49:05Z",
    "countries": [
     "india"
    ],
@@ -9360,7 +9679,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-31T20:56:06Z",
-   "last_checked_at": "2026-12-31T20:56:06Z",
+   "last_checked_at": "2027-01-01T09:49:05Z",
    "countries": [
     "india"
    ],
@@ -9411,7 +9730,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-31",
    "discovered_at": "2026-12-31T20:56:06Z",
-   "last_checked_at": "2026-12-31T20:56:06Z",
+   "last_checked_at": "2027-01-01T09:49:05Z",
    "countries": [
     "india"
    ],
