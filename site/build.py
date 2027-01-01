@@ -292,8 +292,12 @@ env.globals.update(ERRATA=ERRATA)
 hfm, hbody = front(os.path.join(RES, "site-content", "home.md"))
 prio_groups = [g for g in groups if g.get("priority_rank")]
 mfm, _ = front(os.path.join(RES, "site-content", "home-modules.md"))
+TRUST = {"claims": sum(1 for c in claims.values() if c.get("status") != "withdrawn"), "sources": len(sources), "ints": len(ints),
+         "rec": [(REC_LABEL.get(k, k), sum(1 for i in ints if i["recommendation"] == k)) for k in ("Fund now", "Test first", "Not recommended")],
+         "gaps": len(gaps), "corrections": len(corrections), "editions": len(THEMES)}
 render("index.html", "home.html", "Clean Air", hfm["lede"], None, home=hfm, mods=mfm, I_BY=I_BY, GAP_BY=GAP_BY,
-       body_html=md(hbody, "", 0), prio_groups=prio_groups)
+       body_html=md(hbody, "", 0), prio_groups=prio_groups, TH_REG=TH_REG, TH_BY_COUNTRY=TH_BY_COUNTRY, TRUST=TRUST)
+render("search.html", "search.html", "Search", "Search every page, claim, place and organisation on Clean Air.", None, glossify=False)
 
 # section pages built from report sections
 def section_page(key, extra_template=None, **ctx):
@@ -606,4 +610,12 @@ exec(open(os.path.join(HERE, "build_boc.py"), encoding="utf-8").read())
 exec(open(os.path.join(HERE, "build_themes.py"), encoding="utf-8").read())
 exec(open(os.path.join(HERE, "build_map.py"), encoding="utf-8").read())
 exec(open(os.path.join(HERE, "build_signals.py"), encoding="utf-8").read())
+# ---------- site search index (read by js/search.js on search.html only) ----------
+_sx_pages = [{"t": page_meta[p]["title"], "d": page_meta[p]["description"][:240], "u": p,
+              "s": (sections.get(page_meta[p]["section"], {}) or {}).get("label", "") if page_meta[p]["section"] else ""}
+             for p in pages if p.endswith(".html") and p not in ("search.html", "404.html")]
+_sx_claims = [{"id": cid, "t": c["claim"], "g": c.get("geography", ""), "p": c.get("period", "")}
+              for cid, c in claims.items() if c.get("status") != "withdrawn"]
+open(os.path.join(DIST, "search-index.json"), "w", encoding="utf-8").write(
+    json.dumps({"pages": _sx_pages, "claims": _sx_claims}, ensure_ascii=False, separators=(",", ":")))
 exec(open(os.path.join(HERE, "build_agent.py"), encoding="utf-8").read())

@@ -1,4 +1,29 @@
 ---
+trust:
+  eyebrow: "How the evidence is kept"
+  title: "Nothing here without a source"
+  intro: "Every figure on this site links to a claim, every claim to a dated source, and every rating to the reasons for it. The counts below are the records themselves."
+  claims: "claims, each traced to a dated source"
+  sources: "sources in a public register, with address and date"
+  ints: "responses rated twice: is the problem real, and does the response work"
+  gaps: "questions the research cannot yet answer, listed openly"
+  corrections: "entries in the public corrections log"
+  editions: "country and source sections"
+  rec_intro: "Of the responses rated"
+  rec_note: "Saying what not to support is part of the evidence."
+  scale_title: "Four words for the strength of evidence"
+  scale: ["Strong", "Moderate", "Limited/mixed", "No adequate evidence found"]
+finder:
+  title: "Start with a place"
+  intro: "Choose a country and a source of pollution to see what the evidence says there, in brief, and where to read more."
+  country_label: "Country"
+  source_label: "Source of pollution"
+  read_more: "Read the full section"
+  country_more: "Everything on"
+  matrix_caption: "Country and source sections"
+  hero_title: "Go to a country"
+  hero_sections: "source sections"
+  hero_more: "Or choose a country and a source"
 journey:
   eyebrow: "Follow the air"
   title: "Five steps from a shared sky to an unequal cost"

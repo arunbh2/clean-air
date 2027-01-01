@@ -6,8 +6,15 @@
     <p class="eyebrow">An independent evidence resource · South and Southeast Asia</p>
     <h1 id="h-title"><span class="h-line">{{ hl[0] }}.</span> <span class="h-line">{{ l2[:-1]|join(' ') }} <em class="h-word">{{ l2[-1] }}.</em></span></h1>
     <div class="h-grid">
-      <p class="lede">{{ home.lede }}</p>
-      <p class="btn-row sans"><a class="btn" href="#follow">{{ mods.journey.eyebrow }}</a> <a class="btn secondary" href="evidence/index.html">Go straight to the evidence</a></p>
+      <div>
+        <p class="lede">{{ home.lede }}</p>
+        <p class="btn-row sans"><a class="btn" href="#follow">{{ mods.journey.eyebrow }}</a> <a class="btn secondary" href="evidence/index.html">Go straight to the evidence</a></p>
+      </div>
+      <nav class="h-countries" aria-labelledby="hc-h">
+        <p class="tb-h sans" id="hc-h">{{ mods.finder.hero_title }}</p>
+        <ul>{% for c, cname in TH_REG.countries.items() %}<li><a href="places/{{ c }}/index.html"><span class="hc-name">{{ cname }}</span><span class="hc-n sans">{{ TH_BY_COUNTRY[c]|length }} {{ mods.finder.hero_sections }}</span></a></li>{% endfor %}</ul>
+        <p class="sans hc-more"><a href="#finder-h">{{ mods.finder.hero_more }}</a></p>
+      </nav>
     </div>
   </div>
   <svg class="h-strands" viewBox="0 0 1440 150" preserveAspectRatio="none" aria-hidden="true" focusable="false">
@@ -15,6 +22,39 @@
     <path class="s2" pathLength="1" vector-effect="non-scaling-stroke" d="M0 116 C240 58 540 46 840 72 C1080 92 1260 84 1440 42"/>
     <path class="s3" pathLength="1" vector-effect="non-scaling-stroke" d="M0 136 C250 86 560 74 860 98 C1100 116 1270 110 1440 70"/>
   </svg>
+</section>
+
+{% set fd = mods.finder %}
+<section class="finder" aria-labelledby="finder-h">
+  <div class="wrap">
+    <p class="eyebrow">Four countries · seven sources</p>
+    <h2 id="finder-h">{{ fd.title }}</h2>
+    <p class="finder-intro">{{ fd.intro }}</p>
+    <form class="finder-form" data-finder>
+      <fieldset><legend class="sans">{{ fd.country_label }}</legend><div class="picks">
+        {% for c, cname in TH_REG.countries.items() %}<label class="pick"><input type="radio" name="fc" value="{{ c }}"{% if loop.index == 2 %} checked{% endif %}><span>{{ cname }}</span></label>{% endfor %}
+      </div></fieldset>
+      <fieldset><legend class="sans">{{ fd.source_label }}</legend><div class="picks">
+        {% for t, th in TH_REG.themes.items() %}<label class="pick"><input type="radio" name="ft" value="{{ t }}"{% if t == 'transport' %} checked{% endif %}><span>{{ th.short }}</span></label>{% endfor %}
+      </div></fieldset>
+    </form>
+    <div class="finder-out" aria-live="polite">
+      {% for c, eds in TH_BY_COUNTRY.items() %}{% for e in eds %}
+      <article class="finder-card" data-c="{{ c }}" data-t="{{ e.theme }}">
+        <p class="finder-kicker sans">{{ TH_REG.countries[c] }} · {{ e._theme.short }}</p>
+        <h3>{{ e._theme.label }}</h3>
+        {% if e.answer %}<p class="finder-answer">{{ e.answer }}</p>{% else %}<p class="finder-answer">{{ e.scope }}</p>{% endif %}
+        <p class="btn-row sans"><a class="btn" href="places/{{ c }}/{{ e.theme }}/index.html">{{ fd.read_more }}<span class="visually-hidden">: {{ e.title }}</span></a> <a class="btn secondary" href="places/{{ c }}/index.html">{{ fd.country_more }} {{ TH_REG.countries[c] }}</a></p>
+      </article>
+      {% endfor %}{% endfor %}
+    </div>
+    <div class="finder-matrix table-wrap">
+      <table><caption class="sans">{{ fd.matrix_caption }}</caption>
+        <thead><tr><th scope="col">Source</th>{% for c, cname in TH_REG.countries.items() %}<th scope="col"><a href="places/{{ c }}/index.html">{{ cname }}</a></th>{% endfor %}</tr></thead>
+        <tbody>{% for t, th in TH_REG.themes.items() %}<tr><th scope="row">{{ th.short }}</th>{% for c, cname in TH_REG.countries.items() %}<td><a href="places/{{ c }}/{{ t }}/index.html"><span class="visually-hidden">{{ th.short }}, </span>{{ cname }}</a></td>{% endfor %}</tr>{% endfor %}</tbody>
+      </table>
+    </div>
+  </div>
 </section>
 
 <section class="breath" id="follow" aria-labelledby="follow-h">
@@ -59,17 +99,35 @@
     </div>
   </div>
 </section>
-{% endblock %}
-{% block content %}
-<section class="h-ways" aria-labelledby="ways-h" data-reveal>
-  <h2 id="ways-h">Three ways in</h2>
-  <div class="entry-grid">
-    {% for e in home.entry_points %}
-    <a class="entry" href="{{ e.href }}"><strong>{{ e.label }}</strong><span>{{ e.text }}</span></a>
-    {% endfor %}
+{% set tr = mods.trust %}
+<section class="trust-band" aria-labelledby="trust-h">
+  <div class="wrap">
+    <p class="eyebrow">{{ tr.eyebrow }}</p>
+    <h2 id="trust-h">{{ tr.title }}</h2>
+    <p class="trust-intro">{{ tr.intro }}</p>
+    <ul class="tb-grid">
+      <li><a href="evidence/claims.html"><span class="tb-n num">{{ TRUST.claims }}</span><span class="tb-l sans">{{ tr.claims }}</span></a></li>
+      <li><a href="evidence/sources.html"><span class="tb-n num">{{ TRUST.sources }}</span><span class="tb-l sans">{{ tr.sources }}</span></a></li>
+      <li><a href="what-works/index.html"><span class="tb-n num">{{ TRUST.ints }}</span><span class="tb-l sans">{{ tr.ints }}</span></a></li>
+      <li><a href="places/index.html"><span class="tb-n num">{{ TRUST.editions }}</span><span class="tb-l sans">{{ tr.editions }}</span></a></li>
+      <li><a href="evidence/gaps.html"><span class="tb-n num">{{ TRUST.gaps }}</span><span class="tb-l sans">{{ tr.gaps }}</span></a></li>
+      <li><a href="about/corrections.html"><span class="tb-n num">{{ TRUST.corrections }}</span><span class="tb-l sans">{{ tr.corrections }}</span></a></li>
+    </ul>
+    <div class="tb-split">
+      <div>
+        <p class="tb-h sans">{{ tr.rec_intro }}</p>
+        <ul class="tb-rec sans">{% for label, n in TRUST.rec %}<li><span class="num">{{ n }}</span> {{ label|lower }}</li>{% endfor %}</ul>
+        <p class="tb-note">{{ tr.rec_note }}</p>
+      </div>
+      <div>
+        <p class="tb-h sans">{{ tr.scale_title }}</p>
+        <ol class="tb-scale sans">{% for w in tr.scale %}<li>{{ w }}</li>{% endfor %}</ol>
+      </div>
+    </div>
   </div>
 </section>
-
+{% endblock %}
+{% block content %}
 <section class="section-rule" data-reveal aria-labelledby="web-h">
   <h2 id="web-h">The web of dirty air</h2>
   <p class="measure">One source can trigger many consequences, and those consequences can reinforce one another. The systems map shows how pollution, exposure, health, earnings and institutions connect, and how strong the evidence is for each link.</p>

@@ -431,3 +431,77 @@ section:target{background:none}
   .reveal [data-reveal]:not(.is-in){ opacity:0; transform:translateY(24px); }
 }
 @media print{ .h-strands, .breath-visual{ display:none !important; } .breath{ background:none; color:var(--ca-ink); } .breath h2, .breath .eyebrow, .breath a{ color:var(--ca-ink); } }
+
+/* ---------- Home: "Start with a place" finder (country x source) ---------- */
+.finder{ padding:clamp(40px, 6vw, 80px) 0; border-top:1px solid var(--ca-rule); }
+.finder h2{ font-size:clamp(1.8rem, 4vw, 3rem); margin:0 0 .4rem; }
+.finder-intro{ max-width:58ch; margin:0 0 1.5rem; }
+.finder-form{ display:none; }
+.js-home .finder-form{ display:grid; gap:calc(var(--gap) * 1.5); margin-bottom:1.5rem; }
+.finder fieldset{ border:0; margin:0; padding:0; min-width:0; }
+.finder legend{ font-size:.8rem; letter-spacing:.14em; text-transform:uppercase; color:var(--ca-muted-strong); margin-bottom:.5rem; padding:0; }
+.picks{ display:flex; flex-wrap:wrap; gap:8px; }
+.pick{ position:relative; }
+.pick input{ position:absolute; opacity:0; width:1px; height:1px; }
+.pick span{ display:inline-block; font-family:var(--sans); font-size:1rem; line-height:1.2; padding:.55rem .95rem; border:1px solid var(--ca-navy); border-radius:var(--radius); color:var(--ca-navy); background:var(--ca-surface); cursor:pointer; }
+.pick input:checked + span{ background:var(--ca-navy); color:var(--ca-on-navy); }
+.pick input:focus-visible + span{ outline:3px solid var(--ca-link); outline-offset:2px; }
+.pick span:hover{ background:var(--ca-tint); }
+.pick input:checked + span:hover{ background:var(--ca-navy); }
+.finder-card{ display:none; }
+.js-home .finder-card.on{ display:block; background:var(--ca-surface); border:1px solid var(--ca-rule); border-top:3px solid var(--ca-navy); border-radius:var(--radius); padding:clamp(18px, 3vw, 32px); max-width:900px; }
+.finder-kicker{ font-size:.8rem; letter-spacing:.14em; text-transform:uppercase; color:var(--ca-muted-strong); margin:0 0 .3rem; }
+.finder-card h3{ font-size:clamp(1.3rem, 2.4vw, 1.8rem); margin:0 0 .6rem; }
+.finder-answer{ font-size:clamp(1.1rem, 1.6vw, 1.3rem); line-height:1.5; max-width:62ch; margin:0 0 1rem; }
+.finder-card .btn-row{ margin:0; }
+.js-home .finder-matrix{ display:none; }
+.finder-matrix td, .finder-matrix th{ font-family:var(--sans); }
+
+/* ---------- Site search ---------- */
+.site-search{ display:flex; flex-wrap:wrap; gap:6px; align-items:center; flex:1 1 280px; min-width:0; max-width:420px; }
+.site-search input{ flex:1 1 9rem; }
+.site-search input, .search-row input{ flex:1; min-width:0; font-family:var(--sans); font-size:1rem; padding:.5rem .7rem; border:1px solid var(--ca-muted); border-radius:var(--radius); background:var(--ca-surface); color:var(--ca-ink); }
+.site-search .btn{ padding:.5rem .85rem; }
+.search-form label{ display:block; font-family:var(--sans); font-size:.95rem; margin-bottom:.4rem; }
+.search-row{ display:flex; gap:8px; max-width:760px; }
+.search-row input{ font-size:1.15rem; padding:.7rem .9rem; }
+.search-status{ color:var(--ca-muted-strong); margin:1rem 0; }
+.search-results h2{ font-size:1.3rem; margin:1.6rem 0 .4rem; }
+.sr-list{ list-style:none; padding:0; margin:0; max-width:var(--measure); }
+.sr-list li{ border-top:1px solid var(--ca-rule); padding:.8rem 0; }
+.sr-sec{ font-size:.8rem; letter-spacing:.06em; text-transform:uppercase; color:var(--ca-muted-strong); margin:0 0 .2rem; }
+.sr-title{ font-size:1.15rem; font-weight:700; }
+.sr-desc, .sr-claim{ margin:.25rem 0 0; }
+.search-results mark, .sr-list mark{ background:var(--ca-highlight); color:inherit; padding:0 .1em; }
+.search-try{ display:flex; flex-wrap:wrap; gap:8px 18px; padding:0; list-style:none; }
+
+/* ---------- Home: trust band (counts computed from the records) ---------- */
+.trust-band{ padding:clamp(40px, 6vw, 88px) 0; border-bottom:1px solid var(--ca-rule); }
+.trust-band h2{ font-size:clamp(1.8rem, 4vw, 3rem); margin:0 0 .4rem; }
+.trust-intro{ max-width:60ch; margin:0 0 2rem; }
+.tb-grid{ list-style:none; padding:0; margin:0 0 2rem; display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap:0 24px; }
+.tb-grid li{ border-top:2px solid var(--ca-navy); }
+.tb-grid a{ display:block; padding:.9rem 0 1.1rem; text-decoration:none; color:var(--ca-ink); }
+.tb-grid a:hover .tb-l, .tb-grid a:focus-visible .tb-l{ text-decoration:underline; }
+.tb-n{ display:block; font-family:var(--serif); font-weight:700; font-size:clamp(2.4rem, 5vw, 3.8rem); line-height:1; color:var(--ca-navy); letter-spacing:-.02em; margin-bottom:.35rem; }
+.tb-l{ display:block; font-size:.95rem; line-height:1.4; color:var(--ca-muted-strong); max-width:26ch; }
+.tb-split{ display:grid; gap:24px; border-top:1px solid var(--ca-rule); padding-top:1.5rem; }
+@media (min-width:900px){ .tb-split{ grid-template-columns:1fr 1fr; gap:48px; } }
+.tb-h{ font-size:.8rem; letter-spacing:.14em; text-transform:uppercase; color:var(--ca-muted-strong); margin:0 0 .6rem; }
+.tb-rec{ list-style:none; padding:0; margin:0 0 .6rem; display:flex; flex-wrap:wrap; gap:8px 24px; font-size:1.05rem; }
+.tb-rec .num{ font-weight:700; color:var(--ca-navy); }
+.tb-note{ margin:0; font-style:italic; }
+.tb-scale{ list-style:none; padding:0; margin:0; display:flex; flex-wrap:wrap; gap:8px; }
+.tb-scale li{ border:1px solid var(--ca-navy); border-radius:var(--radius-chip); padding:.3rem .7rem; color:var(--ca-navy); background:var(--ca-surface); }
+@media (max-width:599px){ .tb-grid{ grid-template-columns:1fr 1fr; gap:0 16px; } .tb-n{ font-size:2.2rem; } .tb-l{ font-size:.85rem; } }
+
+/* Hero: country links in the right column */
+.h-grid{ align-items:start; }
+.h-grid .btn-row{ margin-top:1.5rem; }
+.h-countries ul{ list-style:none; padding:0; margin:0 0 .6rem; border-bottom:1px solid var(--ca-rule); }
+.h-countries li{ border-top:1px solid var(--ca-rule); }
+.h-countries a{ display:flex; justify-content:space-between; align-items:baseline; gap:12px; padding:.7rem 0; text-decoration:none; color:var(--ca-navy); }
+.hc-name{ font-family:var(--serif); font-weight:700; font-size:clamp(1.3rem, 2vw, 1.6rem); }
+.hc-n{ font-size:.85rem; color:var(--ca-muted-strong); white-space:nowrap; }
+.h-countries a:hover .hc-name, .h-countries a:focus-visible .hc-name{ text-decoration:underline; }
+.hc-more{ font-size:.95rem; margin:0; }

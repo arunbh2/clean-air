@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="search-page">
+  <h1>Search</h1>
+  <form class="search-form" action="search.html" role="search" data-search-form>
+    <label for="sq">Search every page, claim, place and organisation</label>
+    <div class="search-row"><input id="sq" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="e.g. brick kilns Nepal, street vendors, GRAP"><button class="btn" type="submit">Search</button></div>
+  </form>
+  <p class="search-status sans" role="status" aria-live="polite" data-search-status></p>
+  <div class="search-results" data-search-results></div>
+  <noscript><p>Search needs JavaScript. Without it, start from the <a href="evidence/claims.html">claim register</a>, the <a href="crisis/glossary.html">glossary</a>, <a href="places/index.html">places</a> or the <a href="organisations/index.html">organisations atlas</a>.</p></noscript>
+  <div class="search-tips sans" data-search-tips>
+    <h2>Try</h2>
+    <ul class="search-try">
+      <li><a href="search.html?q=brick+kilns">brick kilns</a></li>
+      <li><a href="search.html?q=street+vendors">street vendors</a></li>
+      <li><a href="search.html?q=compensation+construction">compensation construction</a></li>
+      <li><a href="search.html?q=Jakarta">Jakarta</a></li>
+      <li><a href="search.html?q=LPG">LPG</a></li>
+      <li><a href="search.html?q=crop+burning">crop burning</a></li>
+    </ul>
+    <p>Claims are listed with their ID, place and period, and link to the claim register, where each one shows its source.</p>
+  </div>
+</section>
+{% endblock %}
+{% block scripts %}<script src="js/search.js" defer></script>{% endblock %}

@@ -33,6 +33,17 @@
     root.classList.add('reveal');
   }
 
+  /* Place finder: show the one section that matches the chosen country and source. */
+  var finder = document.querySelector('[data-finder]');
+  function pickPlace() {
+    if (!finder) return;
+    var c = finder.querySelector('input[name=fc]:checked'), t = finder.querySelector('input[name=ft]:checked');
+    document.querySelectorAll('.finder-card').forEach(function (el) {
+      el.classList.toggle('on', !!c && !!t && el.getAttribute('data-c') === c.value && el.getAttribute('data-t') === t.value);
+    });
+  }
+  if (finder) { finder.addEventListener('change', pickPlace); root.classList.add('js-home'); pickPlace(); }
+
   if (!stage) { fitMark(); window.addEventListener('resize', fitMark); reveals(); return; }
 
   var steps = stage.querySelectorAll('.breath-step');
