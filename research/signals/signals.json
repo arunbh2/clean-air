@@ -1145,7 +1145,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-21T08:57:41Z",
-   "last_checked_at": "2027-01-01T09:49:05Z",
+   "last_checked_at": "2027-01-01T21:20:52Z",
    "countries": [
     "indonesia"
    ],
@@ -1886,7 +1886,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-29",
    "discovered_at": "2026-12-29T09:39:14Z",
-   "last_checked_at": "2027-01-01T09:49:05Z",
+   "last_checked_at": "2027-01-01T21:20:52Z",
    "countries": [
     "thailand"
    ],
@@ -1935,7 +1935,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-28",
    "discovered_at": "2026-12-29T09:39:14Z",
-   "last_checked_at": "2027-01-01T09:49:05Z",
+   "last_checked_at": "2027-01-01T21:20:52Z",
    "countries": [
     "india"
    ],
@@ -2435,7 +2435,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-29T22:05:52Z",
    "discovered_at": "2027-01-01T09:49:05Z",
-   "last_checked_at": "2027-01-01T09:49:05Z",
+   "last_checked_at": "2027-01-01T21:20:52Z",
    "countries": [
     "bangladesh"
    ],
@@ -2625,7 +2625,7 @@
    "source_updated_at": null,
    "indexed_at": "2027-01-01T05:58:31Z",
    "discovered_at": "2027-01-01T09:49:05Z",
-   "last_checked_at": "2027-01-01T09:49:05Z",
+   "last_checked_at": "2027-01-01T21:20:52Z",
    "countries": [
     "india"
    ],
@@ -3841,7 +3841,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-30T04:59:24Z",
    "discovered_at": "2026-12-31T09:28:47Z",
-   "last_checked_at": "2027-01-01T09:49:05Z",
+   "last_checked_at": "2027-01-01T21:20:52Z",
    "countries": [
     "indonesia"
    ],
@@ -4467,7 +4467,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-09-21T15:00:45Z",
    "discovered_at": "2027-01-01T09:49:05Z",
-   "last_checked_at": "2027-01-01T09:49:05Z",
+   "last_checked_at": "2027-01-01T21:20:52Z",
    "countries": [
     "india"
    ],
@@ -4960,7 +4960,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-19T07:00:20Z",
    "discovered_at": "2027-01-01T09:49:05Z",
-   "last_checked_at": "2027-01-01T09:49:05Z",
+   "last_checked_at": "2027-01-01T21:20:52Z",
    "countries": [
     "india"
    ],
@@ -5057,7 +5057,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-30T09:22:42Z",
-   "last_checked_at": "2027-01-01T09:49:05Z",
+   "last_checked_at": "2027-01-01T21:20:52Z",
    "countries": [
     "india"
    ],
@@ -5321,7 +5321,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-28T14:02:17Z",
    "discovered_at": "2026-12-31T09:28:47Z",
-   "last_checked_at": "2027-01-01T09:49:05Z",
+   "last_checked_at": "2027-01-01T21:20:52Z",
    "countries": [
     "india"
    ],
@@ -5574,7 +5574,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-18T08:19:36Z",
-   "last_checked_at": "2027-01-01T09:49:05Z",
+   "last_checked_at": "2027-01-01T21:20:52Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -6617,7 +6617,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2027-01-01T09:49:05Z",
+   "last_checked_at": "2027-01-01T21:20:52Z",
    "countries": [],
    "country_basis": "names a region in scope (south[- ]east asia)",
    "cross_border_region": true,
@@ -7092,7 +7092,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-31T18:00:06Z",
    "discovered_at": "2026-12-31T20:56:06Z",
-   "last_checked_at": "2027-01-01T09:49:05Z",
+   "last_checked_at": "2027-01-01T21:20:52Z",
    "countries": [
     "india"
    ],
@@ -7529,7 +7529,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-28T17:03:52Z",
    "discovered_at": "2026-12-28T23:50:19Z",
-   "last_checked_at": "2027-01-01T09:49:05Z",
+   "last_checked_at": "2027-01-01T21:20:52Z",
    "countries": [
     "indonesia"
    ],
@@ -7716,7 +7716,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-12T00:03:26Z",
    "discovered_at": "2027-01-01T09:49:05Z",
-   "last_checked_at": "2027-01-01T09:49:05Z",
+   "last_checked_at": "2027-01-01T21:20:52Z",
    "countries": [
     "india"
    ],
@@ -7958,7 +7958,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-11-28T02:10:45Z",
    "discovered_at": "2027-01-01T09:49:05Z",
-   "last_checked_at": "2027-01-01T09:49:05Z",
+   "last_checked_at": "2027-01-01T21:20:52Z",
    "countries": [
     "pakistan"
    ],
@@ -8001,7 +8001,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-11-23T11:43:38Z",
-   "last_checked_at": "2027-01-01T09:49:05Z",
+   "last_checked_at": "2027-01-01T21:20:52Z",
    "countries": [
     "india"
    ],
@@ -8140,7 +8140,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2027-01-01T09:49:05Z",
-   "last_checked_at": "2027-01-01T09:49:05Z",
+   "last_checked_at": "2027-01-01T21:20:52Z",
    "countries": [
     "thailand"
    ],
@@ -9111,6 +9111,54 @@
    "feed_run_id": "run-20261211T181350Z"
   },
   {
+   "signal_id": "sig-e0132335d33c",
+   "source_registry_id": "the-hindu-environment",
+   "also_listed_by": [],
+   "canonical_url": "https://www.thehindu.com/data/indonesias-wildfires-scorch-19-million-hectares/article71659435.ece",
+   "previous_urls": [],
+   "doi_or_persistent_id": null,
+   "title_original": "Indonesia’s wildfires scorch 1.9 million hectares",
+   "language": "en",
+   "publisher": "The Hindu",
+   "journal": null,
+   "publication_type_in_source": null,
+   "source_type": "news",
+   "provenance_kind": "independent_reporting",
+   "is_preprint": false,
+   "published_at": "2027-01-01T09:59:40Z",
+   "published_date_precision": "day",
+   "date_basis": "source",
+   "date_flag": "",
+   "source_updated_at": null,
+   "indexed_at": null,
+   "discovered_at": "2027-01-01T21:20:52Z",
+   "last_checked_at": "2027-01-01T21:20:52Z",
+   "countries": [
+    "indonesia"
+   ],
+   "country_basis": "title names Indonesia",
+   "cross_border_region": false,
+   "ambiguous_places": [],
+   "subjects": [
+    "cross-border-smoke",
+    "health"
+   ],
+   "organisation_ids": [],
+   "related_intervention_ids": [
+    "health-readiness"
+   ],
+   "related_claim_ids": [],
+   "funding_record_id": null,
+   "review_status": "discovered_unreviewed",
+   "correction_status": "",
+   "corrects_doi": null,
+   "external_rights": "metadata_only",
+   "related_signal_ids": [],
+   "inclusion_reason": "included: air-pollution term in title (wildfires?|forest fires?|land fires?|fire-free farming|fire crackdown|karhutla); title names Indonesia",
+   "content_flags": [],
+   "feed_run_id": "run-20270101T212052Z"
+  },
+  {
    "signal_id": "sig-e051f3fdfe78",
    "source_registry_id": "europepmc",
    "also_listed_by": [],
@@ -9469,7 +9517,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-29",
    "discovered_at": "2026-12-29T09:39:14Z",
-   "last_checked_at": "2027-01-01T09:49:05Z",
+   "last_checked_at": "2027-01-01T21:20:52Z",
    "countries": [
     "india"
    ],
@@ -9679,7 +9727,7 @@
    "source_updated_at": null,
    "indexed_at": null,
    "discovered_at": "2026-12-31T20:56:06Z",
-   "last_checked_at": "2027-01-01T09:49:05Z",
+   "last_checked_at": "2027-01-01T21:20:52Z",
    "countries": [
     "india"
    ],
@@ -9730,7 +9778,7 @@
    "source_updated_at": null,
    "indexed_at": "2026-12-31",
    "discovered_at": "2026-12-31T20:56:06Z",
-   "last_checked_at": "2027-01-01T09:49:05Z",
+   "last_checked_at": "2027-01-01T21:20:52Z",
    "countries": [
     "india"
    ],
