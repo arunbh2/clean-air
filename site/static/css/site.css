@@ -456,3 +456,20 @@ section:target{background:none}
 .finder-card .btn-row{ margin:0; }
 .js-home .finder-matrix{ display:none; }
 .finder-matrix td, .finder-matrix th{ font-family:var(--sans); }
+
+/* ---------- Site search ---------- */
+.site-search{ display:flex; gap:6px; align-items:center; flex:1 1 280px; max-width:420px; }
+.site-search input, .search-row input{ flex:1; min-width:0; font-family:var(--sans); font-size:1rem; padding:.5rem .7rem; border:1px solid var(--ca-muted); border-radius:var(--radius); background:var(--ca-surface); color:var(--ca-ink); }
+.site-search .btn{ padding:.5rem .85rem; }
+.search-form label{ display:block; font-family:var(--sans); font-size:.95rem; margin-bottom:.4rem; }
+.search-row{ display:flex; gap:8px; max-width:760px; }
+.search-row input{ font-size:1.15rem; padding:.7rem .9rem; }
+.search-status{ color:var(--ca-muted-strong); margin:1rem 0; }
+.search-results h2{ font-size:1.3rem; margin:1.6rem 0 .4rem; }
+.sr-list{ list-style:none; padding:0; margin:0; max-width:var(--measure); }
+.sr-list li{ border-top:1px solid var(--ca-rule); padding:.8rem 0; }
+.sr-sec{ font-size:.8rem; letter-spacing:.06em; text-transform:uppercase; color:var(--ca-muted-strong); margin:0 0 .2rem; }
+.sr-title{ font-size:1.15rem; font-weight:700; }
+.sr-desc, .sr-claim{ margin:.25rem 0 0; }
+.search-results mark, .sr-list mark{ background:var(--ca-highlight); color:inherit; padding:0 .1em; }
+.search-try{ display:flex; flex-wrap:wrap; gap:8px 18px; padding:0; list-style:none; }

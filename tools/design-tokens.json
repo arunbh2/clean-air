@@ -229,8 +229,9 @@
       "js/site.js": 15000,
       "js/systems-map.js": 25000,
       "js/market-test.js": 8000,
-      "_about": "site.js loads on every page; systems-map.js loads only on systems-map pages. market-test.js loads only on the India organic waste markets page (OW-01 market test). home.js loads only on the home page (the scroll sequence, fitted wordmark and reveals; static without script or with reduced motion).",
-      "js/home.js": 8000
+      "_about": "site.js loads on every page; systems-map.js loads only on systems-map pages. market-test.js loads only on the India organic waste markets page (OW-01 market test). home.js loads only on the home page (the scroll sequence, fitted wordmark and reveals; static without script or with reduced motion). search.js loads only on search.html (reads search-index.json in the browser).",
+      "js/home.js": 8000,
+      "js/search.js": 8000
     }
   },
   "inline_components": {
@@ -251,7 +252,9 @@
       ".mt-fields input[aria-invalid=\"true\"]",
       ".mc-row select",
       ".map-zoom button",
-      ".pick span"
+      ".pick span",
+      ".site-search input",
+      ".search-row input"
     ],
     "data": [
       ".table-wrap",
