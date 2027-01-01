@@ -6,8 +6,15 @@
     <p class="eyebrow">An independent evidence resource · South and Southeast Asia</p>
     <h1 id="h-title"><span class="h-line">{{ hl[0] }}.</span> <span class="h-line">{{ l2[:-1]|join(' ') }} <em class="h-word">{{ l2[-1] }}.</em></span></h1>
     <div class="h-grid">
-      <p class="lede">{{ home.lede }}</p>
-      <p class="btn-row sans"><a class="btn" href="#follow">{{ mods.journey.eyebrow }}</a> <a class="btn secondary" href="evidence/index.html">Go straight to the evidence</a></p>
+      <div>
+        <p class="lede">{{ home.lede }}</p>
+        <p class="btn-row sans"><a class="btn" href="#follow">{{ mods.journey.eyebrow }}</a> <a class="btn secondary" href="evidence/index.html">Go straight to the evidence</a></p>
+      </div>
+      <nav class="h-countries" aria-labelledby="hc-h">
+        <p class="tb-h sans" id="hc-h">{{ mods.finder.hero_title }}</p>
+        <ul>{% for c, cname in TH_REG.countries.items() %}<li><a href="places/{{ c }}.html"><span class="hc-name">{{ cname }}</span><span class="hc-n sans">{{ TH_BY_COUNTRY[c]|length }} {{ mods.finder.hero_sections }}</span></a></li>{% endfor %}</ul>
+        <p class="sans hc-more"><a href="#finder-h">{{ mods.finder.hero_more }}</a></p>
+      </nav>
     </div>
   </div>
   <svg class="h-strands" viewBox="0 0 1440 150" preserveAspectRatio="none" aria-hidden="true" focusable="false">

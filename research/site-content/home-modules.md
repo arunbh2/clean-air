@@ -21,6 +21,9 @@ finder:
   read_more: "Read the full section"
   country_more: "Everything on"
   matrix_caption: "Country and source sections"
+  hero_title: "Go to a country"
+  hero_sections: "source sections"
+  hero_more: "Or choose a country and a source"
 journey:
   eyebrow: "Follow the air"
   title: "Five steps from a shared sky to an unequal cost"
