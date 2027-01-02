@@ -61,7 +61,9 @@
     "note": [
       ".notice",
       ".layer.simple",
-      ".trust"
+      ".trust",
+      ".cite-text",
+      ".claim-focus"
     ],
     "row": [
       ".flow",

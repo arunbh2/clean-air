@@ -271,6 +271,13 @@ def report_html(rid, rel, shift=1):
 # ---------- build ----------
 if os.path.exists(DIST): shutil.rmtree(DIST)
 shutil.copytree(os.path.join(HERE, "static"), DIST)
+# Serve compact CSS: drop comments and spare whitespace (the readable source stays in site/static/css).
+for _cf in os.listdir(os.path.join(DIST, "css")):
+    if _cf.endswith(".css"):
+        _cp = os.path.join(DIST, "css", _cf); _c = open(_cp, encoding="utf-8").read()
+        _c = re.sub(r"/\*.*?\*/", "", _c, flags=re.S); _c = re.sub(r"\s+", " ", _c)
+        _c = re.sub(r"\s*([{};,>])\s*", r"\1", _c).replace(";}", "}")
+        open(_cp, "w", encoding="utf-8").write(_c.strip() + "\n")
 
 # downloads
 dl = os.path.join(DIST, "downloads"); os.makedirs(os.path.join(dl, "data"), exist_ok=True)
@@ -295,8 +302,22 @@ mfm, _ = front(os.path.join(RES, "site-content", "home-modules.md"))
 TRUST = {"claims": sum(1 for c in claims.values() if c.get("status") != "withdrawn"), "sources": len(sources), "ints": len(ints),
          "rec": [(REC_LABEL.get(k, k), sum(1 for i in ints if i["recommendation"] == k)) for k in ("Fund now", "Test first", "Not recommended")],
          "gaps": len(gaps), "corrections": len(corrections), "editions": len(THEMES)}
+# Regional exposure map (home page): one comparable series, AQLI 2023. Every number must appear in its cited claim, or the build stops.
+EXPO = []
+for _r in csv.DictReader(open(os.path.join(RES, "data", "exposure-map.csv"), encoding="utf-8")):
+    for _v, _c in ((_r["pm25"], _r["pm25_claim"]), (_r["life_years"], _r["life_claim"])):
+        _txt = claims[_c]["claim"]
+        if claims[_c].get("status") == "withdrawn" or not re.search(r"(?<![\d.])" + re.escape(_v) + r"(?![\d])", _txt):
+            raise SystemExit(f"exposure-map.csv: {_r['country']} value {_v} is not in claim {_c}")
+    _lon, _lat, _yrs = float(_r["lon"]), float(_r["lat"]), float(_r["life_years"])
+    EXPO.append(dict(_r, x=round((_lon - 60) / 70 * 960, 1), y=round((44 - _lat) / 56 * 520, 1), r=round(17 * _yrs ** 0.5, 1),
+                     pct=round(100 * _yrs / 5.5, 1)))
+EXPO.sort(key=lambda e: -float(e["life_years"]))
+_EMAX = max(float(e["life_years"]) for e in EXPO)
+for e in EXPO: e["pct"] = round(100 * float(e["life_years"]) / _EMAX, 1)
+env.globals.update(EXPO=EXPO, EXPO_BY={e["country"].lower(): e for e in EXPO})
 render("index.html", "home.html", "Clean Air", hfm["lede"], None, home=hfm, mods=mfm, I_BY=I_BY, GAP_BY=GAP_BY,
-       body_html=md(hbody, "", 0), prio_groups=prio_groups, TH_REG=TH_REG, TH_BY_COUNTRY=TH_BY_COUNTRY, TRUST=TRUST)
+       body_html=md(hbody, "", 0), prio_groups=prio_groups, TH_REG=TH_REG, TH_BY_COUNTRY=TH_BY_COUNTRY, TRUST=TRUST, EXPO=EXPO)
 render("search.html", "search.html", "Search", "Search every page, claim, place and organisation on Clean Air.", None, glossify=False)
 
 # section pages built from report sections
@@ -619,3 +640,4 @@ _sx_claims = [{"id": cid, "t": c["claim"], "g": c.get("geography", ""), "p": c.g
 open(os.path.join(DIST, "search-index.json"), "w", encoding="utf-8").write(
     json.dumps({"pages": _sx_pages, "claims": _sx_claims}, ensure_ascii=False, separators=(",", ":")))
 exec(open(os.path.join(HERE, "build_agent.py"), encoding="utf-8").read())
+exec(open(os.path.join(HERE, "build_share.py"), encoding="utf-8").read())

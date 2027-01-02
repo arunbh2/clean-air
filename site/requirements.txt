@@ -3,3 +3,4 @@ markdown==3.7
 PyYAML>=6.0
 beautifulsoup4==4.15.0
 jsonschema==4.26.0
+Pillow==13.0.0

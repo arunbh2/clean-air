@@ -36,6 +36,8 @@ class Conv:
         inner = "".join(self.inline(c) for c in node.children)
         n = node.name
         if n == "a":
+            if node.get("href", "") == "#" + node.get_text().strip():   # a self-anchor ID (claim register row link): the ID alone says it
+                return inner
             href = absolute(node.get("href", ""), self.page, self.base)
             txt = inner.strip() or href
             return f"[{txt}]({href})" if href else txt

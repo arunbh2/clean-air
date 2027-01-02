@@ -24,6 +24,8 @@ STEPS = [
     ("Design checkers fail on bad fixtures", T("tools", "check_design.py") + ["--self-test"]),
     ("Internal links, anchors, URL shape, first answers", T("tools", "check_links.py")),
     ("Link checker fails on bad fixture", T("tools", "check_links.py") + ["--self-test"]),
+    ("Every page shareable: Open Graph, Twitter card, share image, share bar", T("tools", "check_share.py")),
+    ("Share check fails on bad fixture", T("tools", "check_share.py") + ["--self-test"]),
     ("Agent files: mirrors, llms.txt, corpus, packs, sync, CSV", T("tools", "check_agent_files.py")),
     ("Agent-file checker fails on damaged build", T("tools", "check_agent_files.py") + ["--self-test"]),
     ("Worked questions identical across HTML, Markdown, JSON", T("tools", "test_formats.py")),

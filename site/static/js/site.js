@@ -170,3 +170,69 @@ document.querySelectorAll('[data-print]').forEach(function (b) { b.addEventListe
   });
   apply(); reveal();
 })();
+
+/* Share bar: builds the share links from the page's canonical address, adds copy and the device's own share sheet.
+   The bar stays hidden without script. Nothing is sent to Clean Air. */
+(function () {
+  var bar = document.getElementById("share"); if (!bar) return;
+  var mu = document.querySelector('meta[property="og:url"]'), mt = document.querySelector('meta[property="og:title"]');
+  var url = mu ? mu.content : location.href.split("#")[0], title = mt ? mt.content : document.title, E = encodeURIComponent;
+  var hrefs = { wa: "https://wa.me/?text=" + E(title + "\n\n" + url), li: "https://www.linkedin.com/sharing/share-offsite/?url=" + E(url), mail: "mailto:?subject=" + E(title) + "&body=" + E(url) };
+  Array.prototype.forEach.call(bar.querySelectorAll("[data-share]"), function (a) { a.href = hrefs[a.getAttribute("data-share")]; });
+  var list = bar.querySelector(".share-links"); if (list) list.hidden = false;
+  var status = bar.querySelector(".share-status");
+  var say = function (t) { if (status) { status.textContent = ""; setTimeout(function () { status.textContent = t; }, 50); } };
+  var copy = bar.querySelector("[data-share-copy]");
+  if (copy && navigator.clipboard && window.isSecureContext) {
+    copy.hidden = false;
+    copy.addEventListener("click", function () {
+      navigator.clipboard.writeText(url).then(function () { say("Link copied."); }, function () { say("Copying was blocked. The address is in the browser bar."); });
+    });
+  }
+  var nat = bar.querySelector("[data-share-native]");
+  if (nat && navigator.share) {
+    nat.hidden = false;
+    nat.addEventListener("click", function () {
+      navigator.share({ title: title, url: url }).catch(function () {});
+    });
+  }
+})();
+
+/* Cite this page: adds today's access date and a copy button (the citation text is in the page without script). */
+(function () {
+  var t = document.getElementById("cite-text"); if (!t) return;
+  var acc = t.querySelector(".cite-acc");
+  if (acc) acc.textContent = " (accessed " + new Date().toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" }) + ").";
+  var b = document.querySelector("[data-cite-copy]"), st = document.querySelector("#share .share-status");
+  if (b && navigator.clipboard && window.isSecureContext) {
+    b.hidden = false;
+    b.addEventListener("click", function () { navigator.clipboard.writeText(t.textContent.trim()).then(function () { if (st) st.textContent = "Citation copied."; }); });
+  }
+})();
+
+/* Claim register: a link to one claim (#C111) opens a short card for it above the table. The row stays highlighted. */
+(function () {
+  var box = document.getElementById("claim-focus"); if (!box) return;
+  Array.prototype.forEach.call(document.querySelectorAll('tr[id^="C"] > th[scope="row"]'), function (th) {
+    var a = document.createElement("a"); a.className = "cid"; a.href = "#" + th.parentNode.id; a.title = "Link to this claim";
+    a.textContent = th.textContent.trim(); th.textContent = ""; th.appendChild(a);
+  });
+  function show() {
+    var id = decodeURIComponent(location.hash.slice(1)), row = /^C\d{3,}$/.test(id) && document.getElementById(id);
+    if (!row) { box.hidden = true; box.innerHTML = ""; return; }
+    var td = row.querySelectorAll("td"), url = location.href.split("#")[0] + "#" + id;
+    box.innerHTML = '<h2>Claim ' + id + '</h2><div class="cf-text"></div><p class="sans small cf-src"></p><p class="sans small muted cf-where"></p><p class="sans small cf-ver"></p>' +
+      '<p class="cite-row"><button class="btn secondary share-act" type="button">Copy link to this claim</button> <a href="#' + id + '">See it in the register</a> <span class="share-status" role="status"></span></p>';
+    box.querySelector(".cf-text").innerHTML = td[0].innerHTML;
+    box.querySelector(".cf-src").innerHTML = "Sources: " + td[1].innerHTML;
+    box.querySelector(".cf-where").innerHTML = td[2].innerHTML.replace(/<br>/, " · ");
+    if (td[3]) box.querySelector(".cf-ver").innerHTML = "Source type and verification: " + td[3].innerHTML;
+    var b = box.querySelector("button"), st = box.querySelector(".share-status");
+    if (navigator.clipboard && window.isSecureContext) b.addEventListener("click", function () { navigator.clipboard.writeText(url).then(function () { st.textContent = "Link copied."; }); });
+    else b.hidden = true;
+    box.hidden = false;
+    setTimeout(function () { box.scrollIntoView({ block: "start" }); }, 0);
+  }
+  window.addEventListener("hashchange", show);
+  if (document.readyState === "complete") show(); else window.addEventListener("load", show);
+})();

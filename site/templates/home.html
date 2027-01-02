@@ -24,6 +24,37 @@
   </svg>
 </section>
 
+<nav class="jump" aria-label="On this page"><div class="wrap"><p class="jump-h sans">On this page</p><ul class="sans">
+  <li><a href="#xmap-h">The cost in years</a></li><li><a href="#finder-h">Start with a place</a></li><li><a href="#follow-h">Follow the air</a></li><li><a href="#trust-h">How the evidence is kept</a></li><li><a href="#action">What works</a></li><li><a href="#money">Following the money</a></li><li><a href="#gapsh">Open questions</a></li>
+</ul></div></nav>
+
+{% set xm = mods.exposure %}
+<section class="xmap" aria-labelledby="xmap-h">
+  <div class="wrap">
+    <p class="eyebrow">{{ xm.eyebrow }}</p>
+    <h2 id="xmap-h">{{ xm.title }}</h2>
+    <p class="xm-intro">{{ xm.intro }}</p>
+    <div class="xm-grid">
+      <figure class="xm-fig">
+        <svg class="xm-svg" viewBox="0 0 960 520" role="img" aria-label="{{ xm.map_label }}">
+          <g class="xm-grat"><path d="{% for lon in range(70, 130, 10) %}M{{ ((lon - 60) / 70 * 960)|round|int }} 0V520{% endfor %}{% for lat in range(0, 40, 10) %}M0 {{ ((44 - lat) / 56 * 520)|round|int }}H960{% endfor %}"/>{% for lon in range(70, 130, 10) %}<text class="xm-t xm-gl" x="{{ ((lon - 60) / 70 * 960 + 4)|round|int }}" y="512">{{ lon }}°E</text>{% endfor %}{% for lat in range(0, 40, 10) %}<text class="xm-t xm-gl" x="4" y="{{ ((44 - lat) / 56 * 520 - 5)|round|int }}">{{ lat }}°{{ 'N' if lat else '' }}</text>{% endfor %}</g>
+          {% for e in EXPO %}{% if e.label_pos == 'right' %}{% set tx, ty, ta = e.x + e.r + 8, e.y - 2, 'start' %}{% elif e.label_pos == 'left' %}{% set tx, ty, ta = e.x - e.r - 8, e.y - 2, 'end' %}{% elif e.label_pos == 'belowleft' %}{% set tx, ty, ta = e.x - e.r + 6, e.y + e.r + 14, 'end' %}{% elif e.label_pos == 'above' %}{% set tx, ty, ta = e.x, e.y - e.r - 26, 'middle' %}{% else %}{% set tx, ty, ta = e.x, e.y + e.r + 20, 'middle' %}{% endif %}
+          <g class="xm-pt" text-anchor="{{ ta }}"><circle cx="{{ e.x }}" cy="{{ e.y }}" r="{{ e.r }}"/><circle class="xm-dot" cx="{{ e.x }}" cy="{{ e.y }}" r="2.5"/>
+          <text class="xm-t xm-n" x="{{ tx|round(1) }}" y="{{ ty|round(1) }}">{{ e.country }}</text><text class="xm-t xm-v" x="{{ tx|round(1) }}" y="{{ (ty + 19)|round(1) }}">{{ e.life_years }} {{ xm.years }} · {{ e.pm25 }} µg/m³</text></g>{% endfor %}
+        </svg>
+        <figcaption class="xm-note">{{ xm.note }}</figcaption>
+      </figure>
+      <div class="xm-side">
+        <h3 class="xm-lt">{{ xm.list_title }}</h3>
+        <ul class="xm-list">{% for e in EXPO %}
+          <li><span class="xm-c">{{ e.country }}</span><span class="xm-v2">{{ e.life_years }} {{ xm.years }}</span><svg class="xm-track" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true"><rect width="{{ e.pct|round|int }}" height="8"/></svg><span class="xm-pm">{{ e.pm25 }} µg/m³ {{ xm.pm_label }} · <a href="evidence/claims.html#{{ e.life_claim }}">{{ e.life_claim }}</a>{% if e.pm25_claim != e.life_claim %}, <a href="evidence/claims.html#{{ e.pm25_claim }}">{{ e.pm25_claim }}</a>{% endif %}</span></li>{% endfor %}
+        </ul>
+        <p class="xm-src">{{ xm.source }} <a href="evidence/claims.html#C003">C003</a>. <a href="places/delhi-ncr.html">{{ xm.more }}</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
 {% set fd = mods.finder %}
 <section class="finder" aria-labelledby="finder-h">
   <div class="wrap">
