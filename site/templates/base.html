@@ -5,9 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% if path != 'index.html' %}{{ title }} · {% endif %}Clean Air</title>
 <meta name="description" content="{{ description|striptags|truncate(200) }}">
-<meta property="og:title" content="{{ title }} · Clean Air">
-<meta property="og:description" content="{{ description|striptags|truncate(200) }}">
-<meta property="og:type" content="website">
+{% set share_title = (title ~ ' · Clean Air') if path != 'index.html' else 'Clean Air · Air pollution, livelihoods and unequal protection' %}{% set share_desc = description|striptags|truncate(200) %}{% set share_url = BASE_URL ~ path %}
+<meta property="og:site_name" content="Clean Air">
+<meta property="og:type" content="{{ 'website' if path == 'index.html' else 'article' }}">
+<meta property="og:locale" content="en_IN">
+<meta property="og:url" content="{{ share_url }}">
+<meta property="og:title" content="{{ share_title }}">
+<meta property="og:description" content="{{ share_desc }}">
+{% if path != '404.html' %}<meta property="og:image" content="{{ BASE_URL }}share/{{ path[:-5] }}.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Clean Air: {{ title|striptags }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{{ BASE_URL }}share/{{ path[:-5] }}.png">
+<script type="application/ld+json">{{ {"@context": "https://schema.org", "@type": "WebPage", "url": share_url, "inLanguage": "en-IN", "image": BASE_URL ~ "share/" ~ path[:-5] ~ ".png", "isPartOf": {"@type": "WebSite", "name": "Clean Air", "url": BASE_URL}}|tojson }}</script>{% endif %}
 <meta name="theme-color" content="#141F52">
 <link rel="icon" href="{{ rel }}logo/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{{ rel }}css/site.css">
@@ -44,6 +56,22 @@
   </div>
   {% block fullbleed_end %}{% endblock %}
 </main>
+{% if path != '404.html' %}<aside class="share-bar" id="share" aria-labelledby="share-h">
+  <div class="wrap">
+    <h2 id="share-h">Share this page</h2>
+    <ul class="share-links" hidden>
+      <li><a class="btn secondary share-act" data-share="wa" href="#share" target="_blank" rel="noopener">WhatsApp<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+      <li><a class="btn secondary share-act" data-share="li" href="#share" target="_blank" rel="noopener">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+      <li><a class="btn secondary share-act" data-share="mail" href="#share">Email</a></li>
+      <li><button class="btn secondary share-act" type="button" data-share-copy hidden>Copy link</button></li>
+      <li><button class="btn secondary share-act" type="button" data-share-native hidden>More options</button></li>
+    </ul>
+    <p class="share-note">The link opens the app you choose, with this page's address filled in. Clean Air records nothing about what you share. <span class="share-status" role="status" aria-live="polite"></span></p>
+    <h3 class="cite-h" id="cite-h">Cite this page</h3>
+    <p class="cite-text" id="cite-text">Clean Air. &ldquo;{{ title|striptags }}.&rdquo; <i>Clean Air: air pollution, livelihoods and unequal protection</i>. {{ share_url[:-10] if share_url.endswith("/index.html") else share_url }}<span class="cite-acc"></span></p>
+    <p class="cite-row"><button class="btn secondary share-act" type="button" data-cite-copy hidden>Copy citation</button> <a href="{{ rel }}about/reuse.html">Reuse terms</a></p>
+  </div>
+</aside>{% endif %}
 <footer class="site-footer">
   <div class="wrap cols">
     <div>

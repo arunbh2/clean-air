@@ -1,6 +1,16 @@
 {% extends "base.html" %}
 {% block content %}
 <h1>{{ title }}</h1>
+{% set xe = EXPO_BY.get(country) %}{% if xe %}<section class="xc" aria-labelledby="xc-h">
+  <h2 id="xc-h" class="layer-label">The cost in years</h2>
+  <p class="xc-fig"><span class="xc-n">{{ xe.life_years }}</span> <span class="xc-u">years of average life expectancy lost to fine particles, set against the WHO guideline</span></p>
+  <p class="sans small">Population-weighted PM2.5 of {{ xe.pm25 }} µg/m³ in 2023, on the Air Quality Life Index's satellite estimates (modelled, not measured) · <a href="{{ rel }}evidence/claims.html#{{ xe.life_claim }}">{{ xe.life_claim }}</a>{% if xe.pm25_claim != xe.life_claim %}, <a href="{{ rel }}evidence/claims.html#{{ xe.pm25_claim }}">{{ xe.pm25_claim }}</a>{% endif %}</p>
+  <svg class="xc-strip" viewBox="0 0 600 64" role="img" aria-label="{{ country_lbl }} beside eight other countries in the region on the same estimates, from {{ (EXPO|map(attribute='life_years')|map('float')|min) }} to {{ (EXPO|map(attribute='life_years')|map('float')|max) }} years">
+    <line x1="10" y1="24" x2="590" y2="24"/>{% for e in EXPO %}{% set cx = 10 + (e.life_years|float) / 6 * 580 %}<circle class="{{ 'on' if e is sameas xe else '' }}" cx="{{ cx|round(1) }}" cy="24" r="{{ 9 if e is sameas xe else 6 }}"><title>{{ e.country }}: {{ e.life_years }} years</title></circle>{% endfor %}
+    {% for t in range(0, 7) %}<text x="{{ (10 + t / 6 * 580)|round(1) }}" y="58" text-anchor="middle">{{ t }}</text>{% endfor %}
+  </svg>
+  <p class="sans small muted">{{ country_lbl }} (filled) beside eight other countries in South and Southeast Asia, in years. <a href="{{ rel }}index.html#xmap-h">All nine on the map</a></p>
+</section>{% endif %}
 <section class="layer simple" aria-labelledby="in-short"><h2 id="in-short" class="layer-label">In short</h2>
 <p class="simple-answer">Air pollution in {{ country_lbl }} comes from several sources at once. Each section below takes one source and sets out what it is, why it persists, what has been tried, who is exposed and how change would be measured, with every figure linked to its source.</p>
 <p class="layer-meta sans small"><a href="{{ rel }}{{ TH_DOSSIER[country] }}">{{ country_lbl }} evidence</a> · <a href="{{ rel }}places/sources-by-country.html">Compare countries</a></p></section>

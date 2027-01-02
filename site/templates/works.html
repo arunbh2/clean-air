@@ -8,8 +8,16 @@
 <p class="sans hubs"><a href="compare.html">Compare up to three</a> · <a href="not-a-solution.html">What not to mistake for a solution</a></p>
 <section aria-labelledby="jobs-h" class="section-rule"><h2 id="jobs-h">Three different jobs</h2>
 <p class="measure">Some responses cut pollution at its source, some protect people while it persists, and some help other solutions spread and last (the World Bank's 2025 book groups its measures the same way {{ "C240"|claims(rel)|safe }}). A protective measure does not clean the outdoor air. Whether any of them works depends on <a href="four-is.html">information, incentives, institutions and infrastructure</a>, and on <a href="delivery.html">who pays to keep it going</a>.</p>
-<div class="q-grid">{% for job, label in [('abatement','Reduce emissions at the source'),('protection','Protect people while pollution persists'),('enabler','Help solutions spread and last')] %}<details class="q" open><summary>{{ label }}</summary><ul class="sans small">{% for x in ints if x.response_job == job %}<li><a href="{{ x.int_id }}.html">{{ x.intervention|truncate(70) }}</a> <span class="muted">works: {{ x.evidence_intervention }}</span></li>{% endfor %}</ul></details>{% endfor %}</div>
+<nav class="jump" aria-label="Jump to a job"><ul class="sans">{% for job, label in [('abatement','Reduce emissions'),('protection','Protect people'),('enabler','Help solutions spread')] %}<li><a href="#job-{{ job }}">{{ label }} ({{ ints|selectattr('response_job','equalto',job)|list|length }})</a></li>{% endfor %}<li><a href="#all-h">Filter all {{ ints|length }}</a></li></ul></nav>
+{% for job, label in [('abatement','Reduce emissions at the source'),('protection','Protect people while pollution persists'),('enabler','Help solutions spread and last')] %}
+<h3 class="ww-job" id="job-{{ job }}">{{ label }}</h3>
+<div class="table-wrap"><table class="ww-table"><caption class="visually-hidden">{{ label }}: each response with its two evidence ratings and the recommendation</caption>
+<thead><tr><th scope="col">Response</th><th scope="col">Is the problem real?</th><th scope="col">Does the response work?</th><th scope="col">Recommendation</th></tr></thead>
+<tbody>{% for x in ints if x.response_job == job %}<tr><th scope="row"><a href="{{ x.int_id }}.html">{{ x.intervention }}</a></th><td>{{ badge(x.evidence_problem)|safe }}</td><td>{{ badge(x.evidence_intervention)|safe }}</td><td>{{ rec_badge(x.recommendation)|safe }}</td></tr>{% endfor %}</tbody></table></div>
+{% endfor %}
+<p class="sans small muted">The two ratings are separate judgements: one on the problem, one on the response. Each response page explains both in words.</p>
 </section>
+<h2 id="all-h">Every response, with filters</h2>
 <div class="filters" data-filter-for="int-list" hidden>
   <label>Recommendation<select data-key="rec"><option value="">All</option><option value="Fund now">Ready to support</option><option value="Test first">Further testing needed</option><option>Not recommended</option></select></label>
   <label>Type<select data-key="cls"><option value="">All</option><option value="emissions">Cut emissions</option><option value="exposure">Reduce exposure</option><option value="health">Health response</option><option value="livelihood-social-protection">Livelihood and social protection</option><option value="governance">Governance and data</option></select></label>

@@ -13,6 +13,17 @@ trust:
   rec_note: "Saying what not to support is part of the evidence."
   scale_title: "Four words for the strength of evidence"
   scale: ["Strong", "Moderate", "Limited/mixed", "No adequate evidence found"]
+exposure:
+  eyebrow: "The cost in years"
+  title: "How many years of life does the air take?"
+  intro: "Average life expectancy lost to fine-particle pollution, set against the WHO guideline of 5 µg/m³, on AQLI's satellite estimates for 2023. One source, one year and one method, so the nine countries compare on the same terms."
+  years: "years"
+  pm_label: "population-weighted PM2.5, 2023"
+  list_title: "Years of life expectancy lost, by country"
+  map_label: "Map of nine countries in South and Southeast Asia. Each circle sits at the capital and its area shows years of life expectancy lost; the values are in the list below."
+  note: "Modelled estimates, not measurements. Each value is a national, population-weighted average; circles sit at each capital for orientation only. The map draws no borders or coastlines."
+  source: "Source: Air Quality Life Index (Energy Policy Institute at the University of Chicago). WHO guideline: claim"
+  more: "City detail: Delhi and NCR"
 finder:
   title: "Start with a place"
   intro: "Choose a country and a source of pollution to see what the evidence says there, in brief, and where to read more."
