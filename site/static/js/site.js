@@ -236,3 +236,9 @@ document.querySelectorAll('[data-print]').forEach(function (b) { b.addEventListe
   window.addEventListener("hashchange", show);
   if (document.readyState === "complete") show(); else window.addEventListener("load", show);
 })();
+
+/* Phone menu: one scrolling row; bring the current section into view. */
+(function () {
+  var cur = document.querySelector('.nav a[aria-current="page"]'), ul = cur && cur.closest("ul");
+  if (ul && ul.scrollWidth > ul.clientWidth) ul.scrollLeft = cur.offsetLeft - (ul.clientWidth - cur.offsetWidth) / 2;
+})();
