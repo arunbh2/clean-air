@@ -278,6 +278,10 @@ for _cf in os.listdir(os.path.join(DIST, "css")):
         _c = re.sub(r"/\*.*?\*/", "", _c, flags=re.S); _c = re.sub(r"\s+", " ", _c)
         _c = re.sub(r"\s*([{};,>])\s*", r"\1", _c).replace(";}", "}")
         open(_cp, "w", encoding="utf-8").write(_c.strip() + "\n")
+# Serve compact site.js: drop whole-line block comments and indentation only (no other rewriting; source stays readable).
+_jp = os.path.join(DIST, "js", "site.js"); _j = open(_jp, encoding="utf-8").read()
+_j = re.sub(r"(?ms)^[ \t]*/\*.*?\*/[ \t]*\n", "", _j); _j = re.sub(r"(?m)^[ \t]+", "", _j)
+open(_jp, "w", encoding="utf-8").write(_j)
 
 # downloads
 dl = os.path.join(DIST, "downloads"); os.makedirs(os.path.join(dl, "data"), exist_ok=True)
