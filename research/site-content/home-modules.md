@@ -2,7 +2,7 @@
 trust:
   eyebrow: "How the evidence is kept"
   title: "Nothing here without a source"
-  intro: "Every figure on this site links to a claim, every claim to a dated source, and every rating to the reasons for it. The counts below are the records themselves."
+  intro: "Every figure on this site links to a claim, every claim to a dated source, and every rating to the reasons for it."
   claims: "claims, each traced to a dated source"
   sources: "sources in a public register, with address and date"
   ints: "responses rated twice: is the problem real, and does the response work"

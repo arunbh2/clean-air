@@ -24,14 +24,13 @@
   </svg>
 </section>
 
-<nav class="jump" aria-label="On this page"><div class="wrap"><p class="jump-h sans">On this page</p><ul class="sans">
+<nav class="jump" aria-label="On this page"><div class="wrap"><ul class="sans">
   <li><a href="#xmap-h">The cost in years</a></li><li><a href="#finder-h">Start with a place</a></li><li><a href="#follow-h">Follow the air</a></li><li><a href="#trust-h">How the evidence is kept</a></li><li><a href="#action">What works</a></li><li><a href="#money">Following the money</a></li><li><a href="#gapsh">Open questions</a></li>
 </ul></div></nav>
 
 {% set xm = mods.exposure %}
 <section class="xmap" aria-labelledby="xmap-h">
   <div class="wrap">
-    <p class="eyebrow">{{ xm.eyebrow }}</p>
     <h2 id="xmap-h">{{ xm.title }}</h2>
     <p class="xm-intro">{{ xm.intro }}</p>
     <div class="xm-grid">
@@ -58,9 +57,7 @@
 {% set fd = mods.finder %}
 <section class="finder" aria-labelledby="finder-h">
   <div class="wrap">
-    <p class="eyebrow">Four countries · seven sources</p>
     <h2 id="finder-h">{{ fd.title }}</h2>
-    <p class="finder-intro">{{ fd.intro }}</p>
     <form class="finder-form" data-finder>
       <fieldset><legend class="sans">{{ fd.country_label }}</legend><div class="picks">
         {% for c, cname in TH_REG.countries.items() %}<label class="pick"><input type="radio" name="fc" value="{{ c }}"{% if loop.index == 2 %} checked{% endif %}><span>{{ cname }}</span></label>{% endfor %}
@@ -92,9 +89,7 @@
   <div class="breath-pin">
     <div class="wrap breath-inner">
       <div class="breath-copy">
-        <p class="eyebrow">{{ mods.journey.eyebrow }}</p>
         <h2 id="follow-h">{{ mods.journey.title }}</h2>
-        <p class="breath-intro sans">{{ mods.journey.intro }}</p>
         <ol class="breath-steps">
           {% for st in mods.journey.steps %}<li class="breath-step{% if loop.first %} on{% endif %}">
             <p class="breath-station sans"><span class="num">{{ '%02d'|format(loop.index) }}</span> {{ st.station }}</p>
@@ -133,7 +128,6 @@
 {% set tr = mods.trust %}
 <section class="trust-band" aria-labelledby="trust-h">
   <div class="wrap">
-    <p class="eyebrow">{{ tr.eyebrow }}</p>
     <h2 id="trust-h">{{ tr.title }}</h2>
     <p class="trust-intro">{{ tr.intro }}</p>
     <ul class="tb-grid">
@@ -148,7 +142,6 @@
       <div>
         <p class="tb-h sans">{{ tr.rec_intro }}</p>
         <ul class="tb-rec sans">{% for label, n in TRUST.rec %}<li><span class="num">{{ n }}</span> {{ label|lower }}</li>{% endfor %}</ul>
-        <p class="tb-note">{{ tr.rec_note }}</p>
       </div>
       <div>
         <p class="tb-h sans">{{ tr.scale_title }}</p>
