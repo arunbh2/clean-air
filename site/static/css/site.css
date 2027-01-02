@@ -378,10 +378,9 @@ section:target{background:none}
 
 .breath{ background:var(--ca-navy); color:var(--ca-on-navy); }
 .breath h2, .breath .eyebrow{ color:var(--ca-on-navy); }
-.breath h2{ font-size:clamp(1.6rem, 3.2vw, 2.4rem); margin:0 0 .5rem; max-width:22ch; }
+.breath h2{ font-size:clamp(1.6rem, 3.2vw, 2.4rem); margin:0 0 1.25rem; max-width:22ch; }
 .breath a, .breath a.cite{ color:var(--ca-on-navy); }
 .breath-inner{ padding-top:56px; padding-bottom:56px; }
-.breath-intro{ font-size:.95rem; max-width:52ch; margin:0 0 2rem; }
 .breath-steps{ list-style:none; padding:0; margin:0; }
 .breath-step{ border-top:1px solid var(--ca-on-navy); padding:1.25rem 0 1.5rem; }
 .breath-station{ font-size:.8rem; letter-spacing:.14em; text-transform:uppercase; margin:0 0 .4rem; }
@@ -432,8 +431,7 @@ section:target{background:none}
 
 /* ---------- Home: "Start with a place" finder (country x source) ---------- */
 .finder{ padding:clamp(40px, 6vw, 80px) 0; border-top:1px solid var(--ca-rule); }
-.finder h2{ font-size:clamp(1.8rem, 4vw, 3rem); margin:0 0 .4rem; }
-.finder-intro{ max-width:58ch; margin:0 0 1.5rem; }
+.finder h2{ font-size:clamp(1.8rem, 4vw, 3rem); margin:0 0 1.25rem; }
 .finder-form{ display:none; }
 .js-home .finder-form{ display:grid; gap:calc(var(--gap) * 1.5); margin-bottom:1.5rem; }
 .finder fieldset{ border:0; margin:0; padding:0; min-width:0; }
@@ -488,7 +486,6 @@ section:target{background:none}
 .tb-h{ font-size:.8rem; letter-spacing:.14em; text-transform:uppercase; color:var(--ca-muted-strong); margin:0 0 .6rem; }
 .tb-rec{ list-style:none; padding:0; margin:0 0 .6rem; display:flex; flex-wrap:wrap; gap:8px 24px; font-size:1.05rem; }
 .tb-rec .num{ font-weight:700; color:var(--ca-navy); }
-.tb-note{ margin:0; font-style:italic; }
 .tb-scale{ list-style:none; padding:0; margin:0; display:flex; flex-wrap:wrap; gap:8px; }
 .tb-scale li{ border:1px solid var(--ca-navy); border-radius:var(--radius-chip); padding:.3rem .7rem; color:var(--ca-navy); background:var(--ca-surface); }
 @media (max-width:599px){ .tb-grid{ grid-template-columns:1fr 1fr; gap:0 16px; } .tb-n{ font-size:2.2rem; } .tb-l{ font-size:.85rem; } }
@@ -547,7 +544,6 @@ section:target{background:none}
 .xc-y{ text-align:right; font-variant-numeric:tabular-nums; }
 .jump{ border-top:1px solid var(--ca-rule); padding:.75rem 0; }
 .jump .wrap{ display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 16px; }
-.jump-h{ font-size:.8rem; letter-spacing:.08em; text-transform:uppercase; color:var(--ca-muted); margin:0; }
 .jump ul{ list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:4px 16px; font-size:.95rem; }
 .jump a{ display:inline-block; padding:.35rem 0; }
 .claim-focus{ background:var(--ca-surface); border:1px solid var(--ca-rule); padding:1rem; margin:0 0 1.5rem; max-width:75ch; scroll-margin-top:1rem; }
